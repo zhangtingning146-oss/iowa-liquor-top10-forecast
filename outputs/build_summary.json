@@ -1,0 +1,23 @@
+{
+  "database": "C:\\Users\\29593\\Documents\\Codex\\iowa-liquor-top10-forecast\\data\\processed\\iowa_liquor.duckdb",
+  "duckdb_version": "1.4.2",
+  "forecast_origin": "2026-10-31",
+  "target_category": "1022200",
+  "transaction_rows": 12315481,
+  "target_transaction_rows": 636010,
+  "target_first_month": "2022-01-01",
+  "target_last_month": "2026-10-01",
+  "target_months": 58,
+  "observed_item_month_rows": 15750,
+  "balanced_panel_rows": 19854,
+  "feature_snapshot_rows": 1121,
+  "continuity": {
+    "universe_items": 813,
+    "items_observed_at_least_12_months": 406,
+    "items_observed_at_least_24_months": 251,
+    "items_with_12_month_streak": 339,
+    "items_with_24_month_streak": 226
+  },
+  "average_top10_retained": 7.631578947368421,
+  "average_top10_prior_active_pool_coverage": 9.68421052631579
+}

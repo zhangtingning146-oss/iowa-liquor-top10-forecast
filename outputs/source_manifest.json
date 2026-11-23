@@ -1,0 +1,201 @@
+{
+  "snapshot_date": "2026-11-23",
+  "forecast_origin": "2026-10-31",
+  "note": "2024-2026 verified official members were copied from a local cache and re-parsed in this project.",
+  "sales": [
+    {
+      "year": 2022,
+      "dataset_id": 1259,
+      "catalog_url": "https://data.iowa.gov/catalog/dataset/1259",
+      "api_csv": "https://idh-be.iowa.gov/api/v1/datasets/1259/rows.csv",
+      "api_json": "https://idh-be.iowa.gov/api/v1/datasets/1259/rows.json",
+      "expected_rows": 2564565,
+      "parsed_rows": 2564565,
+      "validated": true,
+      "members": [
+        {
+          "path": "data\\interim\\sales_2022\\iowa_liquor_sales_2022_1259_rows_part_0001.json",
+          "bytes": 265094603,
+          "sha256": "5becec2b27c335f47a310a4137611a74df178f4102c7df7ce31205a04005338e"
+        },
+        {
+          "path": "data\\interim\\sales_2022\\iowa_liquor_sales_2022_1259_rows_part_0002.json",
+          "bytes": 376388417,
+          "sha256": "c00646d49ee138d2b6811827b7f7fea13631c0c11ed8d643e1f13e739c275882"
+        },
+        {
+          "path": "data\\interim\\sales_2022\\iowa_liquor_sales_2022_1259_rows_part_0003.json",
+          "bytes": 306927640,
+          "sha256": "2580b29312910c8dbc10f509c428f2e8377254609ca8e47b31cb58857e847147"
+        },
+        {
+          "path": "data\\interim\\sales_2022\\iowa_liquor_sales_2022_1259_rows_part_0004.json",
+          "bytes": 450642319,
+          "sha256": "49be7e3ebffa5052dc716c4a630d0389b5d6331be80818c4b0afc4720756da7f"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "dataset_id": 1260,
+      "catalog_url": "https://data.iowa.gov/catalog/dataset/1260",
+      "api_csv": "https://idh-be.iowa.gov/api/v1/datasets/1260/rows.csv",
+      "api_json": "https://idh-be.iowa.gov/api/v1/datasets/1260/rows.json",
+      "expected_rows": 2639557,
+      "parsed_rows": 2639557,
+      "validated": true,
+      "members": [
+        {
+          "path": "data\\interim\\sales_2023\\iowa_liquor_sales_2023_1260_rows_part_0001.json",
+          "bytes": 287090893,
+          "sha256": "67e4b9b8a44be111e728a9040e2db6a1ecb5724db150f66c7e6241362f8b1f32"
+        },
+        {
+          "path": "data\\interim\\sales_2023\\iowa_liquor_sales_2023_1260_rows_part_0002.json",
+          "bytes": 283344340,
+          "sha256": "71ec3748a64cc7f18354357144e6fff28cab21b575dc4494e89256a5f72b084d"
+        },
+        {
+          "path": "data\\interim\\sales_2023\\iowa_liquor_sales_2023_1260_rows_part_0003.json",
+          "bytes": 286355627,
+          "sha256": "bd07706c56c4bc53efb60cc0b78be4057e13e36caa9dc86b6e25f038cb966e77"
+        },
+        {
+          "path": "data\\interim\\sales_2023\\iowa_liquor_sales_2023_1260_rows_part_0004.json",
+          "bytes": 255769386,
+          "sha256": "b318ee92549f3dd0ab21829fd43ca5375e1a2631252e186ed3f27060ba298124"
+        },
+        {
+          "path": "data\\interim\\sales_2023\\iowa_liquor_sales_2023_1260_rows_part_0005.json",
+          "bytes": 332042486,
+          "sha256": "97543335a74632d33c02738e6e494c344ba2f0b5310a401aab4d54f6848c756c"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "dataset_id": 1261,
+      "catalog_url": "https://data.iowa.gov/catalog/dataset/1261",
+      "api_csv": "https://idh-be.iowa.gov/api/v1/datasets/1261/rows.csv",
+      "api_json": "https://idh-be.iowa.gov/api/v1/datasets/1261/rows.json",
+      "expected_rows": 2590975,
+      "parsed_rows": 2590975,
+      "validated": true,
+      "members": [
+        {
+          "path": "data\\interim\\sales_2024\\iowa_liquor_sales_2024_1261_rows_part_0001.csv",
+          "bytes": 107026264,
+          "sha256": "caa78f2a8450868c9f6538c8b59061b99103518f00c472c390dda7dc2b130d51"
+        },
+        {
+          "path": "data\\interim\\sales_2024\\iowa_liquor_sales_2024_1261_rows_part_0002.csv",
+          "bytes": 91154609,
+          "sha256": "7fe5f34b783b594f5bfc643c65fc30ca3a43ee63bb780c7bff746d8b6b957dbd"
+        },
+        {
+          "path": "data\\interim\\sales_2024\\iowa_liquor_sales_2024_1261_rows_part_0003.csv",
+          "bytes": 108137115,
+          "sha256": "f75f5eb56fa86ea089f2e3fdd1be52d708291992958ca4a4d2386700b217d5fd"
+        },
+        {
+          "path": "data\\interim\\sales_2024\\iowa_liquor_sales_2024_1261_rows_part_0004.csv",
+          "bytes": 112323249,
+          "sha256": "8029134542e72b270f61e200a63d8abcc9a900cd1ad3cf96dda5677814a2bf8f"
+        },
+        {
+          "path": "data\\interim\\sales_2024\\iowa_liquor_sales_2024_1261_rows_part_0005.csv",
+          "bytes": 132926601,
+          "sha256": "49a9a2590503ee0d6fad5dfbbe8ff61e986f14f518c4fbf4b68c7e1d99a27adf"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "dataset_id": 1262,
+      "catalog_url": "https://data.iowa.gov/catalog/dataset/1262",
+      "api_csv": "https://idh-be.iowa.gov/api/v1/datasets/1262/rows.csv",
+      "api_json": "https://idh-be.iowa.gov/api/v1/datasets/1262/rows.json",
+      "expected_rows": 2490620,
+      "parsed_rows": 2490620,
+      "validated": true,
+      "members": [
+        {
+          "path": "data\\interim\\sales_2025\\iowa_liquor_sales_2025_1262_rows_part_0001.json",
+          "bytes": 398434902,
+          "sha256": "660de5994fc87118b85df0740065b21eb143ede1886e14a76d8777f0aad2354c"
+        },
+        {
+          "path": "data\\interim\\sales_2025\\iowa_liquor_sales_2025_1262_rows_part_0002.json",
+          "bytes": 306057157,
+          "sha256": "daeab39e4de90eaa4c6a69efb0061f02d0f55d763838097c1deaab188eae70c5"
+        },
+        {
+          "path": "data\\interim\\sales_2025\\iowa_liquor_sales_2025_1262_rows_part_0003.json",
+          "bytes": 303172667,
+          "sha256": "928b0a304cd3abcd958cc1421694c1e9ec78b47d86f3615f99c4f11dad00cb3e"
+        },
+        {
+          "path": "data\\interim\\sales_2025\\iowa_liquor_sales_2025_1262_rows_part_0004.json",
+          "bytes": 418869523,
+          "sha256": "5c4d4ae2c54e34505f8b885ab75e35c143ce62f2157741d20a4e007a64a35bb1"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "dataset_id": 1263,
+      "catalog_url": "https://data.iowa.gov/catalog/dataset/1263",
+      "api_csv": "https://idh-be.iowa.gov/api/v1/datasets/1263/rows.csv",
+      "api_json": "https://idh-be.iowa.gov/api/v1/datasets/1263/rows.json",
+      "expected_rows": 2029764,
+      "parsed_rows": 2029764,
+      "validated": true,
+      "members": [
+        {
+          "path": "data\\interim\\sales_2026\\iowa_liquor_sales_2026_1263_rows_part_0001.csv",
+          "bytes": 90503373,
+          "sha256": "7b1919b354c36c36d2f11d01b78e624bcebefa6e978fe184d6b4e7a40d313519"
+        },
+        {
+          "path": "data\\interim\\sales_2026\\iowa_liquor_sales_2026_1263_rows_part_0002.csv",
+          "bytes": 116166746,
+          "sha256": "7f1210e9ee62df17a351572d2f5d8bcc2319132a2eddc5d6904dde0930e0aa94"
+        },
+        {
+          "path": "data\\interim\\sales_2026\\iowa_liquor_sales_2026_1263_rows_part_0003.csv",
+          "bytes": 101542159,
+          "sha256": "2db81a5b33b3acb2110220c16ad23a48a0368293a898b2cf56ad67fdaceee842"
+        },
+        {
+          "path": "data\\interim\\sales_2026\\iowa_liquor_sales_2026_1263_rows_part_0004.csv",
+          "bytes": 138992585,
+          "sha256": "a7cb1493c9ff50250026e7e2701cfe553285066ee70357924476f2269b2a75dd"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "products",
+      "rows": 14040,
+      "members": [
+        {
+          "path": "data\\interim\\products\\iowa_liquor_products_1029_rows.csv",
+          "bytes": 2242010,
+          "sha256": "faeff5ad3459f9cbf679969eb13f2757220046a39b6e80ca3e653d7f0473dce9"
+        }
+      ]
+    },
+    {
+      "name": "stores",
+      "rows": 3092,
+      "members": [
+        {
+          "path": "data\\interim\\stores\\iowa_liquor_stores_1028_rows.csv",
+          "bytes": 360442,
+          "sha256": "0bab81e1c4f8e75c7a100fe90fc43f77797737c195fe573e90b7df67ec307225"
+        }
+      ]
+    }
+  ]
+}

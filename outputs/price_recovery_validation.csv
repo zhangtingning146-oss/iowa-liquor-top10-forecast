@@ -1,0 +1,6 @@
+﻿source_year,rows,zero_bottle_rows,return_rows,sign_mismatch_rows,recoverable_rows,comparable_rows,median_abs_error,within_one_cent_rate,recovered_p01,recovered_p99
+2022,103774,0,40,0,103774,0,,,5.45,149.99
+2023,128419,0,224,0,128419,0,,,5.45,149.99
+2024,140407,0,189,0,140407,0,,,5.45,145.01
+2025,141682,0,131,0,141682,71812,0.0,0.7887261181975157,5.45,145.0
+2026,121728,0,81,0,121728,121728,0.0,0.9431108701366983,5.45,145.01
