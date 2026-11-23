@@ -9,7 +9,7 @@ Run date: 2026-11-23 (Asia/Shanghai)
   `1022200` (`100% AGAVE TEQUILA`).
 - Forecast cutoff: 2026-10-31; the latest official transaction in scope is
   2026-10-30. No November transaction is present.
-- GitHub: pending re-authentication of the existing GitHub CLI account.
+- GitHub: `https://github.com/zhangtingning146-oss/iowa-liquor-top10-forecast`
 
 ## Data acquired and verified
 
@@ -36,8 +36,8 @@ The first four members exactly match the official 2,564,565-row total.
 
 - Invoice, date, item, bottles and dollars are complete in every annual file.
   There are 26 missing category codes in 2026.
-- The full-row audit found no duplicate keys in 2022-2024, 7 in 2025 and 14
-  in 2026 under the documented composite key. Rows are retained because
+- The composite line-key audit found no duplicate keys in 2022-2024, 7 in
+  2025 and 14 in 2026. Rows are retained because
   invoice IDs change meaning across years and identical line items can occur.
 - Across all categories, 631 item numbers have multiple names, 1,004 have
   multiple category codes, 133 have multiple pack/volume specifications and
@@ -93,7 +93,6 @@ is modest and the ranking target is sparse.
 
 ## Open issues
 
-- Re-authenticate GitHub CLI, create the private repository and push.
 - Product IDs and attributes are not fully stable; freeze attributes at each
   historical forecast origin rather than using current catalog values in
   backtests.
