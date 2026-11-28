@@ -3,8 +3,22 @@
 Course project data foundation for forecasting the ten products with the
 highest **net bottles ordered by Iowa Class E liquor licensees** in the
 `100% AGAVE TEQUILA` category (`category_code = 1022200`) for November 2026.
-The forecast origin is 2026-10-31. November transactions are deliberately
-excluded from every model-ready artifact.
+The transaction cutoff is 2026-10-31. The official forecast uses the October
+release and records its actual generation time.
+
+## Stage 3
+
+With the existing DuckDB file in place, run from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\python.exe -m src.stage3
+```
+
+Add `--freeze` once on committed source to generate the official forecast.
+The command refuses to overwrite a frozen forecast. See
+`docs/stage3.md` for scoring and data availability rules.
 
 The outcome is retailer procurement from the State of Iowa, not consumer
 sell-through. Negative transaction lines are retained as returns/reversals,
@@ -50,8 +64,8 @@ The build produces:
 - `data/processed/tequila_item_month.parquet`: observed product-month rows;
 - `data/processed/tequila_panel.parquet`: item-month grid between each item's
   first and last observed month, with `is_observed` and explicit zero months;
-- `data/processed/features_2026_11.parquet`: leakage-safe forecast-origin
-  features built only from data through October 2026;
+- `data/processed/features_2026_11.parquet`: legacy snapshot containing
+  November catalog fields, superseded by the Stage 3 panel;
 - `outputs/`: compact CSV/JSON validation evidence.
 
 See `docs/data_sources.md` and `docs/methodology.md` for provenance and
