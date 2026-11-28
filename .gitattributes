@@ -1,0 +1,3 @@
+# Preserve the exact forecast bytes recorded in the SHA-256 manifest.
+outputs/stage3/official_2026_11/*.csv -text
+outputs/stage3/official_2026_11/manifest.json -text
