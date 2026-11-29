@@ -20,6 +20,14 @@ Add `--freeze` once on committed source to generate the official forecast.
 The command refuses to overwrite a frozen forecast. See
 `docs/stage3.md` for scoring and data availability rules.
 
+## Stage 4
+
+Use the existing Phase 1 database and Phase 3 frozen artifacts. Run the
+[reproduction and sensitivity audit](docs/stage4.md) in a new directory.
+For release status and post-publication scoring, use
+`python -m src.validate_november --check-only` and then
+`python -m src.validate_november` once the official snapshot passes the checks.
+
 The outcome is retailer procurement from the State of Iowa, not consumer
 sell-through. Negative transaction lines are retained as returns/reversals,
 so monthly bottles are net sums.

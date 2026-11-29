@@ -1,0 +1,59 @@
+{
+  "verified_files": {
+    "outputs\\stage3\\official_2026_11\\prediction_all_2026_11.csv": "5af718787340661b0b614db898e64e653efc8be6fb4c7ff41568f22f10bb2499",
+    "outputs\\stage3\\official_2026_11\\prediction_top10_2026_11.csv": "68edec2a68350cbaa6b015eb711e0d3436cc9c723a0edd82f39e49fa6031e1fa",
+    "data\\processed\\iowa_liquor.duckdb": "5c47e133c7bb809246e0f42c38fd9a88750eff6491582b88265dfe7be522ae38",
+    "data\\processed\\modeling_monthly.parquet": "d8a6facfb9d654ce8d1513189e9e233248684a7088855381da4bcbd9c08bf186",
+    "data\\processed\\stage3\\panel_v3.parquet": "5b396a58cdfcd798b947c48cc1b1c3cbe53dc16aa55033128302eb90bc436121",
+    "data\\processed\\stage3\\model_2026_11.joblib": "b99113cb50e14c3b2ee46d39dc1c815819e716456f64d6b4bda3e7a08a767bb0"
+  },
+  "source_commit": "407f62a9a0cc5ce0a3b06205d7ca675aa89b0c1f",
+  "freeze_commit": "cd32486",
+  "scores_replayed": 385,
+  "training_months": 52,
+  "max_saved_model_abs_error": 4.547473508864641e-13,
+  "max_refit_abs_error": 4.547473508864641e-13,
+  "replayed_selection": {
+    "model": "ridge",
+    "window": 24,
+    "variant": "full",
+    "ndcg": 0.913860415217063,
+    "precision": 0.8250000000000001
+  },
+  "python": "3.13.5",
+  "seed": 42,
+  "command": [
+    "C:\\Users\\29593\\Documents\\Codex\\iowa-liquor-top10-forecast\\.venv\\Scripts\\python.exe",
+    "-m",
+    "src.stage4",
+    "--output",
+    "data/processed/stage4/run_2026-11-29"
+  ],
+  "pip_freeze": [
+    "cloudpickle==3.1.3",
+    "colorama==0.4.6",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "duckdb==1.4.2",
+    "fonttools==4.69.1",
+    "iniconfig==2.3.1",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "lightgbm==4.6.0",
+    "matplotlib==3.10.8",
+    "numpy==2.2.6",
+    "packaging==26.3",
+    "pandas==2.3.3",
+    "pillow==13.0.0",
+    "pluggy==1.7.0",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "pytest==9.0.1",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "scikit-learn==1.7.2",
+    "scipy==1.18.1",
+    "threadpoolctl==3.8.0",
+    "tzdata==2026.6"
+  ]
+}
