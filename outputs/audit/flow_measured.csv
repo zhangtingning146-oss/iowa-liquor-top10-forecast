@@ -1,0 +1,17 @@
+﻿stage,rows
+transactions,12315481
+products,14040
+stores,3092
+tequila_transactions,636010
+tequila_item_month,15750
+tequila_panel,19854
+modeling_monthly,19854
+features_2026_11,1121
+tequila_top10,580
+legacy_synthetic_months,4104
+stage3_panel,19650
+stage3_historical_candidates,19265
+stage3_observed_labels,13870
+stage3_targets_without_orders,5395
+stage3_frozen_candidates,385
+frozen_top10,10

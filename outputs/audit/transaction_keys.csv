@@ -1,0 +1,6 @@
+﻿source_year,rows,invoice_ids,repeated_composite,nonnumeric_items,nonnumeric_stores,nonstandard_categories,missing_category,wrong_year,negative_bottle_rows,sign_mismatch,min_bottles,max_bottles,min_dollars,max_dollars
+2022,2564565,2564565,0,0,0,0,0,0,1083,0,-360,13200,-9720.0,250932.0
+2023,2639557,2639557,0,0,0,0,0,0,3678,0,-648,13200,-5130.0,260832.0
+2024,2590975,2590975,0,0,0,0,0,0,2983,0,-768,13200,-8355.84,260832.0
+2025,2490620,1670699,7,0,0,0,0,0,2400,0,-528,13200,-2213.28,260832.0
+2026,2029764,105920,14,0,0,0,26,0,1619,0,-192,13200,-3240.0,260832.0

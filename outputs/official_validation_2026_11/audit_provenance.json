@@ -1,0 +1,14 @@
+{
+  "archive_path": "data/processed/official_actuals/20261205_200159_973780/official_2026.zip",
+  "archive_size": 494914197,
+  "archive_sha256": "d01725bbfca65293ae7d3f3dcbd4e95e6f88c59e8fc924d104f85824be47055f",
+  "filesystem_archive_last_write_as_download_completion": "2026-12-06T10:02:56.226556+08:00",
+  "target_transactions": 12300,
+  "target_items": 291,
+  "target_stores": 1245,
+  "target_first_day": "2026-11-01",
+  "target_last_day": "2026-11-30",
+  "target_net_bottles": 106964,
+  "independently_recomputed_models": 4,
+  "frozen_files_verified": 6
+}

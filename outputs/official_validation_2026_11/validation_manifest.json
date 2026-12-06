@@ -1,0 +1,55 @@
+{
+  "metadata_url": "https://idh-be.iowa.gov/api/v1/datasets/1263/",
+  "export_url": "https://idh-be.iowa.gov/api/v1/datasets/1263/rows.csv",
+  "snapshot": {
+    "id": 1263,
+    "title": "Iowa Liquor Sales, 2026",
+    "description": "This dataset contains the spirits purchase information of Iowa Class E liquor licensees by product and date of purchase from January 1, 2026 to current. The dataset can be used to analyze total spirits sales in Iowa of individual products at the store level. Class E liquor license, for grocery stores, liquor stores, convenience stores, etc., allows commercial establishments to sell liquor for off-premises consumption in original unopened containers.",
+    "status": "Published",
+    "audience": "Public",
+    "silverTable": "iowa_data_hub_gold_prod.liquor_sales_combined",
+    "tableBaseName": "liquor_sales_2026",
+    "transformSql": "SELECT *\r\nFROM `iowa_data_hub_gold_prod.liquor_sales_combined`\r\nWHERE ordered_on >= '2026-01-01' and ordered_on <= '2026-12-31'\r\nORDER BY ordered_on, county_name, store_city, category_name, im_desc",
+    "goldTable": "iowa_data_hub_gold_prod.liquor_sales_2026",
+    "lastUpdated": "2026-12-05T18:24:01.310183-06:00",
+    "suppressionThreshold": null,
+    "metadata": {
+      "metadatafield15": "[CC BY](https://creativecommons.org/licenses/by/4.0/)"
+    },
+    "columnDataCoverageDate": "ordered_on",
+    "earliestDataCoverageDate": "2026-01-01T00:00:00-06:00",
+    "latestDataCoverageDate": "2026-11-30T00:00:00-06:00",
+    "columnUniqueIdentifier": "invoice_id",
+    "updateFrequency": "Monthly",
+    "numRows": 2243625,
+    "tags": [
+      "liquor licensees",
+      "liquor sales",
+      "sales",
+      "store sales"
+    ],
+    "organizationId": 141,
+    "sourceId": 2234,
+    "authorId": 9,
+    "termsOfUseId": null,
+    "categoryId": 9,
+    "updateConfigurationId": 711,
+    "createdAt": "2026-06-12T16:19:46.600380-05:00",
+    "modifiedAt": "2026-12-05T18:24:11.192305-06:00",
+    "lookerConfigurationId": 1233,
+    "connectorType": "derived_table",
+    "isMultiFile": true
+  },
+  "data_checks": {
+    "annual_rows": 2243625,
+    "november_rows": 213861,
+    "november_order_days": 30,
+    "november_target_items": 291,
+    "november_missing_category": 0
+  },
+  "archive_sha256": "d01725bbfca65293ae7d3f3dcbd4e95e6f88c59e8fc924d104f85824be47055f",
+  "prediction_sha256": {
+    "prediction_all_2026_11.csv": "5af718787340661b0b614db898e64e653efc8be6fb4c7ff41568f22f10bb2499",
+    "prediction_top10_2026_11.csv": "68edec2a68350cbaa6b015eb711e0d3436cc9c723a0edd82f39e49fa6031e1fa"
+  }
+}
