@@ -248,6 +248,61 @@ def save_breaks(raw,out):
     csv(pd.DataFrame(rows),out,"structural_change_analysis")
 
 
+def feature_block(m, idx, item, historical, spec, prices, market_frame):
+    def grid(col,zero):
+        return order_grid(historical,idx,m,col,zero)
+    q,stores,share=[grid(x,True) for x in ("bottles","stores","share")]
+    seen=~np.isnan(grid("bottles",False))
+    amounts=grid("dollars",True)
+    x=pd.DataFrame(index=idx)
+    for lag in (1,2,3,6,12): x[f"g1_lag{lag}"]=q[:,-lag]
+    for n in (3,6,12):
+        x[f"g1_mean{n}"]=q[:,-n:].mean(axis=1)
+        x[f"g1_sd{n}"]=q[:,-n:].std(axis=1)
+        x[f"g1_seen{n}"]=seen[:,-n:].sum(axis=1)
+    x["g1_growth3_vs6"]=(x.g1_mean3-x.g1_mean6)/(1+x.g1_mean6.abs())
+    x["g1_growth6_vs12"]=(x.g1_mean6-x.g1_mean12)/(1+x.g1_mean12.abs())
+    x["g1_prior_year_vs_recent"]=(q[:,0]-x.g1_mean3)/(1+x.g1_mean3.abs())
+    past=item[item.month.lt(m)&item.item_no.isin(idx)]
+    agg=past.groupby("item_no")
+    x["g1_recency"]=m.ordinal-agg.month.max().map(lambda k:k.ordinal)
+    x["g1_history"]=agg.size()
+    x["g1_top10"]=past[past["rank"].le(10)].groupby("item_no").size().reindex(idx,fill_value=0)
+    x["g1_share1"]=share[:,-1]; x["g1_share3"]=share[:,-3:].mean(axis=1)
+    x["g1_stores1"]=stores[:,-1]; x["g1_stores3"]=stores[:,-3:].mean(axis=1)
+    x["g1_store_penetration"]=stores[:,-1]/market_frame.loc[m-1,"target_stores"]
+    x["g1_seen1"]=seen[:,-1].astype(int)
+    latest=spec[spec.mon.lt(str(m))&spec.item_no.isin(idx)].sort_values(
+        ["mon","lines","day","pack","bottle_volume_ml"]).drop_duplicates("item_no",keep="last").set_index("item_no")
+    x["g2_pack"]=latest.pack; x["g2_ml"]=latest.bottle_volume_ml; x["g2_vendor"]=latest.vendor
+    selected_prices=prices[prices.mon.between(str(m-6),str(m-1))].merge(
+          latest.reset_index()[["item_no","pack","bottle_volume_ml"]],on=["item_no","pack","bottle_volume_ml"])
+    x["optional_price"]=selected_prices.groupby("item_no").price.median()
+    any_price=set(prices.loc[prices.mon.between(str(m-6),str(m-1)),"item_no"])
+    x["optional_price_reason"]=np.where(x.optional_price.notna(),"available",
+        np.where(x.index.isin(any_price),"no positive priced line of selected spec","no positive priced line"))
+    past_market=market_frame.loc[:m-1]
+    for k in ("state_bottles","target_bottles","category_share","state_stores","target_stores","target_items","hhi_positive"):
+        x["g3_"+k]=past_market[k].iloc[-1]
+    for k in ("state_bottles","target_bottles"):
+        x["g3_growth_"+k]=past_market[k].iloc[-3:].mean()/past_market[k].iloc[-6:].mean()-1
+    x["g3_target_cv"]=past_market.target_bottles.iloc[-6:].std()/past_market.target_bottles.iloc[-6:].mean()
+    x["g4_month_sin"]=np.sin(2*np.pi*(m.month-1)/12)
+    x["g4_month_cos"]=np.cos(2*np.pi*(m.month-1)/12)
+    x["g4_days"]=m.days_in_month
+    holidays=USFederalHolidayCalendar().holidays(start=m.start_time,end=m.end_time).values.astype("datetime64[D]")
+    x["g4_business_days"]=np.busday_count(m.start_time.date(),(m+1).start_time.date(),holidays=holidays)
+    y=m.year
+    thanksgiving=pd.Timestamp(y,11,1)+pd.offsets.WeekOfMonth(week=3,weekday=3)
+    events=[pd.Timestamp(y,1,1),pd.Timestamp(y,5,5),pd.Timestamp(y,7,4),thanksgiving,pd.Timestamp(y,12,25),pd.Timestamp(y+1,1,1)]
+    x["g4_preholiday_days"]=sum(max(0,(min(m.end_time.normalize()+pd.Timedelta(days=1),h)-max(m.start_time,h-pd.Timedelta(days=14))).days) for h in events)
+    x["base_ewm"]=pd.DataFrame(q.T).ewm(halflife=3,adjust=False).mean().iloc[-1].to_numpy()
+    x["base_year"]=q[:,0]
+    x["base_seasonal3"]=historical.bottles.reindex(
+        pd.MultiIndex.from_product([pd.period_range(m-14,m-12,freq="M"),idx])).fillna(0).to_numpy().reshape(3,-1).mean(axis=0)
+    return x, seen, q, amounts
+
+
 def features(c, out, market_frame, item):
     start=pd.Period("2022-07","M")
     original=c.execute("SELECT * FROM read_parquet(?) WHERE month<'2026-11' ORDER BY month,item_no",
@@ -269,57 +324,7 @@ def features(c, out, market_frame, item):
     for m in pd.period_range(start,"2026-10",freq="M"):
         old=original[original.month.eq(m)]
         idx=pd.Index(old.item_no,name="item_no")
-        def grid(col,zero):
-            return order_grid(historical,idx,m,col,zero)
-        q,stores,share=[grid(x,True) for x in ("bottles","stores","share")]
-        seen=~np.isnan(grid("bottles",False))
-        amounts=grid("dollars",True)
-        x=pd.DataFrame(index=idx)
-        for lag in (1,2,3,6,12): x[f"g1_lag{lag}"]=q[:,-lag]
-        for n in (3,6,12):
-            x[f"g1_mean{n}"]=q[:,-n:].mean(axis=1)
-            x[f"g1_sd{n}"]=q[:,-n:].std(axis=1)
-            x[f"g1_seen{n}"]=seen[:,-n:].sum(axis=1)
-        x["g1_growth3_vs6"]=(x.g1_mean3-x.g1_mean6)/(1+x.g1_mean6.abs())
-        x["g1_growth6_vs12"]=(x.g1_mean6-x.g1_mean12)/(1+x.g1_mean12.abs())
-        x["g1_prior_year_vs_recent"]=(q[:,0]-x.g1_mean3)/(1+x.g1_mean3.abs())
-        past=item[item.month.lt(m)&item.item_no.isin(idx)]
-        agg=past.groupby("item_no")
-        x["g1_recency"]=m.ordinal-agg.month.max().map(lambda k:k.ordinal)
-        x["g1_history"]=agg.size()
-        x["g1_top10"]=past[past["rank"].le(10)].groupby("item_no").size().reindex(idx,fill_value=0)
-        x["g1_share1"]=share[:,-1]; x["g1_share3"]=share[:,-3:].mean(axis=1)
-        x["g1_stores1"]=stores[:,-1]; x["g1_stores3"]=stores[:,-3:].mean(axis=1)
-        x["g1_store_penetration"]=stores[:,-1]/market_frame.loc[m-1,"target_stores"]
-        x["g1_seen1"]=seen[:,-1].astype(int)
-        latest=spec[spec.mon.lt(str(m))&spec.item_no.isin(idx)].sort_values(
-            ["mon","lines","day","pack","bottle_volume_ml"]).drop_duplicates("item_no",keep="last").set_index("item_no")
-        x["g2_pack"]=latest.pack; x["g2_ml"]=latest.bottle_volume_ml; x["g2_vendor"]=latest.vendor
-        selected_prices=prices[prices.mon.between(str(m-6),str(m-1))].merge(
-              latest.reset_index()[["item_no","pack","bottle_volume_ml"]],on=["item_no","pack","bottle_volume_ml"])
-        x["optional_price"]=selected_prices.groupby("item_no").price.median()
-        any_price=set(prices.loc[prices.mon.between(str(m-6),str(m-1)),"item_no"])
-        x["optional_price_reason"]=np.where(x.optional_price.notna(),"available",
-            np.where(x.index.isin(any_price),"no positive priced line of selected spec","no positive priced line"))
-        past_market=market_frame.loc[:m-1]
-        for k in ("state_bottles","target_bottles","category_share","state_stores","target_stores","target_items","hhi_positive"):
-            x["g3_"+k]=past_market[k].iloc[-1]
-        for k in ("state_bottles","target_bottles"):
-            x["g3_growth_"+k]=past_market[k].iloc[-3:].mean()/past_market[k].iloc[-6:].mean()-1
-        x["g3_target_cv"]=past_market.target_bottles.iloc[-6:].std()/past_market.target_bottles.iloc[-6:].mean()
-        x["g4_month_sin"]=np.sin(2*np.pi*(m.month-1)/12)
-        x["g4_month_cos"]=np.cos(2*np.pi*(m.month-1)/12)
-        x["g4_days"]=m.days_in_month
-        holidays=USFederalHolidayCalendar().holidays(start=m.start_time,end=m.end_time).values.astype("datetime64[D]")
-        x["g4_business_days"]=np.busday_count(m.start_time.date(),(m+1).start_time.date(),holidays=holidays)
-        y=m.year
-        thanksgiving=pd.Timestamp(y,11,1)+pd.offsets.WeekOfMonth(week=3,weekday=3)
-        events=[pd.Timestamp(y,1,1),pd.Timestamp(y,5,5),pd.Timestamp(y,7,4),thanksgiving,pd.Timestamp(y,12,25),pd.Timestamp(y+1,1,1)]
-        x["g4_preholiday_days"]=sum(max(0,(min(m.end_time.normalize()+pd.Timedelta(days=1),h)-max(m.start_time,h-pd.Timedelta(days=14))).days) for h in events)
-        x["base_ewm"]=pd.DataFrame(q.T).ewm(halflife=3,adjust=False).mean().iloc[-1].to_numpy()
-        x["base_year"]=q[:,0]
-        x["base_seasonal3"]=historical.bottles.reindex(
-            pd.MultiIndex.from_product([pd.period_range(m-14,m-12,freq="M"),idx])).fillna(0).to_numpy().reshape(3,-1).mean(axis=0)
+        x,seen,q,amounts=feature_block(m,idx,item,historical,spec,prices,market_frame)
         frame=old.merge(x.reset_index(),on="item_no",validate="1:1")
         frame["month"]=str(m)
         frame["history_no_order_t1"]=~seen[:,-1]

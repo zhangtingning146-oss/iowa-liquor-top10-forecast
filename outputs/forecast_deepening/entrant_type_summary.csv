@@ -1,0 +1,5 @@
+﻿entrant_type,slots,distinct_items,first_seen_this_month,median_bottles_gain,median_store_gain,median_new_stores,concentrated_single_line
+first observed in past three months or current month,4,3,3,2304.0,4.0,4.0,4
+from below rank 20 or unranked,9,9,0,1052.0,11.0,47.0,0
+from ranks 11–20,5,5,0,520.0,6.0,37.0,0
+past Top 10 return,121,27,0,997.0,10.0,78.0,22

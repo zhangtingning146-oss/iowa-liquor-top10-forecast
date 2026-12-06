@@ -1,0 +1,31 @@
+{
+  "state": "candidates_for_user_decision",
+  "time_basis": "post-November-publication only, 2026-11-30 order cutoff",
+  "metric": "official full-category Precision@10 and linear-gain NDCG@10",
+  "candidates": {
+    "ridge_core": {
+      "basis": "Transparent demand-only control, 24-month window; no material separation from EWM in exploratory history.",
+      "components": {
+        "ridge_core": {"family":"ridge","group":"core","objective":"standard","window":24}
+      }
+    },
+    "ridge_intensity": {
+      "basis": "Strong validation results and higher entrant recall; exploratory NDCG below EWM. Keep as a candidate rather than asserting stable dominance.",
+      "components": {
+        "ridge_intensity": {"family":"ridge","group":"intensity","objective":"standard","window":24}
+      }
+    },
+    "ewm_rank": {
+      "basis": "Equal rank average of two fixed components. Small positive average in both periods and unchanged entrant counts.",
+      "components": {
+        "ewm":{"family":"ewm"},
+        "lgb_rank_d":{"family":"lgb_rank","group":"D","objective":"standard","window":24}
+      }
+    }
+  },
+  "baselines": {
+    "ewm":{"family":"ewm"},
+    "mean3":{"family":"mean3"},
+    "weighted6":{"family":"weighted6"}
+  }
+}

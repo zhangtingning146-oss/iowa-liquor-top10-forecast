@@ -1,0 +1,13 @@
+﻿split,model,group,mean,median
+exploratory,lgb_rank/stores/standard/24,added_group,0.006953184716783508,0.000809598370925757
+exploratory,lgb_rank/stores/standard/24,historical_attributes,0.0009444499721591328,0.0
+exploratory,lgb_rank/stores/standard/24,sku_history,0.908467971726033,0.9194165192910126
+exploratory,ridge/intensity/standard/24,added_group,0.09217667093140898,0.0695447846037115
+exploratory,ridge/intensity/standard/24,historical_attributes,0.002931179286492882,0.0
+exploratory,ridge/intensity/standard/24,sku_history,0.7557801142928735,0.7519551778428166
+validation,lgb_rank/stores/standard/24,added_group,-0.0005168283297625298,0.0014624438052598387
+validation,lgb_rank/stores/standard/24,historical_attributes,-0.0004295285717952971,0.0
+validation,lgb_rank/stores/standard/24,sku_history,0.8812542561780644,0.9065318921811423
+validation,ridge/intensity/standard/24,added_group,0.031151689079681195,0.02174844786951291
+validation,ridge/intensity/standard/24,historical_attributes,0.000822430485360123,0.0
+validation,ridge/intensity/standard/24,sku_history,0.8697245326933708,0.887206971065007

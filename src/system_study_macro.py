@@ -33,10 +33,11 @@ H10_SPECIAL = {
 }
 
 
-def download(series, vintage, raw):
-    params = dict(id=series, cosd="2020-01-01", coed="2026-10-31", vintage_date=str(vintage))
+def download(series, vintage, raw, through="2026-10-31"):
+    params = dict(id=series, cosd="2020-01-01", coed=through, vintage_date=str(vintage))
     url = "https://alfred.stlouisfed.org/graph/alfredgraph.csv?" + urlencode(params)
-    file = raw / f"{series}_{vintage}.csv"
+    suffix = "" if through=="2026-10-31" else "_through_"+through
+    file = raw / f"{series}_{vintage}{suffix}.csv"
     expected = f"{series}_{str(vintage).replace('-', '')}"
 
     def read(path):
@@ -82,8 +83,8 @@ def attempt(job):
         return series, vintage, None, dict(series=series, vintage=str(vintage), error=error_text(ex))
 
 
-def fx_calendar():
-    days = pd.date_range("2020-01-01", END.end_time.normalize(), freq="D")
+def fx_calendar(last=END):
+    days = pd.date_range("2020-01-01", last.end_time.normalize(), freq="D")
     holidays = USFederalHolidayCalendar().holidays(days.min(), days.max())
     expected = days[(days.weekday < 5) & ~days.isin(holidays)]
     for day, (open_day, _) in H10_SPECIAL.items():

@@ -1,0 +1,30 @@
+﻿feature,definition
+store_lag1,"Positive-purchase distinct stores, previous month"
+store_lag2,"Positive-purchase distinct stores, 2 months before"
+store_change,Previous month distinct stores minus 2 months before
+store_average3,Mean monthly distinct stores in prior 3 complete months
+store_average6,Mean monthly distinct stores in prior 6 complete months
+store_avg_change,Prior 3-month store average less prior 6-month average
+store_recent_new,Stores observed in prior 3 months but not prior months 4-6
+store_recent_stopped,Stores observed months 4-6 but not in prior 3 months
+store_recent_repeat,Stores observed across both 3-month windows
+store_recent_union,Distinct stores purchasing in prior 3 months
+store_consecutive,Store-set intersection of months t-1 and t-2
+store_all_three,"Stores with a positive purchase in each of t-1, t-2, t-3"
+store_overlap,Jaccard of consecutive months; zero state if both sets empty
+store_overlap_defined,Union of previous two store sets is nonempty
+store_category_coverage,Previous SKU stores / positive category stores
+int_defined,Previous month had identified stores and positive purchases
+int_positive,Previous month positive bottles; natural zero with no orders
+int_each,Previous month mean positive bottles per purchasing store; zero state if undefined
+int_median,Previous month median purchasing-store positive bottles; zero state if undefined
+int_sd,Previous month population SD across purchasing stores; zero state if undefined
+int_top_one,Largest store share; zero state when undefined
+int_top_five,Five largest stores share; zero state when undefined
+int_hhi,Previous month sum of squared positive store shares; zero state if undefined
+int_hhi_change,"Prior 3 minus 6 month average HHI, only months with defined HHI; zero state if neither window has a value"
+int_hhi_change_defined,There is at least one month with defined HHI in prior three months
+int_large_share,Previous month share of positive bottles from order lines of at least 24 bottles; zero state if no orders
+int_line_defined,Previous month had positive order lines
+int_order_average,Previous month mean positive bottles per positive order line; zero state if no orders
+int_lines,Previous month positive order-line count

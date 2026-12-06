@@ -1,0 +1,20 @@
+{
+  "source": "https://idh-be.iowa.gov/api/v1/datasets/1263/rows.csv",
+  "snapshot_published": "2026-12-05T18:24:01.310183-06:00",
+  "order_cutoff": "2026-11-30",
+  "month_start_information": "2026-11-30 end of day, Iowa time. November full export not yet available.",
+  "earliest_delayed_information": "2026-12-05T18:24:01.310183-06:00",
+  "source_archive_sha256": "d01725bbfca65293ae7d3f3dcbd4e95e6f88c59e8fc924d104f85824be47055f",
+  "local_official_database_sha256": "a8bac0ad4af9b20f886d9e0943f1d9987435f20e01b0484cc2ead503d5be005f",
+  "local_preparation_database_sha256": "51c57441be033a32c2bd0722ca5b895be84a91ffbf4e332f435146fe0c4cf444",
+  "archive_rows": 2243625,
+  "november_rows": 213861,
+  "november_days": 30,
+  "december_actual_inputs": 0,
+  "training_rows": 19650,
+  "training_end": "2026-11",
+  "december_candidates": 394,
+  "november_training_candidates": 385,
+  "prepared_at": "2026-12-06T03:42:31.860336-06:00",
+  "october_reference_values_reproduced": true
+}

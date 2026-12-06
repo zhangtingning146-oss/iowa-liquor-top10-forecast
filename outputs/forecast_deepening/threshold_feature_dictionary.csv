@@ -1,0 +1,14 @@
+﻿feature,definition
+th_distance,Lag 1 signed net bottles minus full-category lag 1 rank-10 bottles
+th_ratio,Lag 1 signed net bottles / full-category lag 1 rank-10 bottles
+th_distance3,Mean three calendar-month quantity less mean three rank-10 thresholds
+th_share_gap,Lag 1 signed category share less rank-10 category share
+th_near3,Count in prior 3 months purchasing at least 80% of the full-category rank-10 volume
+th_top15,Count true full-category ranks 1-15 in previous six months
+th_top20,Count true full-category ranks 1-20 in previous six months
+th_growth_gap,Signed quantity change from t-2 to t-1 less nonnegative t-2 shortfall to rank 10
+th_relative_store,SKU store change divided by prior category stores less category fractional change
+state_last_top,Historical last-month full-category Top 10 indicator
+state_recent,First observed category order occurred within previous 3 months
+state_return,Was Top 10 before last month; outside Top 10 last month
+state_prior_top6,Number of Top 10 months in prior six months
