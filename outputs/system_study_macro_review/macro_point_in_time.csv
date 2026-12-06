@@ -1,0 +1,521 @@
+﻿series,month,macro_vintage,observation_month,value,lag_months,selection_status,release_date,previous_day,release_verified,error,first_alfred_date,publisher_release_date,publisher_source,release_date_status,legally_available,proved_released_by
+IAUR,2022-07,2022-06-30,2022-05,2.7,2,observed,2022-06-17,2022-06-16,True,,2022-06-17,,,ALFRED first observed vintage,True,2022-06-30
+IAUR,2022-08,2022-07-31,2022-06,2.6,2,observed,2022-07-22,2022-07-21,True,,2022-07-22,2022-07-22,https://www.bls.gov/news.release/archives/laus_07222022.htm,ALFRED first observed vintage,True,2022-07-31
+IAUR,2022-09,2022-08-31,2022-07,2.5,2,observed,2022-08-19,2022-08-18,True,,2022-08-19,2022-08-19,https://www.bls.gov/news.release/archives/laus_08192022.htm,ALFRED first observed vintage,True,2022-08-31
+IAUR,2022-10,2022-09-30,2022-08,2.6,2,observed,2022-09-16,2022-09-15,True,,2022-09-16,2022-09-16,https://www.bls.gov/news.release/archives/laus_09162022.htm,ALFRED first observed vintage,True,2022-09-30
+IAUR,2022-11,2022-10-31,2022-09,2.7,2,observed,2022-10-21,,False,curl exit 22 (saved historic probe),,2022-10-21,https://www.bls.gov/news.release/archives/laus_10212022.htm,publisher archive,True,2022-10-31
+IAUR,2022-12,2022-11-30,2022-10,2.9,2,observed,2022-11-18,,False,curl exit 22 (saved historic probe),,2022-11-18,https://www.bls.gov/news.release/archives/laus_11182022.htm,publisher archive,True,2022-11-30
+IAUR,2023-01,2022-12-31,2022-11,3.1,2,observed,2022-12-16,,False,curl exit 22 (saved historic probe),,2022-12-16,https://www.bls.gov/news.release/archives/laus_12162022.htm,publisher archive,True,2022-12-31
+IAUR,2023-02,2023-01-31,2022-12,3.1,2,observed,2023-01-24,2023-01-23,True,,2023-01-24,,,ALFRED first observed vintage,True,2023-01-31
+IAUR,2023-03,2023-02-28,2022-12,3.1,3,observed,2023-01-24,2023-01-23,True,,2023-01-24,,,ALFRED first observed vintage,True,2023-02-28
+IAUR,2023-04,2023-03-31,2023-02,2.9,2,observed,2023-03-24,2023-03-23,True,,2023-03-24,,,ALFRED first observed vintage,True,2023-03-31
+IAUR,2023-05,2023-04-30,2023-03,2.8,2,observed,2023-04-21,2023-04-20,True,,2023-04-21,,,ALFRED first observed vintage,True,2023-04-30
+IAUR,2023-06,2023-05-31,2023-04,2.7,2,observed,2023-05-19,2023-05-18,True,,2023-05-19,,,ALFRED first observed vintage,True,2023-05-31
+IAUR,2023-07,2023-06-30,2023-05,2.7,2,observed,2023-06-16,2023-06-15,True,,2023-06-16,,,ALFRED first observed vintage,True,2023-06-30
+IAUR,2023-08,2023-07-31,2023-06,2.7,2,observed,2023-07-21,2023-07-20,True,,2023-07-21,,,ALFRED first observed vintage,True,2023-07-31
+IAUR,2023-09,2023-08-31,2023-07,2.7,2,observed,2023-08-18,2023-08-17,True,,2023-08-18,,,ALFRED first observed vintage,True,2023-08-31
+IAUR,2023-10,2023-09-30,2023-08,2.9,2,observed,2023-09-19,2023-09-18,True,,2023-09-19,,,ALFRED first observed vintage,True,2023-09-30
+IAUR,2023-11,2023-10-31,2023-09,3.0,2,observed,2023-10-20,2023-10-19,True,,2023-10-20,,,ALFRED first observed vintage,True,2023-10-31
+IAUR,2023-12,2023-11-30,2023-10,3.2,2,observed,2023-11-17,2023-11-16,True,,2023-11-17,,,ALFRED first observed vintage,True,2023-11-30
+IAUR,2024-01,2023-12-31,2023-11,3.3,2,observed,2023-12-22,2023-12-21,True,,2023-12-22,,,ALFRED first observed vintage,True,2023-12-31
+IAUR,2024-02,2024-01-31,2023-12,3.2,2,observed,2024-01-23,2024-01-22,True,,2024-01-23,,,ALFRED first observed vintage,True,2024-01-31
+IAUR,2024-03,2024-02-29,2023-12,3.2,3,observed,2024-01-23,2024-01-22,True,,2024-01-23,,,ALFRED first observed vintage,True,2024-02-29
+IAUR,2024-04,2024-03-31,2024-02,2.9,2,observed,2024-03-22,2024-03-21,True,,2024-03-22,,,ALFRED first observed vintage,True,2024-03-31
+IAUR,2024-05,2024-04-30,2024-03,2.9,2,observed,2024-04-19,2024-04-18,True,,2024-04-19,,,ALFRED first observed vintage,True,2024-04-30
+IAUR,2024-06,2024-05-31,2024-04,2.8,2,observed,2024-05-17,2024-05-16,True,,2024-05-17,,,ALFRED first observed vintage,True,2024-05-31
+IAUR,2024-07,2024-06-30,2024-05,2.8,2,observed,2024-06-25,2024-06-24,True,,2024-06-25,,,ALFRED first observed vintage,True,2024-06-30
+IAUR,2024-08,2024-07-31,2024-06,2.8,2,observed,2024-07-19,2024-07-18,True,,2024-07-19,,,ALFRED first observed vintage,True,2024-07-31
+IAUR,2024-09,2024-08-31,2024-07,2.8,2,observed,2024-08-16,2024-08-15,True,,2024-08-16,,,ALFRED first observed vintage,True,2024-08-31
+IAUR,2024-10,2024-09-30,2024-08,2.9,2,observed,2024-09-20,2024-09-19,True,,2024-09-20,,,ALFRED first observed vintage,True,2024-09-30
+IAUR,2024-11,2024-10-31,2024-09,2.9,2,observed,2024-10-22,2024-10-21,True,,2024-10-22,,,ALFRED first observed vintage,True,2024-10-31
+IAUR,2024-12,2024-11-30,2024-10,3.0,2,observed,2024-11-19,2024-11-18,True,,2024-11-19,,,ALFRED first observed vintage,True,2024-11-30
+IAUR,2025-01,2024-12-31,2024-11,3.1,2,observed,2024-12-20,2024-12-19,True,,2024-12-20,,,ALFRED first observed vintage,True,2024-12-31
+IAUR,2025-02,2025-01-31,2024-12,3.2,2,observed,2025-01-28,2025-01-27,True,,2025-01-28,,,ALFRED first observed vintage,True,2025-01-31
+IAUR,2025-03,2025-02-28,2024-12,3.2,3,observed,2025-01-28,2025-01-27,True,,2025-01-28,,,ALFRED first observed vintage,True,2025-02-28
+IAUR,2025-04,2025-03-31,2025-02,3.3,2,observed,2025-03-28,2025-03-27,True,,2025-03-28,,,ALFRED first observed vintage,True,2025-03-31
+IAUR,2025-05,2025-04-30,2025-03,3.4,2,observed,2025-04-18,2025-04-17,True,,2025-04-18,,,ALFRED first observed vintage,True,2025-04-30
+IAUR,2025-06,2025-05-31,2025-04,3.5,2,observed,2025-05-21,,False,curl exit 22 (saved historic probe),,2025-05-21,https://www.bls.gov/news.release/archives/laus_05212025.htm,publisher archive,True,2025-05-31
+IAUR,2025-07,2025-06-30,2025-05,3.6,2,observed,2025-06-24,,False,curl exit 22 (saved historic probe),,2025-06-24,https://www.bls.gov/news.release/archives/laus_06242025.htm,publisher archive,True,2025-06-30
+IAUR,2025-08,2025-07-31,2025-06,3.7,2,observed,2025-07-18,,False,curl exit 22 (saved historic probe),,2025-07-18,https://www.bls.gov/news.release/archives/laus_07182025.htm,publisher archive,True,2025-07-31
+IAUR,2025-09,2025-08-31,2025-07,3.7,2,observed,2025-08-19,,False,curl exit 22 (saved historic probe),,2025-08-19,https://www.bls.gov/news.release/archives/laus_08192025.htm,publisher archive,True,2025-08-31
+IAUR,2025-10,2025-09-30,2025-08,3.8,2,observed,2025-09-19,,False,curl exit 22 (saved historic probe),,2025-09-19,https://www.bls.gov/news.release/archives/laus_09192025.htm,publisher archive,True,2025-09-30
+IAUR,2025-11,2025-10-31,2025-08,3.8,3,observed,2025-09-19,,False,curl exit 22 (saved historic probe),,2025-09-19,https://www.bls.gov/news.release/archives/laus_09192025.htm,publisher archive,True,2025-10-31
+IAUR,2025-12,2025-11-30,2025-08,3.8,4,observed,2025-09-19,,False,curl exit 22 (saved historic probe),,2025-09-19,https://www.bls.gov/news.release/archives/laus_09192025.htm,publisher archive,True,2025-11-30
+IAUR,2026-01,2025-12-31,2025-09,3.7,4,observed,2025-12-11,,False,curl exit 22 (saved historic probe),,2025-12-11,https://www.bls.gov/news.release/archives/laus_12112025.htm,publisher archive,True,2025-12-31
+IAUR,2026-02,2026-01-31,2025-12,3.5,2,observed,2026-01-27,,False,curl exit 22 (saved historic probe),,2026-01-27,https://www.bls.gov/news.release/archives/laus_01272026.htm,publisher archive,True,2026-01-31
+IAUR,2026-03,2026-02-28,2025-12,3.5,3,observed,2026-01-27,,False,curl exit 22 (saved historic probe),,2026-01-27,https://www.bls.gov/news.release/archives/laus_01272026.htm,publisher archive,True,2026-02-28
+IAUR,2026-04,2026-03-31,2025-12,3.5,4,observed,2026-01-27,,False,curl exit 22 (saved historic probe),,2026-01-27,https://www.bls.gov/news.release/archives/laus_01272026.htm,publisher archive,True,2026-03-31
+IAUR,2026-05,2026-04-30,2026-02,3.4,3,observed,2026-04-22,,False,curl exit 22 (saved historic probe),,2026-04-22,https://www.bls.gov/news.release/archives/laus_04222026.htm,publisher archive,True,2026-04-30
+IAUR,2026-06,2026-05-31,2026-04,3.3,2,observed,2026-05-22,,False,curl exit 22 (saved historic probe),,2026-05-22,https://www.bls.gov/news.release/archives/laus_05222026.htm,publisher archive,True,2026-05-31
+IAUR,2026-07,2026-06-30,2026-05,3.2,2,observed,2026-06-23,,False,curl exit 22 (saved historic probe),,2026-06-23,https://www.bls.gov/news.release/archives/laus_06232026.htm,publisher archive,True,2026-06-30
+IAUR,2026-08,2026-07-31,2026-06,3.2,2,observed,2026-07-21,,False,curl exit 22 (saved historic probe),,2026-07-21,https://www.bls.gov/news.release/archives/laus_07212026.htm,publisher archive,True,2026-07-31
+IAUR,2026-09,2026-08-31,2026-07,3.2,2,observed,2026-08-21,,False,curl exit 22 (saved historic probe),,2026-08-21,https://www.bls.gov/news.release/archives/laus_08212026.htm,publisher archive,True,2026-08-31
+IAUR,2026-10,2026-09-30,2026-08,3.2,2,observed,2026-09-18,,False,curl exit 22 (saved historic probe),,2026-09-18,https://www.bls.gov/news.release/archives/laus_09182026.htm,publisher archive,True,2026-09-30
+UNRATE,2022-07,2022-06-30,2022-05,3.6,2,observed,2022-06-03,2022-06-02,True,,2022-06-03,,,ALFRED first observed vintage,True,2022-06-30
+UNRATE,2022-08,2022-07-31,2022-06,3.6,2,observed,2022-07-08,2022-07-07,True,,2022-07-08,,,ALFRED first observed vintage,True,2022-07-31
+UNRATE,2022-09,2022-08-31,2022-07,3.5,2,observed,2022-08-05,2022-08-04,True,,2022-08-05,2022-08-05,https://www.bls.gov/news.release/archives/empsit_08052022.htm,ALFRED first observed vintage,True,2022-08-31
+UNRATE,2022-10,2022-09-30,2022-08,3.7,2,observed,2022-09-02,2022-09-01,True,,2022-09-02,2022-09-02,https://www.bls.gov/news.release/archives/empsit_09022022.htm,ALFRED first observed vintage,True,2022-09-30
+UNRATE,2022-11,2022-10-31,2022-09,3.5,2,observed,2022-10-07,,False,curl exit 22 (saved historic probe),,2022-10-07,https://www.bls.gov/news.release/archives/empsit_10072022.htm,publisher archive,True,2022-10-31
+UNRATE,2022-12,2022-11-30,2022-10,3.7,2,observed,2022-11-04,,False,curl exit 22 (saved historic probe),,2022-11-04,https://www.bls.gov/news.release/archives/empsit_11042022.htm,publisher archive,True,2022-11-30
+UNRATE,2023-01,2022-12-31,2022-11,3.7,2,observed,2022-12-02,,False,curl exit 22 (saved historic probe),,2022-12-02,https://www.bls.gov/news.release/archives/empsit_12022022.htm,publisher archive,True,2022-12-31
+UNRATE,2023-02,2023-01-31,2022-12,3.5,2,observed,2023-01-06,2023-01-05,True,,2023-01-06,2023-01-06,https://www.bls.gov/news.release/archives/empsit_01062023.htm,ALFRED first observed vintage,True,2023-01-31
+UNRATE,2023-03,2023-02-28,2023-01,3.4,2,observed,2023-02-03,2023-02-02,True,,2023-02-03,,,ALFRED first observed vintage,True,2023-02-28
+UNRATE,2023-04,2023-03-31,2023-02,3.6,2,observed,2023-03-10,2023-03-09,True,,2023-03-10,,,ALFRED first observed vintage,True,2023-03-31
+UNRATE,2023-05,2023-04-30,2023-03,3.5,2,observed,2023-04-07,2023-04-06,True,,2023-04-07,,,ALFRED first observed vintage,True,2023-04-30
+UNRATE,2023-06,2023-05-31,2023-04,3.4,2,observed,2023-05-05,2023-05-04,True,,2023-05-05,,,ALFRED first observed vintage,True,2023-05-31
+UNRATE,2023-07,2023-06-30,2023-05,3.7,2,observed,2023-06-02,2023-06-01,True,,2023-06-02,,,ALFRED first observed vintage,True,2023-06-30
+UNRATE,2023-08,2023-07-31,2023-06,3.6,2,observed,2023-07-07,2023-07-06,True,,2023-07-07,,,ALFRED first observed vintage,True,2023-07-31
+UNRATE,2023-09,2023-08-31,2023-07,3.5,2,observed,2023-08-04,2023-08-03,True,,2023-08-04,,,ALFRED first observed vintage,True,2023-08-31
+UNRATE,2023-10,2023-09-30,2023-08,3.8,2,observed,2023-09-01,2023-08-31,True,,2023-09-01,,,ALFRED first observed vintage,True,2023-09-30
+UNRATE,2023-11,2023-10-31,2023-09,3.8,2,observed,2023-10-06,2023-10-05,True,,2023-10-06,,,ALFRED first observed vintage,True,2023-10-31
+UNRATE,2023-12,2023-11-30,2023-10,3.9,2,observed,2023-11-03,2023-11-02,True,,2023-11-03,,,ALFRED first observed vintage,True,2023-11-30
+UNRATE,2024-01,2023-12-31,2023-11,3.7,2,observed,2023-12-08,2023-12-07,True,,2023-12-08,,,ALFRED first observed vintage,True,2023-12-31
+UNRATE,2024-02,2024-01-31,2023-12,3.7,2,observed,2024-01-05,2024-01-04,True,,2024-01-05,,,ALFRED first observed vintage,True,2024-01-31
+UNRATE,2024-03,2024-02-29,2024-01,3.7,2,observed,2024-02-02,2024-02-01,True,,2024-02-02,,,ALFRED first observed vintage,True,2024-02-29
+UNRATE,2024-04,2024-03-31,2024-02,3.9,2,observed,2024-03-08,2024-03-07,True,,2024-03-08,2024-03-08,https://www.bls.gov/news.release/archives/empsit_03082024.htm,ALFRED first observed vintage,True,2024-03-31
+UNRATE,2024-05,2024-04-30,2024-03,3.8,2,observed,2024-04-05,,False,curl exit 22 (saved historic probe),,2024-04-05,https://www.bls.gov/news.release/archives/empsit_04052024.htm,publisher archive,True,2024-04-30
+UNRATE,2024-06,2024-05-31,2024-04,3.9,2,observed,2024-05-03,2024-05-02,True,,2024-05-03,,,ALFRED first observed vintage,True,2024-05-31
+UNRATE,2024-07,2024-06-30,2024-05,4.0,2,observed,2024-06-07,2024-06-06,True,,2024-06-07,,,ALFRED first observed vintage,True,2024-06-30
+UNRATE,2024-08,2024-07-31,2024-06,4.1,2,observed,2024-07-05,2024-07-04,True,,2024-07-05,,,ALFRED first observed vintage,True,2024-07-31
+UNRATE,2024-09,2024-08-31,2024-07,4.3,2,observed,2024-08-02,2024-08-01,True,,2024-08-02,,,ALFRED first observed vintage,True,2024-08-31
+UNRATE,2024-10,2024-09-30,2024-08,4.2,2,observed,2024-09-06,2024-09-05,True,,2024-09-06,,,ALFRED first observed vintage,True,2024-09-30
+UNRATE,2024-11,2024-10-31,2024-09,4.1,2,observed,2024-10-04,2024-10-03,True,,2024-10-04,,,ALFRED first observed vintage,True,2024-10-31
+UNRATE,2024-12,2024-11-30,2024-10,4.1,2,observed,2024-11-01,2024-10-31,True,,2024-11-01,,,ALFRED first observed vintage,True,2024-11-30
+UNRATE,2025-01,2024-12-31,2024-11,4.2,2,observed,2024-12-06,2024-12-05,True,,2024-12-06,,,ALFRED first observed vintage,True,2024-12-31
+UNRATE,2025-02,2025-01-31,2024-12,4.1,2,observed,2025-01-10,2025-01-09,True,,2025-01-10,,,ALFRED first observed vintage,True,2025-01-31
+UNRATE,2025-03,2025-02-28,2025-01,4.0,2,observed,2025-02-07,2025-02-06,True,,2025-02-07,,,ALFRED first observed vintage,True,2025-02-28
+UNRATE,2025-04,2025-03-31,2025-02,4.1,2,observed,2025-03-07,2025-03-06,True,,2025-03-07,,,ALFRED first observed vintage,True,2025-03-31
+UNRATE,2025-05,2025-04-30,2025-03,4.2,2,observed,2025-04-04,2025-04-03,True,,2025-04-04,,,ALFRED first observed vintage,True,2025-04-30
+UNRATE,2025-06,2025-05-31,2025-04,4.2,2,observed,2025-05-02,2025-05-01,True,,2025-05-02,,,ALFRED first observed vintage,True,2025-05-31
+UNRATE,2025-07,2025-06-30,2025-05,4.2,2,observed,2025-06-06,,False,curl exit 22 (saved historic probe),,2025-06-06,https://www.bls.gov/news.release/archives/empsit_06062025.htm,publisher archive,True,2025-06-30
+UNRATE,2025-08,2025-07-31,2025-06,4.1,2,observed,2025-07-03,,False,curl exit 22 (saved historic probe),,2025-07-03,https://www.bls.gov/news.release/archives/empsit_07032025.htm,publisher archive,True,2025-07-31
+UNRATE,2025-09,2025-08-31,2025-07,4.2,2,observed,2025-08-01,,False,curl exit 22 (saved historic probe),,2025-08-01,https://www.bls.gov/news.release/archives/empsit_08012025.htm,publisher archive,True,2025-08-31
+UNRATE,2025-10,2025-09-30,2025-08,4.3,2,observed,2025-09-05,,False,curl exit 22 (saved historic probe),,2025-09-05,https://www.bls.gov/news.release/archives/empsit_09052025.htm,publisher archive,True,2025-09-30
+UNRATE,2025-11,2025-10-31,2025-08,4.3,3,observed,2025-09-05,,False,curl exit 22 (saved historic probe),,2025-09-05,https://www.bls.gov/news.release/archives/empsit_09052025.htm,publisher archive,True,2025-10-31
+UNRATE,2025-12,2025-11-30,2025-09,4.4,3,observed,2025-11-20,,False,curl exit 22 (saved historic probe),,2025-11-20,https://www.bls.gov/news.release/archives/empsit_11202025.htm,publisher archive,True,2025-11-30
+UNRATE,2026-01,2025-12-31,2025-11,4.6,2,observed,2025-12-16,,False,curl exit 22 (saved historic probe),,2025-12-16,https://www.bls.gov/news.release/archives/empsit_12162025.htm,publisher archive,True,2025-12-31
+UNRATE,2026-02,2026-01-31,2025-12,4.4,2,observed,2026-01-09,,False,curl exit 22 (saved historic probe),,2026-01-09,https://www.bls.gov/news.release/archives/empsit_01092026.htm,publisher archive,True,2026-01-31
+UNRATE,2026-03,2026-02-28,2026-01,4.3,2,observed,2026-02-11,,False,curl exit 22 (saved historic probe),,2026-02-11,https://www.bls.gov/news.release/archives/empsit_02112026.htm,publisher archive,True,2026-02-28
+UNRATE,2026-04,2026-03-31,2026-02,4.4,2,observed,2026-03-06,,False,curl exit 22 (saved historic probe),,2026-03-06,https://www.bls.gov/news.release/archives/empsit_03062026.htm,publisher archive,True,2026-03-31
+UNRATE,2026-05,2026-04-30,2026-03,4.3,2,observed,2026-04-03,,False,curl exit 22 (saved historic probe),,2026-04-03,https://www.bls.gov/news.release/archives/empsit_04032026.htm,publisher archive,True,2026-04-30
+UNRATE,2026-06,2026-05-31,2026-04,4.3,2,observed,2026-05-08,,False,curl exit 22 (saved historic probe),,2026-05-08,https://www.bls.gov/news.release/archives/empsit_05082026.htm,publisher archive,True,2026-05-31
+UNRATE,2026-07,2026-06-30,2026-05,4.3,2,observed,2026-06-05,,False,curl exit 22 (saved historic probe),,2026-06-05,https://www.bls.gov/news.release/archives/empsit_06052026.htm,publisher archive,True,2026-06-30
+UNRATE,2026-08,2026-07-31,2026-06,4.2,2,observed,2026-07-02,,False,curl exit 22 (saved historic probe),,2026-07-02,https://www.bls.gov/news.release/archives/empsit_07022026.htm,publisher archive,True,2026-07-31
+UNRATE,2026-09,2026-08-31,2026-07,4.1,2,observed,2026-08-07,,False,curl exit 22 (saved historic probe),,2026-08-07,https://www.bls.gov/news.release/archives/empsit_08072026.htm,publisher archive,True,2026-08-31
+UNRATE,2026-10,2026-09-30,2026-08,4.1,2,observed,2026-09-04,,False,curl exit 22 (saved historic probe),,2026-09-04,https://www.bls.gov/news.release/archives/empsit_09042026.htm,publisher archive,True,2026-09-30
+IANA,2022-07,2022-06-30,2022-05,1565.0,2,observed,2022-06-17,2022-06-16,True,,2022-06-17,,,ALFRED first observed vintage,True,2022-06-30
+IANA,2022-08,2022-07-31,2022-06,1572.8,2,observed,2022-07-22,2022-07-21,True,,2022-07-22,2022-07-22,https://www.bls.gov/news.release/archives/laus_07222022.htm,ALFRED first observed vintage,True,2022-07-31
+IANA,2022-09,2022-08-31,2022-07,1575.2,2,observed,2022-08-19,2022-08-18,True,,2022-08-19,2022-08-19,https://www.bls.gov/news.release/archives/laus_08192022.htm,ALFRED first observed vintage,True,2022-08-31
+IANA,2022-10,2022-09-30,2022-08,1578.2,2,observed,2022-09-16,,False,curl exit 22 (saved historic probe),,2022-09-16,https://www.bls.gov/news.release/archives/laus_09162022.htm,publisher archive,True,2022-09-30
+IANA,2022-11,2022-10-31,2022-09,1577.4,2,observed,2022-10-21,,False,curl exit 22 (saved historic probe),,2022-10-21,https://www.bls.gov/news.release/archives/laus_10212022.htm,publisher archive,True,2022-10-31
+IANA,2022-12,2022-11-30,2022-10,1584.6,2,observed,2022-11-18,,False,curl exit 22 (saved historic probe),,2022-11-18,https://www.bls.gov/news.release/archives/laus_11182022.htm,publisher archive,True,2022-11-30
+IANA,2023-01,2022-12-31,2022-11,1586.1,2,observed,2022-12-16,,False,curl exit 22 (saved historic probe),,2022-12-16,https://www.bls.gov/news.release/archives/laus_12162022.htm,publisher archive,True,2022-12-31
+IANA,2023-02,2023-01-31,2022-12,1587.5,2,observed,2023-01-24,2023-01-23,True,,2023-01-24,,,ALFRED first observed vintage,True,2023-01-31
+IANA,2023-03,2023-02-28,2022-12,1587.5,3,observed,2023-01-24,2023-01-23,True,,2023-01-24,,,ALFRED first observed vintage,True,2023-02-28
+IANA,2023-04,2023-03-31,2023-02,1590.3,2,observed,2023-03-24,2023-03-23,True,,2023-03-24,,,ALFRED first observed vintage,True,2023-03-31
+IANA,2023-05,2023-04-30,2023-03,1592.9,2,observed,2023-04-21,2023-04-20,True,,2023-04-21,,,ALFRED first observed vintage,True,2023-04-30
+IANA,2023-06,2023-05-31,2023-04,1592.8,2,observed,2023-05-19,2023-05-18,True,,2023-05-19,,,ALFRED first observed vintage,True,2023-05-31
+IANA,2023-07,2023-06-30,2023-05,1596.4,2,observed,2023-06-16,2023-06-15,True,,2023-06-16,,,ALFRED first observed vintage,True,2023-06-30
+IANA,2023-08,2023-07-31,2023-06,1595.7,2,observed,2023-07-21,2023-07-20,True,,2023-07-21,,,ALFRED first observed vintage,True,2023-07-31
+IANA,2023-09,2023-08-31,2023-07,1585.4,2,observed,2023-08-18,2023-08-17,True,,2023-08-18,,,ALFRED first observed vintage,True,2023-08-31
+IANA,2023-10,2023-09-30,2023-08,1588.0,2,observed,2023-09-19,2023-09-18,True,,2023-09-19,,,ALFRED first observed vintage,True,2023-09-30
+IANA,2023-11,2023-10-31,2023-09,1585.2,2,observed,2023-10-20,2023-10-19,True,,2023-10-20,,,ALFRED first observed vintage,True,2023-10-31
+IANA,2023-12,2023-11-30,2023-10,1585.1,2,observed,2023-11-17,2023-11-16,True,,2023-11-17,,,ALFRED first observed vintage,True,2023-11-30
+IANA,2024-01,2023-12-31,2023-11,1591.5,2,observed,2023-12-22,2023-12-21,True,,2023-12-22,,,ALFRED first observed vintage,True,2023-12-31
+IANA,2024-02,2024-01-31,2023-12,1593.2,2,observed,2024-01-23,2024-01-22,True,,2024-01-23,,,ALFRED first observed vintage,True,2024-01-31
+IANA,2024-03,2024-02-29,2023-12,1593.2,3,observed,2024-01-23,2024-01-22,True,,2024-01-23,,,ALFRED first observed vintage,True,2024-02-29
+IANA,2024-04,2024-03-31,2024-02,1607.2,2,observed,2024-03-22,2024-03-21,True,,2024-03-22,,,ALFRED first observed vintage,True,2024-03-31
+IANA,2024-05,2024-04-30,2024-03,1612.5,2,observed,2024-04-19,2024-04-18,True,,2024-04-19,,,ALFRED first observed vintage,True,2024-04-30
+IANA,2024-06,2024-05-31,2024-04,1610.8,2,observed,2024-05-17,2024-05-16,True,,2024-05-17,,,ALFRED first observed vintage,True,2024-05-31
+IANA,2024-07,2024-06-30,2024-05,1611.3,2,observed,2024-06-25,2024-06-24,True,,2024-06-25,,,ALFRED first observed vintage,True,2024-06-30
+IANA,2024-08,2024-07-31,2024-06,1610.0,2,observed,2024-07-19,2024-07-18,True,,2024-07-19,,,ALFRED first observed vintage,True,2024-07-31
+IANA,2024-09,2024-08-31,2024-07,1608.7,2,observed,2024-08-16,2024-08-15,True,,2024-08-16,,,ALFRED first observed vintage,True,2024-08-31
+IANA,2024-10,2024-09-30,2024-08,1609.4,2,observed,2024-09-20,2024-09-19,True,,2024-09-20,,,ALFRED first observed vintage,True,2024-09-30
+IANA,2024-11,2024-10-31,2024-09,1603.6,2,observed,2024-10-22,2024-10-21,True,,2024-10-22,,,ALFRED first observed vintage,True,2024-10-31
+IANA,2024-12,2024-11-30,2024-10,1600.2,2,observed,2024-11-19,2024-11-18,True,,2024-11-19,,,ALFRED first observed vintage,True,2024-11-30
+IANA,2025-01,2024-12-31,2024-11,1599.3,2,observed,2024-12-20,2024-12-19,True,,2024-12-20,,,ALFRED first observed vintage,True,2024-12-31
+IANA,2025-02,2025-01-31,2024-12,1606.2,2,observed,2025-01-28,2025-01-27,True,,2025-01-28,,,ALFRED first observed vintage,True,2025-01-31
+IANA,2025-03,2025-02-28,2024-12,1606.2,3,observed,2025-01-28,2025-01-27,True,,2025-01-28,,,ALFRED first observed vintage,True,2025-02-28
+IANA,2025-04,2025-03-31,2025-02,1594.8,2,observed,2025-03-28,2025-03-27,True,,2025-03-28,,,ALFRED first observed vintage,True,2025-03-31
+IANA,2025-05,2025-04-30,2025-03,1592.3,2,observed,2025-04-18,2025-04-17,True,,2025-04-18,,,ALFRED first observed vintage,True,2025-04-30
+IANA,2025-06,2025-05-31,2025-04,1599.2,2,observed,2025-05-21,2025-05-20,True,,2025-05-21,2025-05-21,https://www.bls.gov/news.release/archives/laus_05212025.htm,ALFRED first observed vintage,True,2025-05-31
+IANA,2025-07,2025-06-30,2025-05,1593.3,2,observed,2025-06-24,,False,curl exit 22 (saved historic probe),,2025-06-24,https://www.bls.gov/news.release/archives/laus_06242025.htm,publisher archive,True,2025-06-30
+IANA,2025-08,2025-07-31,2025-06,1590.7,2,observed,2025-07-18,,False,curl exit 22 (saved historic probe),,2025-07-18,https://www.bls.gov/news.release/archives/laus_07182025.htm,publisher archive,True,2025-07-31
+IANA,2025-09,2025-08-31,2025-07,1591.5,2,observed,2025-08-19,,False,curl exit 22 (saved historic probe),,2025-08-19,https://www.bls.gov/news.release/archives/laus_08192025.htm,publisher archive,True,2025-08-31
+IANA,2025-10,2025-09-30,2025-08,1594.6,2,observed,2025-09-19,,False,curl exit 22 (saved historic probe),,2025-09-19,https://www.bls.gov/news.release/archives/laus_09192025.htm,publisher archive,True,2025-09-30
+IANA,2025-11,2025-10-31,2025-08,1594.6,3,observed,2025-09-19,,False,curl exit 22 (saved historic probe),,2025-09-19,https://www.bls.gov/news.release/archives/laus_09192025.htm,publisher archive,True,2025-10-31
+IANA,2025-12,2025-11-30,2025-08,1594.6,4,observed,2025-09-19,,False,curl exit 22 (saved historic probe),,2025-09-19,https://www.bls.gov/news.release/archives/laus_09192025.htm,publisher archive,True,2025-11-30
+IANA,2026-01,2025-12-31,2025-09,1598.3,4,observed,2025-12-11,,False,curl exit 22 (saved historic probe),,2025-12-11,https://www.bls.gov/news.release/archives/laus_12112025.htm,publisher archive,True,2025-12-31
+IANA,2026-02,2026-01-31,2025-12,1595.5,2,observed,2026-01-27,,False,curl exit 22 (saved historic probe),,2026-01-27,https://www.bls.gov/news.release/archives/laus_01272026.htm,publisher archive,True,2026-01-31
+IANA,2026-03,2026-02-28,2025-12,1595.5,3,observed,2026-01-27,,False,curl exit 22 (saved historic probe),,2026-01-27,https://www.bls.gov/news.release/archives/laus_01272026.htm,publisher archive,True,2026-02-28
+IANA,2026-04,2026-03-31,2025-12,1595.5,4,observed,2026-01-27,,False,curl exit 22 (saved historic probe),,2026-01-27,https://www.bls.gov/news.release/archives/laus_01272026.htm,publisher archive,True,2026-03-31
+IANA,2026-05,2026-04-30,2026-02,1576.4,3,observed,2026-04-22,,False,curl exit 22 (saved historic probe),,2026-04-22,https://www.bls.gov/news.release/archives/laus_04222026.htm,publisher archive,True,2026-04-30
+IANA,2026-06,2026-05-31,2026-04,1580.3,2,observed,2026-05-22,,False,curl exit 22 (saved historic probe),,2026-05-22,https://www.bls.gov/news.release/archives/laus_05222026.htm,publisher archive,True,2026-05-31
+IANA,2026-07,2026-06-30,2026-05,1584.5,2,observed,2026-06-23,,False,curl exit 22 (saved historic probe),,2026-06-23,https://www.bls.gov/news.release/archives/laus_06232026.htm,publisher archive,True,2026-06-30
+IANA,2026-08,2026-07-31,2026-06,1584.1,2,observed,2026-07-21,,False,curl exit 22 (saved historic probe),,2026-07-21,https://www.bls.gov/news.release/archives/laus_07212026.htm,publisher archive,True,2026-07-31
+IANA,2026-09,2026-08-31,2026-07,1583.1,2,observed,2026-08-21,,False,curl exit 22 (saved historic probe),,2026-08-21,https://www.bls.gov/news.release/archives/laus_08212026.htm,publisher archive,True,2026-08-31
+IANA,2026-10,2026-09-30,2026-08,1585.8,2,observed,2026-09-18,,False,curl exit 22 (saved historic probe),,2026-09-18,https://www.bls.gov/news.release/archives/laus_09182026.htm,publisher archive,True,2026-09-30
+IALEIH,2022-07,2022-06-30,2022-05,138.1,2,observed,2022-06-17,2022-06-16,True,,2022-06-17,,,ALFRED first observed vintage,True,2022-06-30
+IALEIH,2022-08,2022-07-31,2022-06,142.1,2,observed,2022-07-22,2022-07-21,True,,2022-07-22,,,ALFRED first observed vintage,True,2022-07-31
+IALEIH,2022-09,2022-08-31,2022-07,141.2,2,observed,2022-08-19,2022-08-18,True,,2022-08-19,,,ALFRED first observed vintage,True,2022-08-31
+IALEIH,2022-10,2022-09-30,2022-08,143.0,2,observed,2022-09-16,2022-09-15,True,,2022-09-16,,,ALFRED first observed vintage,True,2022-09-30
+IALEIH,2022-11,2022-10-31,2022-09,142.9,2,observed,2022-10-21,2022-10-20,True,,2022-10-21,,,ALFRED first observed vintage,True,2022-10-31
+IALEIH,2022-12,2022-11-30,2022-10,147.2,2,observed,2022-11-18,2022-11-17,True,,2022-11-18,,,ALFRED first observed vintage,True,2022-11-30
+IALEIH,2023-01,2022-12-31,2022-11,149.5,2,observed,2022-12-16,2022-12-15,True,,2022-12-16,,,ALFRED first observed vintage,True,2022-12-31
+IALEIH,2023-02,2023-01-31,2022-12,148.0,2,observed,2023-01-24,2023-01-23,True,,2023-01-24,,,ALFRED first observed vintage,True,2023-01-31
+IALEIH,2023-03,2023-02-28,2022-12,148.0,3,observed,2023-01-24,2023-01-23,True,,2023-01-24,,,ALFRED first observed vintage,True,2023-02-28
+IALEIH,2023-04,2023-03-31,2023-02,141.2,2,observed,2023-03-24,2023-03-23,True,,2023-03-24,,,ALFRED first observed vintage,True,2023-03-31
+IALEIH,2023-05,2023-04-30,2023-03,141.4,2,observed,2023-04-21,2023-04-20,True,,2023-04-21,,,ALFRED first observed vintage,True,2023-04-30
+IALEIH,2023-06,2023-05-31,2023-04,140.1,2,observed,2023-05-19,2023-05-18,True,,2023-05-19,,,ALFRED first observed vintage,True,2023-05-31
+IALEIH,2023-07,2023-06-30,2023-05,141.4,2,observed,2023-06-16,2023-06-15,True,,2023-06-16,,,ALFRED first observed vintage,True,2023-06-30
+IALEIH,2023-08,2023-07-31,2023-06,145.5,2,observed,2023-07-21,2023-07-20,True,,2023-07-21,,,ALFRED first observed vintage,True,2023-07-31
+IALEIH,2023-09,2023-08-31,2023-07,140.2,2,observed,2023-08-18,2023-08-17,True,,2023-08-18,,,ALFRED first observed vintage,True,2023-08-31
+IALEIH,2023-10,2023-09-30,2023-08,143.9,2,observed,2023-09-19,2023-09-18,True,,2023-09-19,,,ALFRED first observed vintage,True,2023-09-30
+IALEIH,2023-11,2023-10-31,2023-09,141.5,2,observed,2023-10-20,2023-10-19,True,,2023-10-20,,,ALFRED first observed vintage,True,2023-10-31
+IALEIH,2023-12,2023-11-30,2023-10,141.9,2,observed,2023-11-17,2023-11-16,True,,2023-11-17,,,ALFRED first observed vintage,True,2023-11-30
+IALEIH,2024-01,2023-12-31,2023-11,141.9,2,observed,2023-12-22,2023-12-21,True,,2023-12-22,,,ALFRED first observed vintage,True,2023-12-31
+IALEIH,2024-02,2024-01-31,2023-12,142.7,2,observed,2024-01-23,2024-01-22,True,,2024-01-23,,,ALFRED first observed vintage,True,2024-01-31
+IALEIH,2024-03,2024-02-29,2023-12,142.7,3,observed,2024-01-23,2024-01-22,True,,2024-01-23,,,ALFRED first observed vintage,True,2024-02-29
+IALEIH,2024-04,2024-03-31,2024-02,145.4,2,observed,2024-03-22,2024-03-21,True,,2024-03-22,,,ALFRED first observed vintage,True,2024-03-31
+IALEIH,2024-05,2024-04-30,2024-03,145.0,2,observed,2024-04-19,2024-04-18,True,,2024-04-19,,,ALFRED first observed vintage,True,2024-04-30
+IALEIH,2024-06,2024-05-31,2024-04,146.2,2,observed,2024-05-17,2024-05-16,True,,2024-05-17,,,ALFRED first observed vintage,True,2024-05-31
+IALEIH,2024-07,2024-06-30,2024-05,146.7,2,observed,2024-06-25,2024-06-24,True,,2024-06-25,,,ALFRED first observed vintage,True,2024-06-30
+IALEIH,2024-08,2024-07-31,2024-06,145.8,2,observed,2024-07-19,2024-07-18,True,,2024-07-19,,,ALFRED first observed vintage,True,2024-07-31
+IALEIH,2024-09,2024-08-31,2024-07,145.8,2,observed,2024-08-16,2024-08-15,True,,2024-08-16,,,ALFRED first observed vintage,True,2024-08-31
+IALEIH,2024-10,2024-09-30,2024-08,145.1,2,observed,2024-09-20,2024-09-19,True,,2024-09-20,,,ALFRED first observed vintage,True,2024-09-30
+IALEIH,2024-11,2024-10-31,2024-09,147.0,2,observed,2024-10-22,2024-10-21,True,,2024-10-22,,,ALFRED first observed vintage,True,2024-10-31
+IALEIH,2024-12,2024-11-30,2024-10,147.7,2,observed,2024-11-19,2024-11-18,True,,2024-11-19,,,ALFRED first observed vintage,True,2024-11-30
+IALEIH,2025-01,2024-12-31,2024-11,147.3,2,observed,2024-12-20,2024-12-19,True,,2024-12-20,,,ALFRED first observed vintage,True,2024-12-31
+IALEIH,2025-02,2025-01-31,2024-12,147.7,2,observed,2025-01-28,2025-01-27,True,,2025-01-28,,,ALFRED first observed vintage,True,2025-01-31
+IALEIH,2025-03,2025-02-28,2024-12,147.7,3,observed,2025-01-28,2025-01-27,True,,2025-01-28,,,ALFRED first observed vintage,True,2025-02-28
+IALEIH,2025-04,2025-03-31,2025-02,143.3,2,observed,2025-03-28,2025-03-27,True,,2025-03-28,,,ALFRED first observed vintage,True,2025-03-31
+IALEIH,2025-05,2025-04-30,2025-03,142.0,2,observed,2025-04-18,2025-04-17,True,,2025-04-18,,,ALFRED first observed vintage,True,2025-04-30
+IALEIH,2025-06,2025-05-31,2025-04,142.7,2,observed,2025-05-21,2025-05-20,True,,2025-05-21,,,ALFRED first observed vintage,True,2025-05-31
+IALEIH,2025-07,2025-06-30,2025-05,142.3,2,observed,2025-06-24,2025-06-23,True,,2025-06-24,,,ALFRED first observed vintage,True,2025-06-30
+IALEIH,2025-08,2025-07-31,2025-06,136.6,2,observed,2025-07-18,2025-07-17,True,,2025-07-18,,,ALFRED first observed vintage,True,2025-07-31
+IALEIH,2025-09,2025-08-31,2025-07,139.5,2,observed,2025-08-19,2025-08-18,True,,2025-08-19,,,ALFRED first observed vintage,True,2025-08-31
+IALEIH,2025-10,2025-09-30,2025-08,140.8,2,observed,2025-09-19,2025-09-18,True,,2025-09-19,,,ALFRED first observed vintage,True,2025-09-30
+IALEIH,2025-11,2025-10-31,2025-08,140.8,3,observed,2025-09-19,2025-09-18,True,,2025-09-19,,,ALFRED first observed vintage,True,2025-10-31
+IALEIH,2025-12,2025-11-30,2025-08,140.8,4,observed,2025-09-19,2025-09-18,True,,2025-09-19,,,ALFRED first observed vintage,True,2025-11-30
+IALEIH,2026-01,2025-12-31,2025-09,140.4,4,observed,2025-12-11,2025-12-10,True,,2025-12-11,,,ALFRED first observed vintage,True,2025-12-31
+IALEIH,2026-02,2026-01-31,2025-12,138.9,2,observed,2026-01-27,2026-01-26,True,,2026-01-27,,,ALFRED first observed vintage,True,2026-01-31
+IALEIH,2026-03,2026-02-28,2025-12,138.9,3,observed,2026-01-27,2026-01-26,True,,2026-01-27,,,ALFRED first observed vintage,True,2026-02-28
+IALEIH,2026-04,2026-03-31,2025-12,138.9,4,observed,2026-01-27,2026-01-26,True,,2026-01-27,,,ALFRED first observed vintage,True,2026-03-31
+IALEIH,2026-05,2026-04-30,2026-02,139.2,3,observed,2026-04-22,2026-04-21,True,,2026-04-22,,,ALFRED first observed vintage,True,2026-04-30
+IALEIH,2026-06,2026-05-31,2026-04,141.6,2,observed,2026-05-22,2026-05-21,True,,2026-05-22,,,ALFRED first observed vintage,True,2026-05-31
+IALEIH,2026-07,2026-06-30,2026-05,142.1,2,observed,2026-06-23,2026-06-22,True,,2026-06-23,,,ALFRED first observed vintage,True,2026-06-30
+IALEIH,2026-08,2026-07-31,2026-06,142.2,2,observed,2026-07-21,2026-07-20,True,,2026-07-21,,,ALFRED first observed vintage,True,2026-07-31
+IALEIH,2026-09,2026-08-31,2026-07,141.6,2,observed,2026-08-21,2026-08-20,True,,2026-08-21,,,ALFRED first observed vintage,True,2026-08-31
+IALEIH,2026-10,2026-09-30,2026-08,142.0,2,observed,2026-09-18,2026-09-17,True,,2026-09-18,,,ALFRED first observed vintage,True,2026-09-30
+DSPIC96,2022-07,2022-06-30,2022-05,15144.8,2,observed,2022-06-30,2022-06-29,True,,2022-06-30,,,ALFRED first observed vintage,True,2022-06-30
+DSPIC96,2022-08,2022-07-31,2022-06,15104.8,2,observed,2022-07-29,2022-07-28,True,,2022-07-29,,,ALFRED first observed vintage,True,2022-07-31
+DSPIC96,2022-09,2022-08-31,2022-07,15145.6,2,observed,2022-08-26,2022-08-25,True,,2022-08-26,,,ALFRED first observed vintage,True,2022-08-31
+DSPIC96,2022-10,2022-09-30,2022-08,15093.2,2,observed,2022-09-30,2022-09-29,True,,2022-09-30,,,ALFRED first observed vintage,True,2022-09-30
+DSPIC96,2022-11,2022-10-31,2022-09,15130.2,2,observed,2022-10-28,,False,curl exit 22 (saved historic probe),,2022-10-28,https://bea.gov/news/blog/2022-10-28/personal-income-and-outlays-september-2022,publisher archive,True,2022-10-31
+DSPIC96,2022-12,2022-11-30,2022-09,15130.2,3,observed,2022-10-28,,False,curl exit 22 (saved historic probe),,2022-10-28,https://bea.gov/news/blog/2022-10-28/personal-income-and-outlays-september-2022,publisher archive,True,2022-11-30
+DSPIC96,2023-01,2022-12-31,2022-11,15157.7,2,observed,2022-12-23,2022-12-22,True,,2022-12-23,,,ALFRED first observed vintage,True,2022-12-31
+DSPIC96,2023-02,2023-01-31,2022-12,15213.0,2,observed,2023-01-27,2023-01-26,True,,2023-01-27,,,ALFRED first observed vintage,True,2023-01-31
+DSPIC96,2023-03,2023-02-28,2023-01,15567.9,2,observed,2023-02-24,2023-02-23,True,,2023-02-24,,,ALFRED first observed vintage,True,2023-02-28
+DSPIC96,2023-04,2023-03-31,2023-02,15621.5,2,observed,2023-03-31,2023-03-30,True,,2023-03-31,,,ALFRED first observed vintage,True,2023-03-31
+DSPIC96,2023-05,2023-04-30,2023-03,15660.3,2,observed,2023-04-28,2023-04-27,True,,2023-04-28,,,ALFRED first observed vintage,True,2023-04-30
+DSPIC96,2023-06,2023-05-31,2023-04,15566.4,2,observed,2023-05-26,2023-05-25,True,,2023-05-26,,,ALFRED first observed vintage,True,2023-05-31
+DSPIC96,2023-07,2023-06-30,2023-05,15636.0,2,observed,2023-06-30,2023-06-29,True,,2023-06-30,,,ALFRED first observed vintage,True,2023-06-30
+DSPIC96,2023-08,2023-07-31,2023-06,15683.9,2,observed,2023-07-28,2023-07-27,True,,2023-07-28,,,ALFRED first observed vintage,True,2023-07-31
+DSPIC96,2023-09,2023-08-31,2023-07,15673.5,2,observed,2023-08-31,2023-08-30,True,,2023-08-31,,,ALFRED first observed vintage,True,2023-08-31
+DSPIC96,2023-10,2023-09-30,2023-08,16758.5,2,observed,2023-09-29,2023-09-28,True,,2023-09-29,,,ALFRED first observed vintage,True,2023-09-30
+DSPIC96,2023-11,2023-10-31,2023-09,16751.4,2,observed,2023-10-27,2023-10-26,True,,2023-10-27,,,ALFRED first observed vintage,True,2023-10-31
+DSPIC96,2023-12,2023-11-30,2023-10,16848.7,2,observed,2023-11-30,2023-11-29,True,,2023-11-30,,,ALFRED first observed vintage,True,2023-11-30
+DSPIC96,2024-01,2023-12-31,2023-11,16919.9,2,observed,2023-12-22,2023-12-21,True,,2023-12-22,,,ALFRED first observed vintage,True,2023-12-31
+DSPIC96,2024-02,2024-01-31,2023-12,16950.8,2,observed,2024-01-26,2024-01-25,True,,2024-01-26,,,ALFRED first observed vintage,True,2024-01-31
+DSPIC96,2024-03,2024-02-29,2024-01,16949.9,2,observed,2024-02-29,2024-02-28,True,,2024-02-29,,,ALFRED first observed vintage,True,2024-02-29
+DSPIC96,2024-04,2024-03-31,2024-02,16931.6,2,observed,2024-03-29,2024-03-28,True,,2024-03-29,,,ALFRED first observed vintage,True,2024-03-31
+DSPIC96,2024-05,2024-04-30,2024-03,16961.3,2,observed,2024-04-26,2024-04-25,True,,2024-04-26,,,ALFRED first observed vintage,True,2024-04-30
+DSPIC96,2024-06,2024-05-31,2024-04,16938.2,2,observed,2024-05-31,2024-05-30,True,,2024-05-31,,,ALFRED first observed vintage,True,2024-05-31
+DSPIC96,2024-07,2024-06-30,2024-05,16999.6,2,observed,2024-06-28,2024-06-27,True,,2024-06-28,,,ALFRED first observed vintage,True,2024-06-30
+DSPIC96,2024-08,2024-07-31,2024-06,16984.4,2,observed,2024-07-26,2024-07-25,True,,2024-07-26,,,ALFRED first observed vintage,True,2024-07-31
+DSPIC96,2024-09,2024-08-31,2024-07,17002.0,2,observed,2024-08-30,2024-08-29,True,,2024-08-30,,,ALFRED first observed vintage,True,2024-08-31
+DSPIC96,2024-10,2024-09-30,2024-08,17614.0,2,observed,2024-09-27,2024-09-26,True,,2024-09-27,,,ALFRED first observed vintage,True,2024-09-30
+DSPIC96,2024-11,2024-10-31,2024-09,17636.6,2,observed,2024-10-31,2024-10-30,True,,2024-10-31,,,ALFRED first observed vintage,True,2024-10-31
+DSPIC96,2024-12,2024-11-30,2024-10,17620.4,2,observed,2024-11-27,2024-11-26,True,,2024-11-27,,,ALFRED first observed vintage,True,2024-11-30
+DSPIC96,2025-01,2024-12-31,2024-11,17684.4,2,observed,2024-12-20,2024-12-19,True,,2024-12-20,,,ALFRED first observed vintage,True,2024-12-31
+DSPIC96,2025-02,2025-01-31,2024-12,17687.7,2,observed,2025-01-31,2025-01-30,True,,2025-01-31,,,ALFRED first observed vintage,True,2025-01-31
+DSPIC96,2025-03,2025-02-28,2025-01,17744.1,2,observed,2025-02-28,2025-02-27,True,,2025-02-28,,,ALFRED first observed vintage,True,2025-02-28
+DSPIC96,2025-04,2025-03-31,2025-02,17756.2,2,observed,2025-03-28,2025-03-27,True,,2025-03-28,,,ALFRED first observed vintage,True,2025-03-31
+DSPIC96,2025-05,2025-04-30,2025-03,17786.1,2,observed,2025-04-30,2025-04-29,True,,2025-04-30,,,ALFRED first observed vintage,True,2025-04-30
+DSPIC96,2025-06,2025-05-31,2025-04,17978.7,2,observed,2025-05-30,,False,curl exit 22 (saved historic probe),,2025-05-30,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-05-31
+DSPIC96,2025-07,2025-06-30,2025-05,17806.5,2,observed,2025-06-27,,False,curl exit 22 (saved historic probe),,2025-06-27,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-06-30
+DSPIC96,2025-08,2025-07-31,2025-06,17809.1,2,observed,2025-07-31,,False,curl exit 22 (saved historic probe),,2025-07-31,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-07-31
+DSPIC96,2025-09,2025-08-31,2025-07,17850.8,2,observed,2025-08-29,,False,curl exit 22 (saved historic probe),,2025-08-29,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-08-31
+DSPIC96,2025-10,2025-09-30,2025-08,18097.2,2,observed,2025-09-26,,False,curl exit 22 (saved historic probe),,2025-09-26,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-09-30
+DSPIC96,2025-11,2025-10-31,2025-08,18097.2,3,observed,2025-09-26,,False,curl exit 22 (saved historic probe),,2025-09-26,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-10-31
+DSPIC96,2025-12,2025-11-30,2025-08,18097.2,4,observed,2025-09-26,,False,curl exit 22 (saved historic probe),,2025-09-26,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-11-30
+DSPIC96,2026-01,2025-12-31,2025-09,18040.2,4,observed,2025-12-05,,False,curl exit 22 (saved historic probe),,2025-12-05,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2025-12-31
+DSPIC96,2026-02,2026-01-31,2025-11,18031.2,3,observed,2026-01-22,,False,curl exit 22 (saved historic probe),,2026-01-22,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-01-31
+DSPIC96,2026-03,2026-02-28,2025-12,18032.2,3,observed,2026-02-20,,False,curl exit 22 (saved historic probe),,2026-02-20,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-02-28
+DSPIC96,2026-04,2026-03-31,2026-01,18203.2,3,observed,2026-03-13,,False,curl exit 22 (saved historic probe),,2026-03-13,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-03-31
+DSPIC96,2026-05,2026-04-30,2026-03,18108.7,2,observed,2026-04-30,,False,curl exit 22 (saved historic probe),,2026-04-30,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-04-30
+DSPIC96,2026-06,2026-05-31,2026-04,17932.6,2,observed,2026-05-28,,False,curl exit 22 (saved historic probe),,2026-05-28,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-05-31
+DSPIC96,2026-07,2026-06-30,2026-05,17983.8,2,observed,2026-06-25,,False,curl exit 22 (saved historic probe),,2026-06-25,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-06-30
+DSPIC96,2026-08,2026-07-31,2026-06,18056.1,2,observed,2026-07-30,,False,curl exit 22 (saved historic probe),,2026-07-30,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-07-31
+DSPIC96,2026-09,2026-08-31,2026-07,18122.5,2,observed,2026-08-26,,False,curl exit 22 (saved historic probe),,2026-08-26,https://www.bea.gov/news/archive?field_related_product_target_id=716,publisher archive,True,2026-08-31
+DSPIC96,2026-10,2026-09-30,2026-08,18410.5,2,observed,2026-09-30,,False,curl exit 22 (saved historic probe),,2026-09-30,https://www.bea.gov/news/2026/personal-income-and-outlays-August-2026,publisher archive,True,2026-09-30
+UMCSENT,2022-07,2022-06-30,2022-06,50.0,1,observed,2022-06-24,2022-06-23,True,,2022-06-24,2022-06-24,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2022-06-30
+UMCSENT,2022-08,2022-07-31,2022-07,51.5,1,observed,2022-07-29,2022-07-28,True,,2022-07-29,2022-07-29,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2022-07-31
+UMCSENT,2022-09,2022-08-31,2022-08,58.2,1,observed,2022-08-26,2022-08-25,True,,2022-08-26,2022-08-26,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2022-08-31
+UMCSENT,2022-10,2022-09-30,2022-09,58.6,1,observed,2022-09-30,2022-09-29,True,,2022-09-30,2022-09-30,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2022-09-30
+UMCSENT,2022-11,2022-10-31,2022-10,59.9,1,observed,2022-10-28,,False,curl exit 22 (saved historic probe),,2022-10-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2022-10-31
+UMCSENT,2022-12,2022-11-30,2022-11,56.8,1,observed,2022-11-23,,False,curl exit 22 (saved historic probe),,2022-11-23,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2022-11-30
+UMCSENT,2023-01,2022-12-31,2022-12,59.7,1,observed,2022-12-23,,False,curl exit 22 (saved historic probe),,2022-12-23,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2022-12-31
+UMCSENT,2023-02,2023-01-31,2023-01,64.9,1,observed,2023-01-27,2023-01-26,True,,2023-01-27,2023-01-27,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-01-31
+UMCSENT,2023-03,2023-02-28,2023-02,67.0,1,observed,2023-02-24,2023-02-23,True,,2023-02-24,2023-02-24,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-02-28
+UMCSENT,2023-04,2023-03-31,2023-03,62.0,1,observed,2023-03-31,2023-03-30,True,,2023-03-31,2023-03-31,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-03-31
+UMCSENT,2023-05,2023-04-30,2023-04,63.5,1,observed,2023-04-28,2023-04-27,True,,2023-04-28,2023-04-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-04-30
+UMCSENT,2023-06,2023-05-31,2023-05,59.2,1,observed,2023-05-26,2023-05-25,True,,2023-05-26,2023-05-26,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-05-31
+UMCSENT,2023-07,2023-06-30,2023-06,64.4,1,observed,2023-06-30,2023-06-29,True,,2023-06-30,2023-06-30,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-06-30
+UMCSENT,2023-08,2023-07-31,2023-07,71.6,1,observed,2023-07-28,2023-07-27,True,,2023-07-28,2023-07-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-07-31
+UMCSENT,2023-09,2023-08-31,2023-08,69.5,1,observed,2023-08-25,2023-08-24,True,,2023-08-25,2023-08-25,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-08-31
+UMCSENT,2023-10,2023-09-30,2023-09,67.9,1,observed,2023-09-29,2023-09-28,True,,2023-09-29,2023-09-29,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-09-30
+UMCSENT,2023-11,2023-10-31,2023-10,63.8,1,observed,2023-10-27,2023-10-26,True,,2023-10-27,2023-10-27,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-10-31
+UMCSENT,2023-12,2023-11-30,2023-11,61.3,1,observed,2023-11-22,2023-11-21,True,,2023-11-22,2023-11-22,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-11-30
+UMCSENT,2024-01,2023-12-31,2023-12,69.7,1,observed,2023-12-22,2023-12-21,True,,2023-12-22,2023-12-22,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2023-12-31
+UMCSENT,2024-02,2024-01-31,2023-12,69.7,2,observed,2023-12-22,2023-12-21,True,,2023-12-22,2023-12-22,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-01-31
+UMCSENT,2024-03,2024-02-29,2024-01,79.0,2,observed,2024-02-02,2024-02-01,True,,2024-02-02,2024-02-02,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-02-29
+UMCSENT,2024-04,2024-03-31,2024-03,79.4,1,observed,2024-03-28,2024-03-27,True,,2024-03-28,2024-03-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-03-31
+UMCSENT,2024-05,2024-04-30,2024-04,77.2,1,observed,2024-04-26,2024-04-25,True,,2024-04-26,2024-04-26,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-04-30
+UMCSENT,2024-06,2024-05-31,2024-05,69.1,1,observed,2024-05-24,2024-05-23,True,,2024-05-24,2024-05-24,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-05-31
+UMCSENT,2024-07,2024-06-30,2024-06,68.2,1,observed,2024-06-28,2024-06-27,True,,2024-06-28,2024-06-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-06-30
+UMCSENT,2024-08,2024-07-31,2024-07,66.4,1,observed,2024-07-26,2024-07-25,True,,2024-07-26,2024-07-26,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-07-31
+UMCSENT,2024-09,2024-08-31,2024-08,67.9,1,observed,2024-08-30,2024-08-29,True,,2024-08-30,2024-08-30,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-08-31
+UMCSENT,2024-10,2024-09-30,2024-09,70.1,1,observed,2024-09-27,2024-09-26,True,,2024-09-27,2024-09-27,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-09-30
+UMCSENT,2024-11,2024-10-31,2024-10,70.5,1,observed,2024-10-25,2024-10-24,True,,2024-10-25,2024-10-25,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-10-31
+UMCSENT,2024-12,2024-11-30,2024-11,71.8,1,observed,2024-11-22,2024-11-21,True,,2024-11-22,2024-11-22,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2024-11-30
+UMCSENT,2025-01,2024-12-31,2024-12,74.0,1,observed,2024-12-20,,False,curl exit 22 (saved historic probe),,2024-12-20,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2024-12-31
+UMCSENT,2025-02,2025-01-31,2025-01,71.7,1,observed,2025-01-24,2025-01-23,True,,2025-01-24,2025-01-24,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2025-01-31
+UMCSENT,2025-03,2025-02-28,2025-02,64.7,1,observed,2025-02-21,2025-02-20,True,,2025-02-21,2025-02-21,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2025-02-28
+UMCSENT,2025-04,2025-03-31,2025-03,57.0,1,observed,2025-03-28,2025-03-27,True,,2025-03-28,2025-03-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2025-03-31
+UMCSENT,2025-05,2025-04-30,2025-04,52.2,1,observed,2025-04-25,,False,curl exit 22 (saved historic probe),,2025-04-25,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-04-30
+UMCSENT,2025-06,2025-05-31,2025-05,52.2,1,observed,2025-05-30,2025-05-29,True,,2025-05-30,2025-05-30,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,ALFRED first observed vintage,True,2025-05-31
+UMCSENT,2025-07,2025-06-30,2025-06,60.7,1,observed,2025-06-27,,False,curl exit 22 (saved historic probe),,2025-06-27,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-06-30
+UMCSENT,2025-08,2025-07-31,2025-06,60.7,2,observed,2025-06-27,,False,curl exit 22 (saved historic probe),,2025-06-27,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-07-31
+UMCSENT,2025-09,2025-08-31,2025-08,58.2,1,observed,2025-08-29,,False,curl exit 22 (saved historic probe),,2025-08-29,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-08-31
+UMCSENT,2025-10,2025-09-30,2025-09,55.1,1,observed,2025-09-26,,False,curl exit 22 (saved historic probe),,2025-09-26,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-09-30
+UMCSENT,2025-11,2025-10-31,2025-10,53.6,1,observed,2025-10-24,,False,curl exit 22 (saved historic probe),,2025-10-24,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-10-31
+UMCSENT,2025-12,2025-11-30,2025-11,51.0,1,observed,2025-11-21,,False,curl exit 22 (saved historic probe),,2025-11-21,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-11-30
+UMCSENT,2026-01,2025-12-31,2025-12,52.9,1,observed,2025-12-19,,False,curl exit 22 (saved historic probe),,2025-12-19,https://data.sca.isr.umich.edu/fetchdoc.php?docid=75443,publisher archive,True,2025-12-31
+UMCSENT,2026-02,2026-01-31,2026-01,56.4,1,observed,2026-01-23,,False,curl exit 22 (saved historic probe),,2026-01-23,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-01-31
+UMCSENT,2026-03,2026-02-28,2026-02,56.6,1,observed,2026-02-20,,False,curl exit 22 (saved historic probe),,2026-02-20,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-02-28
+UMCSENT,2026-04,2026-03-31,2026-03,53.3,1,observed,2026-03-27,,False,curl exit 22 (saved historic probe),,2026-03-27,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-03-31
+UMCSENT,2026-05,2026-04-30,2026-04,49.8,1,observed,2026-04-24,,False,curl exit 22 (saved historic probe),,2026-04-24,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-04-30
+UMCSENT,2026-06,2026-05-31,2026-05,44.8,1,observed,2026-05-22,,False,curl exit 22 (saved historic probe),,2026-05-22,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-05-31
+UMCSENT,2026-07,2026-06-30,2026-06,49.5,1,observed,2026-06-26,,False,curl exit 22 (saved historic probe),,2026-06-26,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-06-30
+UMCSENT,2026-08,2026-07-31,2026-07,55.2,1,observed,2026-07-31,,False,curl exit 22 (saved historic probe),,2026-07-31,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-07-31
+UMCSENT,2026-09,2026-08-31,2026-08,51.7,1,observed,2026-08-28,,False,curl exit 22 (saved historic probe),,2026-08-28,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-08-31
+UMCSENT,2026-10,2026-09-30,2026-09,48.1,1,observed,2026-09-25,,False,curl exit 22 (saved historic probe),,2026-09-25,https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628,publisher archive,True,2026-09-30
+CUUR0000SEFW,2022-07,2022-06-30,2022-05,217.797,2,observed,2022-06-10,2022-06-09,True,,2022-06-10,,,ALFRED first observed vintage,True,2022-06-30
+CUUR0000SEFW,2022-08,2022-07-31,2022-06,218.948,2,observed,2022-07-13,2022-07-12,True,,2022-07-13,2022-07-13,https://www.bls.gov/news.release/archives/cpi_07132022.htm,ALFRED first observed vintage,True,2022-07-31
+CUUR0000SEFW,2022-09,2022-08-31,2022-07,219.597,2,observed,2022-08-10,2022-08-09,True,,2022-08-10,2022-08-10,https://www.bls.gov/news.release/archives/cpi_08102022.htm,ALFRED first observed vintage,True,2022-08-31
+CUUR0000SEFW,2022-10,2022-09-30,2022-08,220.654,2,observed,2022-09-13,,False,curl exit 22 (saved historic probe),,2022-09-13,https://www.bls.gov/news.release/archives/cpi_09132022.htm,publisher archive,True,2022-09-30
+CUUR0000SEFW,2022-11,2022-10-31,2022-09,220.343,2,observed,2022-10-13,,False,curl exit 22 (saved historic probe),,2022-10-13,https://www.bls.gov/news.release/archives/cpi_10132022.htm,publisher archive,True,2022-10-31
+CUUR0000SEFW,2022-12,2022-11-30,2022-10,221.624,2,observed,2022-11-10,,False,curl exit 22 (saved historic probe),,2022-11-10,https://www.bls.gov/news.release/archives/cpi_11102022.htm,publisher archive,True,2022-11-30
+CUUR0000SEFW,2023-01,2022-12-31,2022-11,223.272,2,observed,2022-12-13,,False,curl exit 22 (saved historic probe),,2022-12-13,https://www.bls.gov/news.release/archives/cpi_12132022.htm,publisher archive,True,2022-12-31
+CUUR0000SEFW,2023-02,2023-01-31,2022-12,223.765,2,observed,2023-01-12,2023-01-11,True,,2023-01-12,,,ALFRED first observed vintage,True,2023-01-31
+CUUR0000SEFW,2023-03,2023-02-28,2023-01,224.865,2,observed,2023-02-14,2023-02-13,True,,2023-02-14,,,ALFRED first observed vintage,True,2023-02-28
+CUUR0000SEFW,2023-04,2023-03-31,2023-02,225.402,2,observed,2023-03-14,2023-03-13,True,,2023-03-14,,,ALFRED first observed vintage,True,2023-03-31
+CUUR0000SEFW,2023-05,2023-04-30,2023-03,225.297,2,observed,2023-04-12,2023-04-11,True,,2023-04-12,,,ALFRED first observed vintage,True,2023-04-30
+CUUR0000SEFW,2023-06,2023-05-31,2023-04,225.46,2,observed,2023-05-10,2023-05-09,True,,2023-05-10,,,ALFRED first observed vintage,True,2023-05-31
+CUUR0000SEFW,2023-07,2023-06-30,2023-05,226.231,2,observed,2023-06-13,2023-06-12,True,,2023-06-13,,,ALFRED first observed vintage,True,2023-06-30
+CUUR0000SEFW,2023-08,2023-07-31,2023-06,225.916,2,observed,2023-07-12,2023-07-11,True,,2023-07-12,,,ALFRED first observed vintage,True,2023-07-31
+CUUR0000SEFW,2023-09,2023-08-31,2023-07,225.602,2,observed,2023-08-10,2023-08-09,True,,2023-08-10,,,ALFRED first observed vintage,True,2023-08-31
+CUUR0000SEFW,2023-10,2023-09-30,2023-08,225.922,2,observed,2023-09-13,2023-09-12,True,,2023-09-13,,,ALFRED first observed vintage,True,2023-09-30
+CUUR0000SEFW,2023-11,2023-10-31,2023-09,226.791,2,observed,2023-10-12,2023-10-11,True,,2023-10-12,,,ALFRED first observed vintage,True,2023-10-31
+CUUR0000SEFW,2023-12,2023-11-30,2023-10,227.524,2,observed,2023-11-14,2023-11-13,True,,2023-11-14,,,ALFRED first observed vintage,True,2023-11-30
+CUUR0000SEFW,2024-01,2023-12-31,2023-11,226.591,2,observed,2023-12-12,2023-12-11,True,,2023-12-12,,,ALFRED first observed vintage,True,2023-12-31
+CUUR0000SEFW,2024-02,2024-01-31,2023-12,226.415,2,observed,2024-01-11,2024-01-10,True,,2024-01-11,,,ALFRED first observed vintage,True,2024-01-31
+CUUR0000SEFW,2024-03,2024-02-29,2024-01,227.588,2,observed,2024-02-13,2024-02-12,True,,2024-02-13,,,ALFRED first observed vintage,True,2024-02-29
+CUUR0000SEFW,2024-04,2024-03-31,2024-02,229.53,2,observed,2024-03-12,2024-03-11,True,,2024-03-12,,,ALFRED first observed vintage,True,2024-03-31
+CUUR0000SEFW,2024-05,2024-04-30,2024-03,229.101,2,observed,2024-04-10,2024-04-09,True,,2024-04-10,,,ALFRED first observed vintage,True,2024-04-30
+CUUR0000SEFW,2024-06,2024-05-31,2024-04,229.006,2,observed,2024-05-15,2024-05-14,True,,2024-05-15,,,ALFRED first observed vintage,True,2024-05-31
+CUUR0000SEFW,2024-07,2024-06-30,2024-05,229.407,2,observed,2024-06-12,2024-06-11,True,,2024-06-12,,,ALFRED first observed vintage,True,2024-06-30
+CUUR0000SEFW,2024-08,2024-07-31,2024-06,229.78,2,observed,2024-07-11,2024-07-10,True,,2024-07-11,,,ALFRED first observed vintage,True,2024-07-31
+CUUR0000SEFW,2024-09,2024-08-31,2024-07,230.011,2,observed,2024-08-14,2024-08-13,True,,2024-08-14,2024-08-14,https://www.bls.gov/news.release/archives/cpi_08142024.htm,ALFRED first observed vintage,True,2024-08-31
+CUUR0000SEFW,2024-10,2024-09-30,2024-08,230.138,2,observed,2024-09-11,2024-09-10,True,,2024-09-11,2024-09-11,https://www.bls.gov/news.release/archives/cpi_09112024.htm,ALFRED first observed vintage,True,2024-09-30
+CUUR0000SEFW,2024-11,2024-10-31,2024-09,230.379,2,observed,2024-10-10,2024-10-09,True,,2024-10-10,,,ALFRED first observed vintage,True,2024-10-31
+CUUR0000SEFW,2024-12,2024-11-30,2024-10,229.959,2,observed,2024-11-13,2024-11-12,True,,2024-11-13,,,ALFRED first observed vintage,True,2024-11-30
+CUUR0000SEFW,2025-01,2024-12-31,2024-11,229.022,2,observed,2024-12-11,2024-12-10,True,,2024-12-11,,,ALFRED first observed vintage,True,2024-12-31
+CUUR0000SEFW,2025-02,2025-01-31,2024-12,228.598,2,observed,2025-01-15,,False,curl exit 22 (saved historic probe),,2025-01-15,https://www.bls.gov/news.release/archives/cpi_01152025.htm,publisher archive,True,2025-01-31
+CUUR0000SEFW,2025-03,2025-02-28,2025-01,229.423,2,observed,2025-02-12,2025-02-11,True,,2025-02-12,,,ALFRED first observed vintage,True,2025-02-28
+CUUR0000SEFW,2025-04,2025-03-31,2025-02,230.517,2,observed,2025-03-12,2025-03-11,True,,2025-03-12,,,ALFRED first observed vintage,True,2025-03-31
+CUUR0000SEFW,2025-05,2025-04-30,2025-03,231.182,2,observed,2025-04-10,2025-04-09,True,,2025-04-10,,,ALFRED first observed vintage,True,2025-04-30
+CUUR0000SEFW,2025-06,2025-05-31,2025-04,230.922,2,observed,2025-05-13,2025-05-12,True,,2025-05-13,,,ALFRED first observed vintage,True,2025-05-31
+CUUR0000SEFW,2025-07,2025-06-30,2025-05,229.899,2,observed,2025-06-11,,False,curl exit 22 (saved historic probe),,2025-06-11,https://www.bls.gov/news.release/archives/cpi_06112025.htm,publisher archive,True,2025-06-30
+CUUR0000SEFW,2025-08,2025-07-31,2025-06,229.613,2,observed,2025-07-15,,False,curl exit 22 (saved historic probe),,2025-07-15,https://www.bls.gov/news.release/archives/cpi_07152025.htm,publisher archive,True,2025-07-31
+CUUR0000SEFW,2025-09,2025-08-31,2025-07,229.595,2,observed,2025-08-12,,False,curl exit 22 (saved historic probe),,2025-08-12,https://www.bls.gov/news.release/archives/cpi_08122025.htm,publisher archive,True,2025-08-31
+CUUR0000SEFW,2025-10,2025-09-30,2025-08,230.858,2,observed,2025-09-11,,False,curl exit 22 (saved historic probe),,2025-09-11,https://www.bls.gov/news.release/archives/cpi_09112025.htm,publisher archive,True,2025-09-30
+CUUR0000SEFW,2025-11,2025-10-31,2025-09,231.089,2,observed,2025-10-24,,False,curl exit 22 (saved historic probe),,2025-10-24,https://www.bls.gov/news.release/archives/cpi_10242025.htm,publisher archive,True,2025-10-31
+CUUR0000SEFW,2025-12,2025-11-30,2025-09,231.089,3,observed,2025-10-24,,False,curl exit 22 (saved historic probe),,2025-10-24,https://www.bls.gov/news.release/archives/cpi_10242025.htm,publisher archive,True,2025-11-30
+CUUR0000SEFW,2026-01,2025-12-31,2025-11,231.877,2,observed,2025-12-18,,False,curl exit 22 (saved historic probe),,2025-12-18,https://www.bls.gov/news.release/archives/cpi_12182025.htm,publisher archive,True,2025-12-31
+CUUR0000SEFW,2026-02,2026-01-31,2025-12,230.805,2,observed,2026-01-13,,False,curl exit 22 (saved historic probe),,2026-01-13,https://www.bls.gov/news.release/archives/cpi_01132026.htm,publisher archive,True,2026-01-31
+CUUR0000SEFW,2026-03,2026-02-28,2026-01,230.7,2,observed,2026-02-13,,False,curl exit 22 (saved historic probe),,2026-02-13,https://www.bls.gov/news.release/archives/cpi_02132026.htm,publisher archive,True,2026-02-28
+CUUR0000SEFW,2026-04,2026-03-31,2026-02,231.275,2,observed,2026-03-11,,False,curl exit 22 (saved historic probe),,2026-03-11,https://www.bls.gov/news.release/archives/cpi_03112026.htm,publisher archive,True,2026-03-31
+CUUR0000SEFW,2026-05,2026-04-30,2026-03,231.846,2,observed,2026-04-10,,False,curl exit 22 (saved historic probe),,2026-04-10,https://www.bls.gov/news.release/archives/cpi_04102026.htm,publisher archive,True,2026-04-30
+CUUR0000SEFW,2026-06,2026-05-31,2026-04,231.805,2,observed,2026-05-12,,False,curl exit 22 (saved historic probe),,2026-05-12,https://www.bls.gov/news.release/archives/cpi_05122026.htm,publisher archive,True,2026-05-31
+CUUR0000SEFW,2026-07,2026-06-30,2026-05,231.704,2,observed,2026-06-10,,False,curl exit 22 (saved historic probe),,2026-06-10,https://www.bls.gov/news.release/archives/cpi_06102026.htm,publisher archive,True,2026-06-30
+CUUR0000SEFW,2026-08,2026-07-31,2026-06,231.141,2,observed,2026-07-14,,False,curl exit 22 (saved historic probe),,2026-07-14,https://www.bls.gov/news.release/archives/cpi_07142026.htm,publisher archive,True,2026-07-31
+CUUR0000SEFW,2026-09,2026-08-31,2026-07,230.968,2,observed,2026-08-12,,False,curl exit 22 (saved historic probe),,2026-08-12,https://www.bls.gov/news.release/archives/cpi_08122026.htm,publisher archive,True,2026-08-31
+CUUR0000SEFW,2026-10,2026-09-30,2026-08,231.293,2,observed,2026-09-11,,False,curl exit 22 (saved historic probe),,2026-09-11,https://www.bls.gov/news.release/archives/cpi_09112026.htm,publisher archive,True,2026-09-30
+CPIAUCSL,2022-07,2022-06-30,2022-05,291.474,2,observed,2022-06-10,2022-06-09,True,,2022-06-10,,,ALFRED first observed vintage,True,2022-06-30
+CPIAUCSL,2022-08,2022-07-31,2022-06,295.328,2,observed,2022-07-13,2022-07-12,True,,2022-07-13,2022-07-13,https://www.bls.gov/news.release/archives/cpi_07132022.htm,ALFRED first observed vintage,True,2022-07-31
+CPIAUCSL,2022-09,2022-08-31,2022-07,295.271,2,observed,2022-08-10,2022-08-09,True,,2022-08-10,2022-08-10,https://www.bls.gov/news.release/archives/cpi_08102022.htm,ALFRED first observed vintage,True,2022-08-31
+CPIAUCSL,2022-10,2022-09-30,2022-08,295.62,2,observed,2022-09-13,,False,curl exit 22 (saved historic probe),,2022-09-13,https://www.bls.gov/news.release/archives/cpi_09132022.htm,publisher archive,True,2022-09-30
+CPIAUCSL,2022-11,2022-10-31,2022-09,296.761,2,observed,2022-10-13,,False,curl exit 22 (saved historic probe),,2022-10-13,https://www.bls.gov/news.release/archives/cpi_10132022.htm,publisher archive,True,2022-10-31
+CPIAUCSL,2022-12,2022-11-30,2022-10,298.062,2,observed,2022-11-10,,False,curl exit 22 (saved historic probe),,2022-11-10,https://www.bls.gov/news.release/archives/cpi_11102022.htm,publisher archive,True,2022-11-30
+CPIAUCSL,2023-01,2022-12-31,2022-11,298.349,2,observed,2022-12-13,,False,curl exit 22 (saved historic probe),,2022-12-13,https://www.bls.gov/news.release/archives/cpi_12132022.htm,publisher archive,True,2022-12-31
+CPIAUCSL,2023-02,2023-01-31,2022-12,298.112,2,observed,2023-01-12,2023-01-11,True,,2023-01-12,,,ALFRED first observed vintage,True,2023-01-31
+CPIAUCSL,2023-03,2023-02-28,2023-01,300.536,2,observed,2023-02-14,2023-02-13,True,,2023-02-14,,,ALFRED first observed vintage,True,2023-02-28
+CPIAUCSL,2023-04,2023-03-31,2023-02,301.648,2,observed,2023-03-14,2023-03-13,True,,2023-03-14,,,ALFRED first observed vintage,True,2023-03-31
+CPIAUCSL,2023-05,2023-04-30,2023-03,301.808,2,observed,2023-04-12,2023-04-11,True,,2023-04-12,,,ALFRED first observed vintage,True,2023-04-30
+CPIAUCSL,2023-06,2023-05-31,2023-04,302.918,2,observed,2023-05-10,2023-05-09,True,,2023-05-10,,,ALFRED first observed vintage,True,2023-05-31
+CPIAUCSL,2023-07,2023-06-30,2023-05,303.294,2,observed,2023-06-13,2023-06-12,True,,2023-06-13,,,ALFRED first observed vintage,True,2023-06-30
+CPIAUCSL,2023-08,2023-07-31,2023-06,303.841,2,observed,2023-07-12,2023-07-11,True,,2023-07-12,,,ALFRED first observed vintage,True,2023-07-31
+CPIAUCSL,2023-09,2023-08-31,2023-07,304.348,2,observed,2023-08-10,2023-08-09,True,,2023-08-10,,,ALFRED first observed vintage,True,2023-08-31
+CPIAUCSL,2023-10,2023-09-30,2023-08,306.269,2,observed,2023-09-13,2023-09-12,True,,2023-09-13,,,ALFRED first observed vintage,True,2023-09-30
+CPIAUCSL,2023-11,2023-10-31,2023-09,307.481,2,observed,2023-10-12,2023-10-11,True,,2023-10-12,,,ALFRED first observed vintage,True,2023-10-31
+CPIAUCSL,2023-12,2023-11-30,2023-10,307.619,2,observed,2023-11-14,2023-11-13,True,,2023-11-14,,,ALFRED first observed vintage,True,2023-11-30
+CPIAUCSL,2024-01,2023-12-31,2023-11,307.917,2,observed,2023-12-12,2023-12-11,True,,2023-12-12,,,ALFRED first observed vintage,True,2023-12-31
+CPIAUCSL,2024-02,2024-01-31,2023-12,308.85,2,observed,2024-01-11,2024-01-10,True,,2024-01-11,,,ALFRED first observed vintage,True,2024-01-31
+CPIAUCSL,2024-03,2024-02-29,2024-01,309.685,2,observed,2024-02-13,2024-02-12,True,,2024-02-13,,,ALFRED first observed vintage,True,2024-02-29
+CPIAUCSL,2024-04,2024-03-31,2024-02,311.054,2,observed,2024-03-12,2024-03-11,True,,2024-03-12,,,ALFRED first observed vintage,True,2024-03-31
+CPIAUCSL,2024-05,2024-04-30,2024-03,312.23,2,observed,2024-04-10,2024-04-09,True,,2024-04-10,,,ALFRED first observed vintage,True,2024-04-30
+CPIAUCSL,2024-06,2024-05-31,2024-04,313.207,2,observed,2024-05-15,2024-05-14,True,,2024-05-15,,,ALFRED first observed vintage,True,2024-05-31
+CPIAUCSL,2024-07,2024-06-30,2024-05,313.225,2,observed,2024-06-12,2024-06-11,True,,2024-06-12,,,ALFRED first observed vintage,True,2024-06-30
+CPIAUCSL,2024-08,2024-07-31,2024-06,313.049,2,observed,2024-07-11,2024-07-10,True,,2024-07-11,,,ALFRED first observed vintage,True,2024-07-31
+CPIAUCSL,2024-09,2024-08-31,2024-07,313.534,2,observed,2024-08-14,2024-08-13,True,,2024-08-14,2024-08-14,https://www.bls.gov/news.release/archives/cpi_08142024.htm,ALFRED first observed vintage,True,2024-08-31
+CPIAUCSL,2024-10,2024-09-30,2024-08,314.121,2,observed,2024-09-11,2024-09-10,True,,2024-09-11,2024-09-11,https://www.bls.gov/news.release/archives/cpi_09112024.htm,ALFRED first observed vintage,True,2024-09-30
+CPIAUCSL,2024-11,2024-10-31,2024-09,314.686,2,observed,2024-10-10,2024-10-09,True,,2024-10-10,,,ALFRED first observed vintage,True,2024-10-31
+CPIAUCSL,2024-12,2024-11-30,2024-10,315.454,2,observed,2024-11-13,2024-11-12,True,,2024-11-13,,,ALFRED first observed vintage,True,2024-11-30
+CPIAUCSL,2025-01,2024-12-31,2024-11,316.441,2,observed,2024-12-11,2024-12-10,True,,2024-12-11,,,ALFRED first observed vintage,True,2024-12-31
+CPIAUCSL,2025-02,2025-01-31,2024-12,317.685,2,observed,2025-01-15,2025-01-14,True,,2025-01-15,2025-01-15,https://www.bls.gov/news.release/archives/cpi_01152025.htm,ALFRED first observed vintage,True,2025-01-31
+CPIAUCSL,2025-03,2025-02-28,2025-01,319.086,2,observed,2025-02-12,2025-02-11,True,,2025-02-12,,,ALFRED first observed vintage,True,2025-02-28
+CPIAUCSL,2025-04,2025-03-31,2025-02,319.775,2,observed,2025-03-12,2025-03-11,True,,2025-03-12,,,ALFRED first observed vintage,True,2025-03-31
+CPIAUCSL,2025-05,2025-04-30,2025-03,319.615,2,observed,2025-04-10,2025-04-09,True,,2025-04-10,,,ALFRED first observed vintage,True,2025-04-30
+CPIAUCSL,2025-06,2025-05-31,2025-04,320.321,2,observed,2025-05-13,2025-05-12,True,,2025-05-13,,,ALFRED first observed vintage,True,2025-05-31
+CPIAUCSL,2025-07,2025-06-30,2025-05,320.58,2,observed,2025-06-11,,False,curl exit 22 (saved historic probe),,2025-06-11,https://www.bls.gov/news.release/archives/cpi_06112025.htm,publisher archive,True,2025-06-30
+CPIAUCSL,2025-08,2025-07-31,2025-06,321.5,2,observed,2025-07-15,,False,curl exit 22 (saved historic probe),,2025-07-15,https://www.bls.gov/news.release/archives/cpi_07152025.htm,publisher archive,True,2025-07-31
+CPIAUCSL,2025-09,2025-08-31,2025-07,322.132,2,observed,2025-08-12,,False,curl exit 22 (saved historic probe),,2025-08-12,https://www.bls.gov/news.release/archives/cpi_08122025.htm,publisher archive,True,2025-08-31
+CPIAUCSL,2025-10,2025-09-30,2025-08,323.364,2,observed,2025-09-11,,False,curl exit 22 (saved historic probe),,2025-09-11,https://www.bls.gov/news.release/archives/cpi_09112025.htm,publisher archive,True,2025-09-30
+CPIAUCSL,2025-11,2025-10-31,2025-09,324.368,2,observed,2025-10-24,,False,curl exit 22 (saved historic probe),,2025-10-24,https://www.bls.gov/news.release/archives/cpi_10242025.htm,publisher archive,True,2025-10-31
+CPIAUCSL,2025-12,2025-11-30,2025-09,324.368,3,observed,2025-10-24,,False,curl exit 22 (saved historic probe),,2025-10-24,https://www.bls.gov/news.release/archives/cpi_10242025.htm,publisher archive,True,2025-11-30
+CPIAUCSL,2026-01,2025-12-31,2025-11,325.031,2,observed,2025-12-18,,False,curl exit 22 (saved historic probe),,2025-12-18,https://www.bls.gov/news.release/archives/cpi_12182025.htm,publisher archive,True,2025-12-31
+CPIAUCSL,2026-02,2026-01-31,2025-12,326.03,2,observed,2026-01-13,,False,curl exit 22 (saved historic probe),,2026-01-13,https://www.bls.gov/news.release/archives/cpi_01132026.htm,publisher archive,True,2026-01-31
+CPIAUCSL,2026-03,2026-02-28,2026-01,326.588,2,observed,2026-02-13,,False,curl exit 22 (saved historic probe),,2026-02-13,https://www.bls.gov/news.release/archives/cpi_02132026.htm,publisher archive,True,2026-02-28
+CPIAUCSL,2026-04,2026-03-31,2026-02,327.46,2,observed,2026-03-11,,False,curl exit 22 (saved historic probe),,2026-03-11,https://www.bls.gov/news.release/archives/cpi_03112026.htm,publisher archive,True,2026-03-31
+CPIAUCSL,2026-05,2026-04-30,2026-03,330.293,2,observed,2026-04-10,,False,curl exit 22 (saved historic probe),,2026-04-10,https://www.bls.gov/news.release/archives/cpi_04102026.htm,publisher archive,True,2026-04-30
+CPIAUCSL,2026-06,2026-05-31,2026-04,332.407,2,observed,2026-05-12,,False,curl exit 22 (saved historic probe),,2026-05-12,https://www.bls.gov/news.release/archives/cpi_05122026.htm,publisher archive,True,2026-05-31
+CPIAUCSL,2026-07,2026-06-30,2026-05,333.979,2,observed,2026-06-10,,False,curl exit 22 (saved historic probe),,2026-06-10,https://www.bls.gov/news.release/archives/cpi_06102026.htm,publisher archive,True,2026-06-30
+CPIAUCSL,2026-08,2026-07-31,2026-06,332.568,2,observed,2026-07-14,,False,curl exit 22 (saved historic probe),,2026-07-14,https://www.bls.gov/news.release/archives/cpi_07142026.htm,publisher archive,True,2026-07-31
+CPIAUCSL,2026-09,2026-08-31,2026-07,332.813,2,observed,2026-08-12,,False,curl exit 22 (saved historic probe),,2026-08-12,https://www.bls.gov/news.release/archives/cpi_08122026.htm,publisher archive,True,2026-08-31
+CPIAUCSL,2026-10,2026-09-30,2026-08,334.131,2,observed,2026-09-11,,False,curl exit 22 (saved historic probe),,2026-09-11,https://www.bls.gov/news.release/archives/cpi_09112026.htm,publisher archive,True,2026-09-30
+MRTSSM4453USN,2022-07,2022-06-30,2022-04,5719.0,3,observed,2022-06-15,2022-06-14,True,,2022-06-15,,,ALFRED first observed vintage,True,2022-06-30
+MRTSSM4453USN,2022-08,2022-07-31,2022-05,5915.0,3,observed,2022-07-15,2022-07-14,True,,2022-07-15,,,ALFRED first observed vintage,True,2022-07-31
+MRTSSM4453USN,2022-09,2022-08-31,2022-06,6041.0,3,observed,2022-08-17,2022-08-16,True,,2022-08-17,,,ALFRED first observed vintage,True,2022-08-31
+MRTSSM4453USN,2022-10,2022-09-30,2022-07,6230.0,3,observed,2022-09-15,,False,curl exit 22 (saved historic probe),,2022-09-15,https://www2.census.gov/retail/releases/historical/marts/adv2208.pdf,publisher archive,True,2022-09-30
+MRTSSM4453USN,2022-11,2022-10-31,2022-08,5977.0,3,observed,2022-10-14,,False,curl exit 22 (saved historic probe),,2022-10-14,https://www2.census.gov/retail/releases/historical/marts/adv2209.pdf,publisher archive,True,2022-10-31
+MRTSSM4453USN,2022-12,2022-11-30,2022-09,5837.0,3,observed,2022-11-16,,False,curl exit 22 (saved historic probe),,2022-11-16,https://www.census.gov/economic-indicators/calendar-listview-2022.html,publisher archive,True,2022-11-30
+MRTSSM4453USN,2023-01,2022-12-31,2022-10,5967.0,3,observed,2022-12-15,,False,curl exit 22 (saved historic probe),,2022-12-15,https://www2.census.gov/retail/releases/historical/marts/adv2211.pdf,publisher archive,True,2022-12-31
+MRTSSM4453USN,2023-02,2023-01-31,2022-11,6270.0,3,observed,2023-01-18,2023-01-17,True,,2023-01-18,,,ALFRED first observed vintage,True,2023-01-31
+MRTSSM4453USN,2023-03,2023-02-28,2022-12,8018.0,3,observed,2023-02-15,2023-02-14,True,,2023-02-15,,,ALFRED first observed vintage,True,2023-02-28
+MRTSSM4453USN,2023-04,2023-03-31,2023-01,5184.0,3,observed,2023-03-15,2023-03-14,True,,2023-03-15,,,ALFRED first observed vintage,True,2023-03-31
+MRTSSM4453USN,2023-05,2023-04-30,2023-02,5081.0,3,observed,2023-04-14,2023-04-13,True,,2023-04-14,,,ALFRED first observed vintage,True,2023-04-30
+MRTSSM4453USN,2023-06,2023-05-31,2023-03,5667.0,3,observed,2023-05-16,2023-05-15,True,,2023-05-16,,,ALFRED first observed vintage,True,2023-05-31
+MRTSSM4453USN,2023-07,2023-06-30,2023-04,5629.0,3,observed,2023-06-15,2023-06-14,True,,2023-06-15,,,ALFRED first observed vintage,True,2023-06-30
+MRTSSM4453USN,2023-08,2023-07-31,2023-05,6220.0,3,observed,2023-07-18,2023-07-17,True,,2023-07-18,,,ALFRED first observed vintage,True,2023-07-31
+MRTSSM4453USN,2023-09,2023-08-31,2023-06,6158.0,3,observed,2023-08-15,2023-08-14,True,,2023-08-15,,,ALFRED first observed vintage,True,2023-08-31
+MRTSSM4453USN,2023-10,2023-09-30,2023-07,6206.0,3,observed,2023-09-14,2023-09-13,True,,2023-09-14,,,ALFRED first observed vintage,True,2023-09-30
+MRTSSM4453USN,2023-11,2023-10-31,2023-08,5957.0,3,observed,2023-10-17,2023-10-16,True,,2023-10-17,,,ALFRED first observed vintage,True,2023-10-31
+MRTSSM4453USN,2023-12,2023-11-30,2023-09,5892.0,3,observed,2023-11-15,2023-11-14,True,,2023-11-15,,,ALFRED first observed vintage,True,2023-11-30
+MRTSSM4453USN,2024-01,2023-12-31,2023-10,5847.0,3,observed,2023-12-14,2023-12-13,True,,2023-12-14,,,ALFRED first observed vintage,True,2023-12-31
+MRTSSM4453USN,2024-02,2024-01-31,2023-11,6288.0,3,observed,2024-01-17,2024-01-16,True,,2024-01-17,,,ALFRED first observed vintage,True,2024-01-31
+MRTSSM4453USN,2024-03,2024-02-29,2023-12,8008.0,3,observed,2024-02-15,2024-02-14,True,,2024-02-15,,,ALFRED first observed vintage,True,2024-02-29
+MRTSSM4453USN,2024-04,2024-03-31,2024-01,5009.0,3,observed,2024-03-14,2024-03-13,True,,2024-03-14,,,ALFRED first observed vintage,True,2024-03-31
+MRTSSM4453USN,2024-05,2024-04-30,2024-02,5362.0,3,observed,2024-04-15,2024-04-14,True,,2024-04-15,,,ALFRED first observed vintage,True,2024-04-30
+MRTSSM4453USN,2024-06,2024-05-31,2024-03,5882.0,3,observed,2024-05-15,2024-05-14,True,,2024-05-15,,,ALFRED first observed vintage,True,2024-05-31
+MRTSSM4453USN,2024-07,2024-06-30,2024-04,5646.0,3,observed,2024-06-18,2024-06-17,True,,2024-06-18,,,ALFRED first observed vintage,True,2024-06-30
+MRTSSM4453USN,2024-08,2024-07-31,2024-05,6391.0,3,observed,2024-07-16,2024-07-15,True,,2024-07-16,,,ALFRED first observed vintage,True,2024-07-31
+MRTSSM4453USN,2024-09,2024-08-31,2024-06,6267.0,3,observed,2024-08-15,2024-08-14,True,,2024-08-15,,,ALFRED first observed vintage,True,2024-08-31
+MRTSSM4453USN,2024-10,2024-09-30,2024-07,6388.0,3,observed,2024-09-17,2024-09-16,True,,2024-09-17,,,ALFRED first observed vintage,True,2024-09-30
+MRTSSM4453USN,2024-11,2024-10-31,2024-08,6319.0,3,observed,2024-10-17,2024-10-16,True,,2024-10-17,,,ALFRED first observed vintage,True,2024-10-31
+MRTSSM4453USN,2024-12,2024-11-30,2024-09,5766.0,3,observed,2024-11-15,2024-11-14,True,,2024-11-15,,,ALFRED first observed vintage,True,2024-11-30
+MRTSSM4453USN,2025-01,2024-12-31,2024-10,6110.0,3,observed,2024-12-17,2024-12-16,True,,2024-12-17,,,ALFRED first observed vintage,True,2024-12-31
+MRTSSM4453USN,2025-02,2025-01-31,2024-11,6579.0,3,observed,2025-01-16,2025-01-15,True,,2025-01-16,,,ALFRED first observed vintage,True,2025-01-31
+MRTSSM4453USN,2025-03,2025-02-28,2024-12,8017.0,3,observed,2025-02-14,2025-02-13,True,,2025-02-14,,,ALFRED first observed vintage,True,2025-02-28
+MRTSSM4453USN,2025-04,2025-03-31,2025-01,5156.0,3,observed,2025-03-17,2025-03-16,True,,2025-03-17,,,ALFRED first observed vintage,True,2025-03-31
+MRTSSM4453USN,2025-05,2025-04-30,2025-02,5042.0,3,observed,2025-04-16,2025-04-15,True,,2025-04-16,,,ALFRED first observed vintage,True,2025-04-30
+MRTSSM4453USN,2025-06,2025-05-31,2025-03,5607.0,3,observed,2025-05-15,,False,curl exit 22 (saved historic probe),,2025-05-15,https://www2.census.gov/retail/releases/historical/marts/adv2504.pdf,publisher archive,True,2025-05-31
+MRTSSM4453USN,2025-07,2025-06-30,2025-04,5626.0,3,observed,2025-06-17,,False,curl exit 22 (saved historic probe),,2025-06-17,https://www2.census.gov/retail/releases/historical/marts/adv2505.pdf,publisher archive,True,2025-06-30
+MRTSSM4453USN,2025-08,2025-07-31,2025-05,6313.0,3,observed,2025-07-17,,False,curl exit 22 (saved historic probe),,2025-07-17,https://www2.census.gov/retail/releases/historical/marts/adv2506.pdf,publisher archive,True,2025-07-31
+MRTSSM4453USN,2025-09,2025-08-31,2025-06,5952.0,3,observed,2025-08-15,,False,curl exit 22 (saved historic probe),,2025-08-15,https://www2.census.gov/retail/releases/historical/marts/adv2507.pdf,publisher archive,True,2025-08-31
+MRTSSM4453USN,2025-10,2025-09-30,2025-07,6225.0,3,observed,2025-09-16,,False,curl exit 22 (saved historic probe),,2025-09-16,https://www2.census.gov/retail/releases/historical/marts/adv2508.pdf,publisher archive,True,2025-09-30
+MRTSSM4453USN,2025-11,2025-10-31,2025-07,6225.0,4,observed,2025-09-16,,False,curl exit 22 (saved historic probe),,2025-09-16,https://www2.census.gov/retail/releases/historical/marts/adv2508.pdf,publisher archive,True,2025-10-31
+MRTSSM4453USN,2025-12,2025-11-30,2025-08,6144.0,4,observed,2025-11-25,,False,curl exit 22 (saved historic probe),,2025-11-25,https://www2.census.gov/retail/releases/historical/marts/adv2509.pdf,publisher archive,True,2025-11-30
+MRTSSM4453USN,2026-01,2025-12-31,2025-09,5564.0,4,observed,2025-12-16,,False,curl exit 22 (saved historic probe),,2025-12-16,https://www2.census.gov/retail/releases/historical/marts/adv2510.pdf,publisher archive,True,2025-12-31
+MRTSSM4453USN,2026-02,2026-01-31,2025-10,5964.0,4,observed,2026-01-14,,False,curl exit 22 (saved historic probe),,2026-01-14,https://www2.census.gov/retail/releases/historical/marts/adv2511.pdf,publisher archive,True,2026-01-31
+MRTSSM4453USN,2026-03,2026-02-28,2025-11,6130.0,4,observed,2026-02-10,,False,curl exit 22 (saved historic probe),,2026-02-10,https://www2.census.gov/retail/releases/historical/marts/adv2512.pdf,publisher archive,True,2026-02-28
+MRTSSM4453USN,2026-04,2026-03-31,2025-12,7694.0,4,observed,2026-03-06,,False,curl exit 22 (saved historic probe),,2026-03-06,https://www2.census.gov/retail/releases/historical/marts/adv2601.pdf,publisher archive,True,2026-03-31
+MRTSSM4453USN,2026-05,2026-04-30,2026-02,5033.0,3,observed,2026-04-21,,False,curl exit 22 (saved historic probe),,2026-04-21,https://www2.census.gov/retail/releases/historical/marts/adv2603.pdf,publisher archive,True,2026-04-30
+MRTSSM4453USN,2026-06,2026-05-31,2026-03,5564.0,3,observed,2026-05-14,,False,curl exit 22 (saved historic probe),,2026-05-14,https://www2.census.gov/retail/releases/historical/marts/adv2604.pdf,publisher archive,True,2026-05-31
+MRTSSM4453USN,2026-07,2026-06-30,2026-04,5616.0,3,observed,2026-06-17,,False,curl exit 22 (saved historic probe),,2026-06-17,https://www2.census.gov/retail/releases/historical/marts/adv2605.pdf,publisher archive,True,2026-06-30
+MRTSSM4453USN,2026-08,2026-07-31,2026-05,6257.0,3,observed,2026-07-16,,False,curl exit 22 (saved historic probe),,2026-07-16,https://www2.census.gov/retail/releases/historical/marts/adv2606.pdf,publisher archive,True,2026-07-31
+MRTSSM4453USN,2026-09,2026-08-31,2026-06,6134.0,3,observed,2026-08-14,,False,curl exit 22 (saved historic probe),,2026-08-14,https://www2.census.gov/retail/releases/historical/marts/adv2607.pdf,publisher archive,True,2026-08-31
+MRTSSM4453USN,2026-10,2026-09-30,2026-07,6412.0,3,observed,2026-09-16,,False,curl exit 22 (saved historic probe),,2026-09-16,https://www2.census.gov/retail/releases/historical/marts/adv2608.pdf,publisher archive,True,2026-09-30
+DEXMXUS,2022-07,2022-06-30,2022-05,20.05752380952381,2,observed,2022-06-06,2022-06-05,True,,2022-06-06,,,ALFRED first observed vintage,True,2022-06-30
+DEXMXUS,2022-08,2022-07-31,2022-06,20.01014285714286,2,observed,2022-07-05,2022-07-04,True,,2022-07-05,,,ALFRED first observed vintage,True,2022-07-31
+DEXMXUS,2022-09,2022-08-31,2022-07,20.546349999999997,2,observed,2022-08-01,2022-07-31,True,,2022-08-01,,,ALFRED first observed vintage,True,2022-08-31
+DEXMXUS,2022-10,2022-09-30,2022-08,20.112965217391306,2,observed,2022-09-06,2022-09-05,True,,2022-09-06,,,ALFRED first observed vintage,True,2022-09-30
+DEXMXUS,2022-11,2022-10-31,2022-09,20.06885714285714,2,observed,2022-10-03,,False,curl exit 22 (saved historic probe),,2022-10-03,https://www.federalreserve.gov/releases/h10/20221003/,publisher archive,True,2022-10-31
+DEXMXUS,2022-12,2022-11-30,2022-10,19.977200000000003,2,observed,2022-11-07,,False,curl exit 22 (saved historic probe),,2022-11-07,https://www.federalreserve.gov/releases/h10/20221107/,publisher archive,True,2022-11-30
+DEXMXUS,2023-01,2022-12-31,2022-11,19.4543,2,observed,2022-12-05,,False,curl exit 22 (saved historic probe),,2022-12-05,https://www.federalreserve.gov/releases/h10/20221205/,publisher archive,True,2022-12-31
+DEXMXUS,2023-02,2023-01-31,2022-12,19.61480952380952,2,observed,2023-01-03,2023-01-02,True,,2023-01-03,,,ALFRED first observed vintage,True,2023-01-31
+DEXMXUS,2023-03,2023-02-28,2023-01,18.97045,2,observed,2023-02-06,2023-02-05,True,,2023-02-06,,,ALFRED first observed vintage,True,2023-02-28
+DEXMXUS,2023-04,2023-03-31,2023-02,18.636789473684214,2,observed,2023-03-06,2023-03-05,True,,2023-03-06,,,ALFRED first observed vintage,True,2023-03-31
+DEXMXUS,2023-05,2023-04-30,2023-03,18.389173913043475,2,observed,2023-04-03,2023-04-02,True,,2023-04-03,,,ALFRED first observed vintage,True,2023-04-30
+DEXMXUS,2023-06,2023-05-31,2023-04,18.094814999999997,2,observed,2023-05-01,2023-04-30,True,,2023-05-01,,,ALFRED first observed vintage,True,2023-05-31
+DEXMXUS,2023-07,2023-06-30,2023-05,17.74894090909091,2,observed,2023-06-05,2023-06-04,True,,2023-06-05,,,ALFRED first observed vintage,True,2023-06-30
+DEXMXUS,2023-08,2023-07-31,2023-06,17.240719047619045,2,observed,2023-07-03,2023-07-02,True,,2023-07-03,,,ALFRED first observed vintage,True,2023-07-31
+DEXMXUS,2023-09,2023-08-31,2023-07,16.892864999999997,2,observed,2023-08-07,2023-08-06,True,,2023-08-07,,,ALFRED first observed vintage,True,2023-08-31
+DEXMXUS,2023-10,2023-09-30,2023-08,16.976708695652174,2,observed,2023-09-05,2023-09-04,True,,2023-09-05,,,ALFRED first observed vintage,True,2023-09-30
+DEXMXUS,2023-11,2023-10-31,2023-09,17.3067,2,observed,2023-10-02,2023-10-01,True,,2023-10-02,,,ALFRED first observed vintage,True,2023-10-31
+DEXMXUS,2023-12,2023-11-30,2023-10,18.058947619047622,2,observed,2023-11-06,2023-11-05,True,,2023-11-06,,,ALFRED first observed vintage,True,2023-11-30
+DEXMXUS,2024-01,2023-12-31,2023-11,17.359365,2,observed,2023-12-04,2023-12-03,True,,2023-12-04,,,ALFRED first observed vintage,True,2023-12-31
+DEXMXUS,2024-02,2024-01-31,2023-12,17.192684999999994,2,observed,2024-01-02,2024-01-01,True,,2024-01-02,,,ALFRED first observed vintage,True,2024-01-31
+DEXMXUS,2024-03,2024-02-29,2024-01,17.093157142857144,2,observed,2024-02-05,2024-02-04,True,,2024-02-05,,,ALFRED first observed vintage,True,2024-02-29
+DEXMXUS,2024-04,2024-03-31,2024-02,17.09366,2,observed,2024-03-04,2024-03-03,True,,2024-03-04,,,ALFRED first observed vintage,True,2024-03-31
+DEXMXUS,2024-05,2024-04-30,2024-03,16.769271428571432,2,observed,2024-04-01,2024-03-31,True,,2024-04-01,,,ALFRED first observed vintage,True,2024-04-30
+DEXMXUS,2024-06,2024-05-31,2024-04,16.80080909090909,2,observed,2024-05-06,2024-05-05,True,,2024-05-06,,,ALFRED first observed vintage,True,2024-05-31
+DEXMXUS,2024-07,2024-06-30,2024-05,16.80327727272727,2,observed,2024-06-03,2024-06-02,True,,2024-06-03,,,ALFRED first observed vintage,True,2024-06-30
+DEXMXUS,2024-08,2024-07-31,2024-06,18.194636842105265,2,observed,2024-07-01,2024-06-30,True,,2024-07-01,,,ALFRED first observed vintage,True,2024-07-31
+DEXMXUS,2024-09,2024-08-31,2024-07,18.10017272727273,2,observed,2024-08-05,2024-08-04,True,,2024-08-05,,,ALFRED first observed vintage,True,2024-08-31
+DEXMXUS,2024-10,2024-09-30,2024-08,19.138177272727276,2,observed,2024-09-03,2024-09-02,True,,2024-09-03,,,ALFRED first observed vintage,True,2024-09-30
+DEXMXUS,2024-11,2024-10-31,2024-09,19.596265,2,observed,2024-10-07,2024-10-06,True,,2024-10-07,,,ALFRED first observed vintage,True,2024-10-31
+DEXMXUS,2024-12,2024-11-30,2024-10,19.718300000000003,2,observed,2024-11-04,2024-11-03,True,,2024-11-04,,,ALFRED first observed vintage,True,2024-11-30
+DEXMXUS,2025-01,2024-12-31,2024-11,20.338110526315788,2,observed,2024-12-02,2024-12-01,True,,2024-12-02,,,ALFRED first observed vintage,True,2024-12-31
+DEXMXUS,2025-02,2025-01-31,2024-12,20.261623809523808,2,observed,2025-01-06,2025-01-05,True,,2025-01-06,,,ALFRED first observed vintage,True,2025-01-31
+DEXMXUS,2025-03,2025-02-28,2025-01,20.53674285714286,2,observed,2025-02-03,2025-02-02,True,,2025-02-03,,,ALFRED first observed vintage,True,2025-02-28
+DEXMXUS,2025-04,2025-03-31,2025-02,20.47275789473684,2,observed,2025-03-03,2025-03-02,True,,2025-03-03,,,ALFRED first observed vintage,True,2025-03-31
+DEXMXUS,2025-05,2025-04-30,2025-03,20.223461904761905,2,observed,2025-04-07,,False,curl exit 22 (saved historic probe),,2025-04-07,https://www.federalreserve.gov/releases/h10/20250407/,publisher archive,True,2025-04-30
+DEXMXUS,2025-06,2025-05-31,2025-04,20.038709090909094,2,observed,2025-05-05,,False,curl exit 22 (saved historic probe),,2025-05-05,https://www.federalreserve.gov/releases/h10/20250505/,publisher archive,True,2025-05-31
+DEXMXUS,2025-07,2025-06-30,2025-05,19.457309523809528,2,observed,2025-06-02,,False,curl exit 22 (saved historic probe),,2025-06-02,https://www.federalreserve.gov/releases/h10/20250602/,publisher archive,True,2025-06-30
+DEXMXUS,2025-08,2025-07-31,2025-06,19.020335000000003,2,observed,2025-07-07,,False,curl exit 22 (saved historic probe),,2025-07-07,https://www.federalreserve.gov/releases/h10/20250707/,publisher archive,True,2025-07-31
+DEXMXUS,2025-09,2025-08-31,2025-07,18.688627272727278,2,observed,2025-08-04,,False,curl exit 22 (saved historic probe),,2025-08-04,https://www.federalreserve.gov/releases/h10/20250804/,publisher archive,True,2025-08-31
+DEXMXUS,2025-10,2025-09-30,2025-08,18.70633809523809,2,observed,2025-09-02,,False,curl exit 22 (saved historic probe),,2025-09-02,https://www.federalreserve.gov/releases/h10/20250902/,publisher archive,True,2025-09-30
+DEXMXUS,2025-11,2025-10-31,2025-09,18.47890476190476,2,observed,2025-10-06,,False,curl exit 22 (saved historic probe),,2025-10-06,https://www.federalreserve.gov/releases/h10/20251006/,publisher archive,True,2025-10-31
+DEXMXUS,2025-12,2025-11-30,2025-10,18.424640909090904,2,observed,2025-11-03,,False,curl exit 22 (saved historic probe),,2025-11-03,https://www.federalreserve.gov/releases/h10/20251103/,publisher archive,True,2025-11-30
+DEXMXUS,2026-01,2025-12-31,2025-11,18.419272222222222,2,observed,2025-12-01,,False,curl exit 22 (saved historic probe),,2025-12-01,https://www.federalreserve.gov/releases/h10/20251201/,publisher archive,True,2025-12-31
+DEXMXUS,2026-02,2026-01-31,2025-12,18.07077727272727,2,observed,2026-01-05,,False,curl exit 22 (saved historic probe),,2026-01-05,https://www.federalreserve.gov/releases/h10/20260105/,publisher archive,True,2026-01-31
+DEXMXUS,2026-03,2026-02-28,2026-01,17.644574999999996,2,observed,2026-02-02,,False,curl exit 22 (saved historic probe),,2026-02-02,https://www.federalreserve.gov/releases/h10/20260202/,publisher archive,True,2026-02-28
+DEXMXUS,2026-04,2026-03-31,2026-02,17.227999999999998,2,observed,2026-03-02,,False,curl exit 22 (saved historic probe),,2026-03-02,https://www.federalreserve.gov/releases/h10/20260302/,publisher archive,True,2026-03-31
+DEXMXUS,2026-05,2026-04-30,2026-03,17.770045454545457,2,observed,2026-04-06,,False,curl exit 22 (saved historic probe),,2026-04-06,https://www.federalreserve.gov/releases/h10/20260406/,publisher archive,True,2026-04-30
+DEXMXUS,2026-06,2026-05-31,2026-04,17.454354545454546,2,observed,2026-05-04,,False,curl exit 22 (saved historic probe),,2026-05-04,https://www.federalreserve.gov/releases/h10/20260504/,publisher archive,True,2026-05-31
+DEXMXUS,2026-07,2026-06-30,2026-05,17.310245000000002,2,observed,2026-06-01,,False,curl exit 22 (saved historic probe),,2026-06-01,https://www.federalreserve.gov/releases/h10/20260601/,publisher archive,True,2026-06-30
+DEXMXUS,2026-08,2026-07-31,2026-06,17.37922380952381,2,observed,2026-07-06,,False,curl exit 22 (saved historic probe),,2026-07-06,https://www.federalreserve.gov/releases/h10/20260706/,publisher archive,True,2026-07-31
+DEXMXUS,2026-09,2026-08-31,2026-07,17.455745454545458,2,observed,2026-08-03,,False,curl exit 22 (saved historic probe),,2026-08-03,https://www.federalreserve.gov/releases/h10/20260803/,publisher archive,True,2026-08-31
+DEXMXUS,2026-10,2026-09-30,2026-08,17.06088095238096,2,observed,2026-09-08,,False,curl exit 22 (saved historic probe),,2026-09-08,https://www.federalreserve.gov/releases/h10/20260908/,publisher archive,True,2026-09-30

@@ -1,0 +1,11 @@
+﻿series,meaning,latest_vintage,observed_months,verified_cutoffs,exact_release_cutoffs,accepted,missing_months,min_lag,median_lag,max_lag,source
+IAUR,Iowa unemployment rate,2026-12-06,69,52,52,True,2025-10,2,2.0,4,https://alfred.stlouisfed.org/series?seid=IAUR
+UNRATE,US unemployment rate,2026-12-06,69,52,52,True,2025-10,2,2.0,3,https://alfred.stlouisfed.org/series?seid=UNRATE
+IANA,Iowa total nonfarm employment,2026-12-06,70,52,52,True,,2,2.0,4,https://alfred.stlouisfed.org/series?seid=IANA
+IALEIH,Iowa leisure and hospitality employment,2026-12-06,70,52,52,True,,2,2.0,4,https://alfred.stlouisfed.org/series?seid=IALEIH
+DSPIC96,US real disposable personal income,2026-12-06,70,52,52,True,,2,2.0,4,https://alfred.stlouisfed.org/series?seid=DSPIC96
+UMCSENT,University of Michigan consumer sentiment,2026-12-06,70,52,52,True,,1,1.0,2,https://alfred.stlouisfed.org/series?seid=UMCSENT
+CUUR0000SEFW,US alcoholic beverages CPI,2026-12-06,69,52,52,True,2025-10,2,2.0,3,https://alfred.stlouisfed.org/series?seid=CUUR0000SEFW
+CPIAUCSL,US overall CPI,2026-12-06,69,52,52,True,2025-10,2,2.0,3,https://alfred.stlouisfed.org/series?seid=CPIAUCSL
+MRTSSM4453USN,"Beer, wine and liquor store retail sales",2026-12-06,69,52,52,True,2026-10,3,3.0,4,https://alfred.stlouisfed.org/series?seid=MRTSSM4453USN
+DEXMXUS,USD/MXN daily exchange rate,2026-12-06,70,52,52,True,,2,2.0,2,https://alfred.stlouisfed.org/series?seid=DEXMXUS

@@ -1,0 +1,6 @@
+﻿series,missing_month,reason,source,earlier_observation_used_at_origins,failed_origins
+IAUR,2025-10,Official LAUS October estimates unavailable during the 2025 federal shutdown,https://www.bls.gov/news.release/archives/laus_01072026.htm,2025-11;2025-12;2026-01,
+UNRATE,2025-10,October 2025 CPS data were not collected during the federal shutdown,https://www.bls.gov/cps/methods/2025-federal-government-shutdown-impact-cps.htm,2025-11;2025-12,
+CUUR0000SEFW,2025-10,October 2025 CPI data were not collected during the federal shutdown,https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm,2025-11;2025-12,
+CPIAUCSL,2025-10,October 2025 CPI data were not collected during the federal shutdown,https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm,2025-11;2025-12,
+MRTSSM4453USN,2026-10,October detailed Monthly Retail Trade Report is scheduled for 2026-12-16 per Census,https://www.census.gov/retail/release_schedule.html,,

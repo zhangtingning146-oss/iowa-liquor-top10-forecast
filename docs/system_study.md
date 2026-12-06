@@ -11,7 +11,6 @@ curl.exe -fL -o data/processed/system_study_inputs/ym2021.zip https://idh-be.iow
 curl.exe -fL -o data/processed/system_study_inputs/ym2021_metadata.json https://idh-be.iowa.gov/api/v1/datasets/1258
 $actual = 'data/processed/official_actuals/20261205_200159_973780/official_export.duckdb'
 $data = 'data/processed/system_study_replay'
-$macro = 'data/processed/system_study_macro_replay'
 $result = 'outputs/system_study_replay'
 .venv/Scripts/python.exe -m src.system_study_data --output $data --archive data/processed/system_study_inputs/ym2021.zip --metadata data/processed/system_study_inputs/ym2021_metadata.json --actual $actual
 ```
@@ -20,7 +19,7 @@ $result = 'outputs/system_study_replay'
 
 ## 实验与检查
 
-要复现表内同样的宏观输入，直接复制已提交的 52 行 Parquet。独立重新取得宏观数据时再运行 ALFRED 的两个 scripts。ALFRED 原始 CSV 按 vintage 缓存在本地，日期探测证据与哈希随本次实验提交。
+要复现表内同样的宏观输入，直接复制已提交的 52 行 Parquet。最新十项宏观变量的数据采集与增量对照另见 [宏观筛选复现说明](system_study_macro_review.md)。本页使用已归档的原单就业序列，避免误读新版长表。
 
 ```powershell
 Copy-Item outputs/system_study/macro_point_in_time.parquet $data
@@ -30,8 +29,6 @@ Copy-Item outputs/system_study/macro_point_in_time.parquet $data
 .venv/Scripts/python.exe -m src.system_study_imputation --data $data --output $result
 .venv/Scripts/python.exe -m src.system_study_perturb --data $data --output data/processed/system_study_injection_replay --actual $actual
 .venv/Scripts/python.exe -m pytest -q
-.venv/Scripts/python.exe -m src.system_study_macro --output $macro
-.venv/Scripts/python.exe -m src.system_study_release_dates --macro $macro
 ```
 
 交易特征以归档记录的订单日期过滤。ALFRED 使用每轮前一月末 vintage 与实际观测月。首次可见日期另查前日及当日版本，历史修订通过当时的数值版本自然隔离。矩阵检查复刻旧 52 个月 Ridge 编码规则，并对新方案使用 2026-10 折的合法编码器做数值验收。避免将转换所有行误读为使用所有行拟合。
