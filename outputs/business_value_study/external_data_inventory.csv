@@ -1,0 +1,12 @@
+﻿source,location,used_historically,evidence
+same-spec transaction USD per bottle,local archived annual order CSVs,yes,"Positive USD / positive bottles by SKU, volume and pack; as-of daily median and age"
+current Iowa product price booklet,https://shop.iowaabd.com/assets/media/10gnXJ94sBXt.pdf,no,Month-specific current book with SKU/pack/price; continuous historical release/coverage not verified
+inventory and deliveries,https://revenue.iowa.gov/alcohol/products-ordering/inventory-deliveries,no,Department describes current 14-day product snapshot; no verifiable point-in-time archive through 2021–26
+current snapshot display,https://shop.iowaabd.com/snapshot/inventory,no,Current values and account links; no complete archived historical stocking or distribution records verified
+list and promotional price guidance,https://revenue.iowa.gov/permits-licensing/alcohol/alcohol-guidance/alcohol-quantity-discounts,no,Rules describe temporary price reductions; no evidence a specific SKU's historical order was caused by a promotion
+Google Trends Iowa SKU searches,https://support.google.com/trends/answer/4365533,no,"Sampled, query-range normalized, low-volume zeros; no archived comparable point-in-time series verified"
+Casey's government subset,https://data.iowa.gov/catalog/dataset/1072,validation only,Single chain catalog; not counted as additional raw orders
+Hy-Vee government subset,https://data.iowa.gov/catalog/dataset/1080,validation only,Single chain catalog; not counted as additional raw orders
+Walmart government subset,https://data.iowa.gov/catalog/dataset/1083,validation only,Single chain catalog; not counted as additional raw orders
+Target government subset listing,https://catalog.data.gov/?q=store+sales,validation only,Official federal catalog lists the Iowa Target subset; no source rows appended
+retail chains used in model,https://data.iowa.gov/catalog/dataset/1263,names only,Past official transaction names matched by narrow exact-token rules; no chain view merged

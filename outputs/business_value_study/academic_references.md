@@ -1,0 +1,10 @@
+# 方法依据与开源实现
+
+- Makridakis、Spiliotis 和 Assimakopoulos，2022，M5 Accuracy Competition。获奖方法使用日度销售、商品及门店标识、滞后、滚动值与全局树模型，竞赛以跨层级 WRMSSE 衡量。参考获胜代码形态来共享参数和建立规模加权评价，本研究采用不同的净批发瓶数和候选 Top10。 [竞赛及获胜代码](https://github.com/Mcompetitions/M5-methods/tree/master/Code%20of%20Winning%20Methods) · [DOI](https://doi.org/10.1016/j.ijforecast.2021.11.013)
+- Hyndman 与 Athanasopoulos，*Forecasting: Principles and Practice* 第三版。滚动起点用于按实际可用性和预测长度造训练折，MASE 将误差除以历史朴素误差，层级预测要求相加一致。 [工具箱](https://otexts.com/fpp3/toolbox.html) · [层级预测](https://otexts.com/fpp3/hierarchical-forecasting.html)
+- Nixtla MLForecast 的 Lag Transform 文档展示先设滞后，再按各序列计算滚动统计。本实验的全局模型按各预测截止构造所有特征，避免目标月递归用真值。 [Lag transformations](https://nixtlaverse.nixtla.io/mlforecast/docs/how-to-guides/lag_transforms_guide.html)
+- StatsForecast 的 TSB 将需求发生概率和非零量分别平滑。对净采购直接套非负假设会改变退货含义，所以在正向分量上使用简化 TSB，独立估计退货。 [TSB 实现文档](https://nixtlaverse.nixtla.io/statsforecast/src/core/models.html) · [Teunter 等 DOI](https://doi.org/10.1016/j.ejor.2011.05.018)
+- HierarchicalForecast 的 BottomUp 按最底层和汇总矩阵求和，TopDown 从总预测分配到叶层，MinT 还依赖误差协方差。这里对随时间变更的门店组验证底层求和和先验份额分配，未把不稳定的协方差模型用于主结果。 [实现文档](https://nixtlaverse.nixtla.io/hierarchicalforecast/methods.html) · [MinT DOI](https://doi.org/10.1080/01621459.2018.1448825)
+- Nixtla NeuralForecast 的 N-HiTS 通过多采样率和分层插值组织长预测跨度。GluonTS DeepAR 通过自回归分布估计采样概率路径，单序列样本仍不能直接证明跨商品的依赖正确。两者本轮未重训，保留同步月份实测残差以验证联合风险。 [N-HiTS 实现](https://nixtlaverse.nixtla.io/neuralforecast/models.nhits.html) · [N-HiTS 论文](https://arxiv.org/abs/2201.12886) · [GluonTS DeepAR](https://ts.gluon.ai/stable/api/gluonts/gluonts.torch.model.deepar.html)
+- Chronos 的尺度量化和 token 采样提供区间，TimesFM 的分块解码支持多步输出。其公布的研究语料及版本不足以认证 Iowa 历史目标样本完全未被训练所见。本轮不将这类权重加入对照。 [Chronos 代码](https://github.com/amazon-science/chronos-forecasting/blob/main/src/chronos/chronos.py) · [Chronos 论文](https://arxiv.org/abs/2403.07815) · [TimesFM 代码](https://github.com/google-research/timesfm) · [TimesFM 论文](https://arxiv.org/abs/2310.10688)
+- FVA 在此定义为同批商品的基准误差减模型误差。供应满足率沿用有限期填充率概念，库存资金用的是可核实交易金额代理。 [SAS FVA 实务](https://www.sas.com/content/dam/SAS/en_us/doc/whitepaper1/forecast-value-added-analysis-106186.pdf) · [有限期测量研究 DOI](https://doi.org/10.1287/msom.1040.0064)

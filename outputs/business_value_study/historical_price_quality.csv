@@ -1,0 +1,9 @@
+﻿feature,rows,observed,missing,over_183_age,note
+price7,19265,11778,7487,9,Daily same-spec median of genuine positive USD/bottle
+price28,19265,14364,4901,9,Daily same-spec median of genuine positive USD/bottle
+price90,19265,16984,2281,9,Daily same-spec median of genuine positive USD/bottle
+price183,19265,19256,9,9,Daily same-spec median of genuine positive USD/bottle
+price730,19265,19265,0,9,Daily same-spec median of genuine positive USD/bottle
+price_latest,19265,19265,0,9,Daily same-spec median of genuine positive USD/bottle
+price_age,19265,19265,0,9,Daily same-spec median of genuine positive USD/bottle
+price_change,19265,14364,4901,9,Daily same-spec median of genuine positive USD/bottle

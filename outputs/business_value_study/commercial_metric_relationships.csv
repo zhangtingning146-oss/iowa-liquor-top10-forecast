@@ -1,0 +1,10 @@
+﻿key,spearman,compared,rows
+precision,-0.08523935413301714,fill_equal_sku,110
+precision,-0.04128474144675683,fill_weighted,110
+precision,-0.06890856182962686,average_stock_capital,110
+ndcg,-0.10121588906381782,fill_equal_sku,110
+ndcg,-0.077452629019482,fill_weighted,110
+ndcg,-0.17380406018388064,average_stock_capital,110
+mae,-0.2232986948583279,fill_equal_sku,110
+mae,-0.32573541013907986,fill_weighted,110
+mae,0.1871424385185853,average_stock_capital,110

@@ -1,0 +1,11 @@
+﻿group,rule
+scale,"Prior six-month positive statewide bottles, median and P90; unseen separate"
+chain,"Last historical name, explicit single match; otherwise other_or_unknown; unseen separate"
+behavior,"Prior six-month agave positive share >=10%, otherwise prior median active days to distinguish frequency"
+geo,Previously observed county FIPS; unknown retained; descriptive only
+Walmart,\bWAL\s*MART\b|\bWALMART\b
+Target,\bTARGET\b
+Hy-Vee,\bHY\s*VEE\b|\bHYVEE\b
+Casey's,\bCASEY\b|\bCASEYS\b
+Sam's Club,\bSAM\s*S\s+CLUB\b|\bSAMS\s+CLUB\b
+Costco,\bCOSTCO\b

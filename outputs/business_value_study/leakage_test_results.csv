@@ -1,0 +1,15 @@
+﻿check,passed,evidence
+model rows and keys exactly match prior candidate pool,True,19265
+SKU-day reconciles to SKU-week for all flow columns,True,199412
+SKU-day transaction lines and dollars reconcile to statewide source category,True,725026
+SKU-month signed labels reconcile exactly,True,19265
+reserved November and December never read as forecast observations,True,2026-10-30 00:00:00
+duplicate candidate-month predictions,True,456542
+all 53 methods have complete monthly candidate keys,True,{53: 22}
+finite fine-grained inputs,True,19265
+"candidate target SKU group totals equal state SKU, behavior",True,19265
+"candidate target SKU group totals equal state SKU, chain",True,19265
+"candidate target SKU group totals equal state SKU, scale",True,19265
+complete same-month residual draw precedes forecast,True,22
+all simulated purchase spends at or below common budget,True,1980
+all original November frozen inputs and outputs equal their hashes,True,6

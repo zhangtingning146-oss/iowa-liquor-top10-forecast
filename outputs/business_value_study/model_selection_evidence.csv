@@ -1,0 +1,3 @@
+﻿selection,model,criterion
+2025 eligible net forecast for commercial comparison,ridge_daily,mean validation NDCG; fixed after 2025
+primary comparator,ewm,previous project validation baseline
