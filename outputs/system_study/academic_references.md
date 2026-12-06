@@ -1,0 +1,12 @@
+# 学术及实施依据
+
+- Rob J. Hyndman、George Athanasopoulos（2021），*Forecasting: Principles and Practice*，第 3 版，OTexts。采用逐月滚动起点，误差来自样本外预测。本文另区分了归档订单日期与实际公开日。[Time series cross-validation](https://otexts.com/fpp3/tscv.html)
+- Croston, J. D. (1972), “Forecasting and Stock Control for Intermittent Demands,” *Operational Research Quarterly* 23(3), 289–303。将非零需求大小和间隔分开估计，说明为什么需要区分间歇采购与不可观测历史。[DOI](https://doi.org/10.1057/jors.1972.50)
+- Syntetos, A. A.、Boylan, J. E. (2005), “The accuracy of intermittent demand estimates,” *International Journal of Forecasting* 21(2), 303–314。研究间歇需求估计量的偏差。本项目允许真实退货造成净量为负，故未直接套用这些非负需求模型。零流量定义来自统计口径。[DOI](https://doi.org/10.1016/j.ijforecast.2004.10.001)
+- Pesaran, M. H.、Timmermann, A. (2007), “Selection of estimation window in the presence of breaks,” *Journal of Econometrics* 137(1), 134–161。较长窗口降低估计方差，却可能受到历史结构变化影响。以共同的预测月、验证期和固定可用规则比较窗口。[DOI](https://doi.org/10.1016/j.jeconom.2006.03.010)
+- Bai, J.、Perron, P. (2003), “Computation and analysis of multiple structural change models,” *Journal of Applied Econometrics* 18(1), 1–22。用显式变化模型区分趋势与断点。本文的单断点扫描加分块重采样是独立的探索设计。[DOI](https://doi.org/10.1002/jae.659)
+- Makridakis, S.、Spiliotis, E.、Assimakopoulos, V. (2022), “M5 accuracy competition: Results, findings, and conclusions,” *International Journal of Forecasting* 38(4), 1346–1364。参考零售预测的共同切分、基准公开和可复现规则。Iowa 的目标和正式评价指标单独定义。[论文 DOI](https://doi.org/10.1016/j.ijforecast.2021.11.013)，[M5 官方仓库](https://github.com/Mcompetitions/M5-methods)
+- Nixtla 的 [MLForecast](https://github.com/Nixtla/mlforecast) 与 [StatsForecast](https://github.com/Nixtla/statsforecast) 提供全局面板滞后、日历特征、时序交叉验证和间歇需求方法实现参考。本项目使用自有时点构造及排名评分。
+- 模型实现对照 [scikit-learn 线性模型](https://scikit-learn.org/stable/modules/linear_model.html)、[LightGBM 参数与 label_gain](https://lightgbm.readthedocs.io/en/stable/Parameters.html)、[XGBoost Learning to Rank](https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html) 和 [CatBoost 排序损失](https://catboost.ai/en/docs/concepts/loss-functions-ranking)。LambdaRank 和 XGBoost 线性 gain 对齐正式 NDCG，CatBoost PairLogit 是成对代理目标。
+- 美国劳工统计局就业序列取自 [ALFRED IALEIH](https://alfred.stlouisfed.org/series?seid=IALEIH)。使用 [实时历史版本](https://fred.stlouisfed.org/docs/api/fred/realtime_period.html) 和明确的观测月与发布时间，以处理统计修订。相关、交互和变量贡献均属于预测证据。
+- [Iowa Liquor Sales 2021](https://data.iowa.gov/catalog/dataset/1258)、[Iowa Liquor Sales 2026](https://data.iowa.gov/catalog/dataset/1263) 定义官方交易口径。[Iowa Department of Revenue FY25 Annual Report](https://revenue.iowa.gov/media/4325/download#page=29) 以财政年度报告全州烈酒金额，可用于宏观背景。报告期和研究口径不同，不能解释任一龙舌兰序列拐点。

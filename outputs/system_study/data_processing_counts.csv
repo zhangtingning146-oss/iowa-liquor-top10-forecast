@@ -1,0 +1,8 @@
+﻿operation,rows,added_vs_documented_stage,removed_or_aggregated
+2021 accepted official rows,2622712,0,0
+2022-2026 Oct archive rows,12315481,0,0
+union dated official rows,14938193,2622712,0
+category orders,725026,0,14213167
+aggregate category orders by SKU × month,17507,0,707519
+original category labeled rows after entering candidate pool,13870,0,0
+zero observed flow labels on unchanged candidates,19265,5395,0

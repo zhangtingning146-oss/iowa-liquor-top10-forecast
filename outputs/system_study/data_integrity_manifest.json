@@ -1,0 +1,92 @@
+{
+  "url": "https://idh-be.iowa.gov/api/v1/datasets/1258/rows.csv",
+  "metadata": {
+    "id": 1258,
+    "title": "Iowa Liquor Sales, 2021",
+    "description": "This dataset contains the spirits purchase information of Iowa Class E liquor licensees by product and date of purchase from January 1, 2021 through December 31, 2021. The dataset can be used to analyze total spirits sales in Iowa of individual products at the store level. Class E liquor license, for grocery stores, liquor stores, convenience stores, etc., allows commercial establishments to sell liquor for off-premises consumption in original unopened containers.",
+    "status": "Published",
+    "audience": "Public",
+    "silverTable": "iowa_data_hub_gold_prod.liquor_sales_combined",
+    "tableBaseName": "liquor_sales_2021",
+    "transformSql": "SELECT *\r\nFROM `iowa_data_hub_gold_prod.liquor_sales_combined`\r\nWHERE ordered_on >= '2021-01-01' and ordered_on <= '2021-12-31'\r\nORDER BY ordered_on, county_name, store_city, category_name, im_desc",
+    "goldTable": "iowa_data_hub_gold_prod.liquor_sales_2021",
+    "lastUpdated": "2026-12-05T18:22:26.761025-06:00",
+    "suppressionThreshold": null,
+    "metadata": {
+      "metadatafield15": "[CC BY](https://creativecommons.org/licenses/by/4.0/)"
+    },
+    "columnDataCoverageDate": "ordered_on",
+    "earliestDataCoverageDate": "2021-01-04T00:00:00-06:00",
+    "latestDataCoverageDate": "2021-12-31T00:00:00-06:00",
+    "columnUniqueIdentifier": "invoice_id",
+    "updateFrequency": "Closed",
+    "numRows": 2622712,
+    "tags": [
+      "liquor licensees",
+      "liquor sales",
+      "sales",
+      "store sales"
+    ],
+    "organizationId": 141,
+    "sourceId": 2224,
+    "authorId": 9,
+    "termsOfUseId": null,
+    "categoryId": 9,
+    "updateConfigurationId": 706,
+    "createdAt": "2026-06-12T12:16:44.680398-05:00",
+    "modifiedAt": "2026-12-05T18:22:36.768221-06:00",
+    "lookerConfigurationId": 1228,
+    "connectorType": "derived_table",
+    "isMultiFile": true
+  },
+  "archive_bytes": 658440836,
+  "archive_sha256": "ba130fa534090d6a099bab744f0cb166b0da0cd36241db477e1d4cc804ff9f0e",
+  "download_filesystem_mtime_utc": "2026-12-06T08:30:39.011864901+00:00",
+  "zip_mode": "central directory with CRC verified during extraction",
+  "members": [
+    {
+      "path": "part_000.csv",
+      "sha256": "799ad08d030c3ef50f096ccc92ec06b8e26228026594ae655ea5bf96d16cbccb",
+      "size": 137271655,
+      "rows": 659848,
+      "accepted": true
+    },
+    {
+      "path": "part_001.csv",
+      "sha256": "e8dcd667455e1b9305cba8746d0b61f84bc60193a3edfa4ccb2e30e4c6c10107",
+      "size": 143501087,
+      "rows": 686971,
+      "accepted": true
+    },
+    {
+      "path": "part_002.csv",
+      "sha256": "d114a34548763d74097d9bc31b5375070f5aaa0337ed3ce75b1d865cd3101c83",
+      "size": 155485327,
+      "rows": 743128,
+      "accepted": true
+    },
+    {
+      "path": "part_003.csv",
+      "sha256": "c35f1375d3ea62e8d4357fdc425ae78bbb0ad87968744803d1279b0a81807de0",
+      "size": 111786352,
+      "rows": 532765,
+      "accepted": true
+    },
+    {
+      "path": "part_004.csv",
+      "sha256": "113f999c307237f652d41ba9ed9e4b00612aa436f91e043bda0c93bed401fc3a",
+      "size": 110395333,
+      "rows": 526119,
+      "accepted": false
+    }
+  ],
+  "rows": 2622712,
+  "first": "2021-01-04",
+  "last": "2021-12-31",
+  "invalid_core_fields": 0,
+  "negative_rows": 0,
+  "zero_rows": 0,
+  "target_negative_rows": 0,
+  "target_zero_rows": 0,
+  "absent_optional_columns": []
+}

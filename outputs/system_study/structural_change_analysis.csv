@@ -1,0 +1,4 @@
+﻿series,months,estimated_break,level_pct,p_scan_block,design
+state_bottles,71,2022-08,6.063543154722989,0.030984507746126936,log trend + month dummies + scanned single level shift; circular block 6; exploratory
+target_bottles,71,2022-08,21.370188738032294,0.010494752623688156,log trend + month dummies + scanned single level shift; circular block 6; exploratory
+category_share,71,2025-08,-14.224903030124075,0.01649175412293853,log trend + month dummies + scanned single level shift; circular block 6; exploratory

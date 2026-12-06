@@ -1,0 +1,12 @@
+﻿archived,new,rows,archived_missing,archived_actual_fill,new_missing,old_missing_now_zero,old_missing_now_nonzero,old_known_values_changed,changed_before_scaling
+d_qty_lag1,g1_lag1,19265,4756,78.0,0,4756,0,0,4756
+d_qty_lag2,g1_lag2,19265,4841,77.0,0,4841,0,0,4841
+d_qty_lag3,g1_lag3,19265,4952,77.0,0,4952,0,0,4952
+d_qty_lag6,g1_lag6,19265,5352,77.0,0,5352,0,0,5352
+d_qty_lag12,g1_lag12,19265,8512,100.0,0,7671,841,0,8510
+d_avg3,g1_mean3,19265,0,37.0,0,0,0,0,0
+d_avg6,g1_mean6,19265,0,37.333333333333336,0,0,0,0,0
+d_avg12,g1_mean12,19265,1740,34.583333333333336,0,0,1740,0,1740
+s_stores,g1_stores1,19265,4756,14.0,0,4756,0,0,4756
+s_mean3,g1_stores3,19265,0,7.666666666666667,0,0,0,0,0
+d_share,g1_share1,19265,4756,0.0008191289621912159,0,4756,0,0,4756

@@ -1,0 +1,46 @@
+﻿feature,formula,source,group,core,code
+g1_lag1,Net bottles at calendar lag 1,historical official transactions,g1,True,src/system_study_data.py::features
+g1_lag2,Net bottles at calendar lag 2,historical official transactions,g1,True,src/system_study_data.py::features
+g1_lag3,Net bottles at calendar lag 3,historical official transactions,g1,True,src/system_study_data.py::features
+g1_lag6,Net bottles at calendar lag 6,historical official transactions,g1,True,src/system_study_data.py::features
+g1_lag12,Net bottles at calendar lag 12,historical official transactions,g1,True,src/system_study_data.py::features
+g1_mean3,Mean of net bottles across calendar window 3,historical official transactions,g1,True,src/system_study_data.py::features
+g1_sd3,Population SD of net bottles across calendar window 3,historical official transactions,g1,True,src/system_study_data.py::features
+g1_seen3,Indicator (lag 1) or count of observed order months across window 3,historical official transactions,g1,True,src/system_study_data.py::features
+g1_mean6,Mean of net bottles across calendar window 6,historical official transactions,g1,True,src/system_study_data.py::features
+g1_sd6,Population SD of net bottles across calendar window 6,historical official transactions,g1,True,src/system_study_data.py::features
+g1_seen6,Indicator (lag 1) or count of observed order months across window 6,historical official transactions,g1,True,src/system_study_data.py::features
+g1_mean12,Mean of net bottles across calendar window 12,historical official transactions,g1,True,src/system_study_data.py::features
+g1_sd12,Population SD of net bottles across calendar window 12,historical official transactions,g1,True,src/system_study_data.py::features
+g1_seen12,Indicator (lag 1) or count of observed order months across window 12,historical official transactions,g1,True,src/system_study_data.py::features
+g1_growth3_vs6,(rolling mean3-mean6)/(1+abs(mean6)),historical official transactions,g1,True,src/system_study_data.py::features
+g1_growth6_vs12,(rolling mean6-mean12)/(1+abs(mean12)),historical official transactions,g1,True,src/system_study_data.py::features
+g1_prior_year_vs_recent,(lag12-mean3)/(1+abs(mean3)),historical official transactions,g1,True,src/system_study_data.py::features
+g1_recency,Months since last observed category transaction,historical official transactions,g1,True,src/system_study_data.py::features
+g1_history,Number of historical months with actual category order records,historical official transactions,g1,True,src/system_study_data.py::features
+g1_top10,Number of prior monthly actual ranks <=10,historical official transactions,g1,True,src/system_study_data.py::features
+g1_share1,Lag-1 signed SKU net bottles divided by lag-1 category net bottles,historical official transactions,g1,True,src/system_study_data.py::features
+g1_share3,Calendar mean of prior three signed monthly shares,historical official transactions,g1,True,src/system_study_data.py::features
+g1_stores1,Distinct positive-order stores in lag 1,historical official transactions,g1,True,src/system_study_data.py::features
+g1_stores3,Calendar mean of prior three positive-order store counts,historical official transactions,g1,True,src/system_study_data.py::features
+g1_store_penetration,Lag-1 positive-order SKU stores / category positive-order stores,historical official transactions,g1,True,src/system_study_data.py::features
+g1_seen1,Indicator (lag 1) or count of observed order months across window 1,historical official transactions,g1,True,src/system_study_data.py::features
+g2_pack,Pack size of dominant historical spec in latest observed month,historical official transactions,g2,True,src/system_study_data.py::features
+g2_ml,Bottle volume of dominant historical spec in latest observed month,historical official transactions,g2,True,src/system_study_data.py::features
+g2_vendor,Historical modal supplier within selected item specification and month,historical official transactions,g2,True,src/system_study_data.py::features
+g3_state_bottles,Lag 1 statewide or category measured total: state_bottles,historical official transactions,g3,True,src/system_study_data.py::features
+g3_target_bottles,Lag 1 statewide or category measured total: target_bottles,historical official transactions,g3,True,src/system_study_data.py::features
+g3_category_share,Lag-1 category net bottles / statewide net bottles,historical official transactions,g3,True,src/system_study_data.py::features
+g3_state_stores,Lag 1 statewide or category measured total: state_stores,historical official transactions,g3,True,src/system_study_data.py::features
+g3_target_stores,Lag 1 statewide or category measured total: target_stores,historical official transactions,g3,True,src/system_study_data.py::features
+g3_target_items,Lag 1 statewide or category measured total: target_items,historical official transactions,g3,True,src/system_study_data.py::features
+g3_hhi_positive,Lag-1 sum of squared SKU shares after restricting to positive net quantities,historical official transactions,g3,True,src/system_study_data.py::features
+g3_growth_state_bottles,Prior 3-month mean / prior 6-month mean - 1 for state_bottles,historical official transactions,g3,True,src/system_study_data.py::features
+g3_growth_target_bottles,Prior 3-month mean / prior 6-month mean - 1 for target_bottles,historical official transactions,g3,True,src/system_study_data.py::features
+g3_target_cv,Prior six category months sampled standard deviation / mean,historical official transactions,g3,True,src/system_study_data.py::features
+g4_month_sin,sin(2*pi*(calendar month-1)/12),known calendar,g4,True,src/system_study_data.py::features
+g4_month_cos,cos(2*pi*(calendar month-1)/12),known calendar,g4,True,src/system_study_data.py::features
+g4_days,Days in target calendar month,known calendar,g4,True,src/system_study_data.py::features
+g4_business_days,Weekdays excluding observed US federal holidays,known calendar,g4,True,src/system_study_data.py::features
+g4_preholiday_days,Days in target month overlapping fixed 14-day lead windows,known calendar,g4,True,src/system_study_data.py::features
+optional_price,Median of actual same-spec positive transaction unit prices in previous six months,historical official transactions,optional,False,src/system_study_data.py::features

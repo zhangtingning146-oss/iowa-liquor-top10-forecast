@@ -1,0 +1,5 @@
+﻿check,passed
+core finite and complete,True
+core 19265 original label rows,True
+future excluded by read cutoffs,True
+unchanged candidate sets,True

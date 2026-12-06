@@ -1,0 +1,2 @@
+﻿check,passed,rows_compared,columns_compared,target_label_share_cells_changed,source
+October target transaction and spec plus December future transaction and spec,True,19265,53,301,temporary in-memory perturbation; excludes target rows from training and features

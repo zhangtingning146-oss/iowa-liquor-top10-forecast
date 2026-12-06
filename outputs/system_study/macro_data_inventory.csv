@@ -1,0 +1,11 @@
+﻿series,meaning,required_months,observed_months,cutoff_months,verified_cutoffs,accepted,reason,source
+IAUR,Iowa unemployment rate,70,69.0,52,0,False,Latest published vintage not complete over all 70 required months,https://alfred.stlouisfed.org/series?seid=IAUR
+UNRATE,US unemployment rate,70,69.0,52,0,False,Latest published vintage not complete over all 70 required months,https://alfred.stlouisfed.org/series?seid=UNRATE
+IALEIH,Iowa leisure and hospitality employment,70,70.0,52,52,True,Pass; value was retrievable in cutoff-date vintage,https://alfred.stlouisfed.org/series?seid=IALEIH
+IANA,Iowa total nonfarm employment,70,70.0,52,0,False,Exploratory inventory; not shortlisted for historical vintage certification,https://alfred.stlouisfed.org/series?seid=IANA
+DSPIC96,US real disposable personal income,70,70.0,52,0,False,Exploratory inventory; not shortlisted for historical vintage certification,https://alfred.stlouisfed.org/series?seid=DSPIC96
+UMCSENT,University of Michigan consumer sentiment,70,70.0,52,0,False,Exploratory inventory; not shortlisted for historical vintage certification,https://alfred.stlouisfed.org/series?seid=UMCSENT
+CUUR0000SEFW,US alcoholic beverages CPI,70,69.0,52,0,False,Latest published vintage not complete over all 70 required months,https://alfred.stlouisfed.org/series?seid=CUUR0000SEFW
+CPIAUCSL,US overall CPI,70,69.0,52,0,False,Latest published vintage not complete over all 70 required months,https://alfred.stlouisfed.org/series?seid=CPIAUCSL
+MRTSSM4453USN,"Beer, wine and liquor store retail sales",70,69.0,52,0,False,Latest published vintage not complete over all 70 required months,https://alfred.stlouisfed.org/series?seid=MRTSSM4453USN
+DEXMXUS,USD/MXN daily exchange rate,70,,52,0,False,Daily series; business-day publication and vintage completeness not certified,https://alfred.stlouisfed.org/series?seid=DEXMXUS

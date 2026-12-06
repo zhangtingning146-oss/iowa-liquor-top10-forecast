@@ -1,0 +1,5 @@
+-r requirements.txt
+xgboost==3.1.2
+catboost==1.2.8
+matplotlib==3.10.8
+threadpoolctl==3.8.0
