@@ -1,0 +1,8 @@
+constraint,valuation,unit,months,max_open_over,max_post_over,max_conservation_error
+capital_dynamic,book,continuous,1540,0.0,1.862645149230957e-09,3.637978807091713e-11
+capital_fixed,book,bottle,1540,0.0,-0.004178981296718121,0.0
+capital_fixed,book,case,1540,0.0,-0.018143269699066877,0.0
+capital_fixed,book,continuous,8866,0.0,5.122274160385132e-09,4.3655745685100555e-11
+capital_fixed,marked,continuous,308,0.0,1.3969838619232178e-09,3.2741809263825417e-11
+flow_dynamic,book,continuous,1540,0.0,3819463.868196443,5.820766091346741e-11
+flow_fixed,book,continuous,1540,0.0,3735359.6825429443,5.820766091346741e-11

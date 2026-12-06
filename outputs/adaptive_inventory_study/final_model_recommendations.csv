@@ -1,0 +1,5 @@
+task,recommendation,validation_evidence,exploratory_evidence,interpretation,formal_version
+月度净采购Top10,24个月自然零值岭回归,2025 Precision 0.8333 NDCG 0.91846 新入榜11/28,2026 Precision 0.8300 NDCG 0.92488 新入榜6/19,原验证优于LambdaRank和三月均值，保留历史EWM为强基准,仅作为下次候选
+商品净采购瓶数,EWM默认加日度LightGBM边界辅助,第8到15名 MAE 413对344,第8到15名 MAE 320对250,LightGBM对真实新入榜无稳定优势，门控并行跟踪,商业辅助
+库存与供应,固定资本下EWM点预测加EWM残差风险,相同资本下优先测服务权重及1.05倍备货,联合22月瓶数85.54%且重点服务90.73%,若关注小品覆盖可对照Q75但须展示重点商品的代价,情景分析
+边界入榜概率,EWM联合残差与历史频率并列,边界Brier 0.1001及0.0943,边界Brier 0.0952及0.0981,概率辅助识别不确定性，禁止解释成服务率或承诺,商业辅助

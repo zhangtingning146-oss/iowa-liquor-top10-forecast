@@ -1,0 +1,9 @@
+﻿year,cycle,method,origins,events,brier,positive_prediction_precision,positive_prediction_recall
+2025,monthly,event_prob_baseline,3,1,0.48379629629629634,0.3333333333333333,1.0
+2025,monthly,event_prob_renewal,3,1,0.3991769547325103,0.5,1.0
+2025,not_established,event_prob_baseline,4707,191,0.02763909543705592,0.5140845070422535,0.38219895287958117
+2025,two_to_three_months,event_prob_baseline,10,4,0.2618055555555555,0.3333333333333333,0.5
+2025,two_to_three_months,event_prob_renewal,10,4,0.32352777777777775,0.3333333333333333,0.25
+2026,not_established,event_prob_baseline,3887,149,0.028036832175628162,0.4482758620689655,0.348993288590604
+2026,two_to_three_months,event_prob_baseline,4,3,0.29513888888888884,0.5,0.3333333333333333
+2026,two_to_three_months,event_prob_renewal,4,3,0.255,1.0,0.6666666666666666
