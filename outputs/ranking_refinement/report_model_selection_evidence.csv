@@ -1,0 +1,4 @@
+﻿decision,model,months,ndcg,precision
+2025 full previous search winner,lgb_rank/stores/standard/expanding,12,0.9241858892513856,0.8416666666666667
+2025 Ridge-family winner,ridge/intensity/standard/24,12,0.9202326023097868,0.8416666666666667
+2026 previous-study hindsight maximum,lgb_rank/without_activity/standard/24,10,0.93165437337763,0.86

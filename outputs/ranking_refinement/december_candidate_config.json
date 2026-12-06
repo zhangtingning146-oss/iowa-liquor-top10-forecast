@@ -1,0 +1,31 @@
+{
+  "state": "awaiting_user_choice_and_prospective_time_check",
+  "time_basis": "post-November-publication only, 2026-11-30 order cutoff",
+  "metric": "official full-category Precision@10 and linear-gain NDCG@10; exact ranks secondary",
+  "candidates": {
+    "ewm_rank": {
+      "basis": "Small positive NDCG differences compared with EWM in both periods; no additional entrant hits; fixed equal-weight rank average.",
+      "components": {
+        "ewm":{"family":"ewm"},
+        "lgb_rank_d":{"family":"lgb_rank","group":"D","objective":"standard","window":24}
+      }
+    },
+    "ridge_flow": {
+      "basis": "Matched Ridge ablation removing undefined states; NDCG exceeds EWM in both historical periods with modest effects and clear input semantics.",
+      "components": {
+        "ridge_flow":{"family":"ridge","group":"natural_intensity","objective":"standard","window":24}
+      }
+    },
+    "rank_stores_expanding": {
+      "basis": "Highest NDCG in the preceding full 2025 validation search; exploratory NDCG below the EWM. The overlap ratio has an explicit undefined-state indicator.",
+      "components": {
+        "rank_stores_expanding":{"family":"lgb_rank","group":"stores","objective":"standard","window":"expanding"}
+      }
+    }
+  },
+  "baselines": {
+    "ewm":{"family":"ewm"},
+    "mean3":{"family":"mean3"},
+    "weighted6":{"family":"weighted6"}
+  }
+}

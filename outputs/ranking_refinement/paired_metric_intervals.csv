@@ -1,0 +1,589 @@
+﻿split,model,reference,contrast,metric,months,delta,lower,upper,wins,ties,losses
+exploratory,rank_A_mean3,qty_mean3,rank versus quantity,precision,10,-0.009999999999999998,-0.029999999999999992,0.0,0,9,1
+exploratory,rank_A_mean3,qty_mean3,rank versus quantity,ndcg,10,-0.011641686647446026,-0.02714053653101899,0.00032772747753605143,5,1,4
+exploratory,rank_A_mean3,qty_mean3,rank versus quantity,exact_rate,10,-0.020000000000000007,-0.05,0.009999999999999998,1,6,3
+exploratory,rank_A_mean3,qty_mean3,rank versus quantity,full_rank_mae,10,3.6699999999999995,1.0299999999999998,6.32,2,1,7
+exploratory,rank_A_mean3,qty_mean3,rank versus quantity,capped_rank_mae,10,0.030000000000000027,-0.06999999999999998,0.14999999999999997,2,5,3
+exploratory,rank_A_mean3,qty_mean3,rank versus quantity,entrant_hits,10,-0.1,-0.3,0.0,0,9,1
+exploratory,rank_B_mean3,qty_mean3,rank versus quantity,precision,10,-0.009999999999999998,-0.029999999999999992,0.0,0,9,1
+exploratory,rank_B_mean3,qty_mean3,rank versus quantity,ndcg,10,-0.011582057763365138,-0.02714053653101899,-4.07455904037235e-05,5,1,4
+exploratory,rank_B_mean3,qty_mean3,rank versus quantity,exact_rate,10,-5.551115123125783e-18,-0.03000000000000001,0.039999999999999994,2,6,2
+exploratory,rank_B_mean3,qty_mean3,rank versus quantity,full_rank_mae,10,3.62,0.9900000000000002,6.345250000000002,3,0,7
+exploratory,rank_B_mean3,qty_mean3,rank versus quantity,capped_rank_mae,10,0.010000000000000031,-0.10999999999999996,0.15,2,5,3
+exploratory,rank_B_mean3,qty_mean3,rank versus quantity,entrant_hits,10,-0.1,-0.3,0.0,0,9,1
+exploratory,rank_A_mean6,qty_mean6,rank versus quantity,precision,10,-0.019999999999999997,-0.039999999999999994,0.0,0,8,2
+exploratory,rank_A_mean6,qty_mean6,rank versus quantity,ndcg,10,-0.009454810108798072,-0.018779761150543885,-0.00012994098365706196,1,4,5
+exploratory,rank_A_mean6,qty_mean6,rank versus quantity,exact_rate,10,-0.019999999999999993,-0.06999999999999999,0.020000000000000014,2,5,3
+exploratory,rank_A_mean6,qty_mean6,rank versus quantity,full_rank_mae,10,4.140000000000001,2.1895,6.21,2,0,8
+exploratory,rank_A_mean6,qty_mean6,rank versus quantity,capped_rank_mae,10,0.09999999999999995,0.0,0.1999999999999999,0,7,3
+exploratory,rank_A_mean6,qty_mean6,rank versus quantity,entrant_hits,10,-0.2,-0.4,0.0,0,8,2
+exploratory,rank_B_mean6,qty_mean6,rank versus quantity,precision,10,-0.019999999999999997,-0.039999999999999994,0.0,0,8,2
+exploratory,rank_B_mean6,qty_mean6,rank versus quantity,ndcg,10,-0.007168094318565954,-0.017336074588642992,0.0008454405403932163,1,5,4
+exploratory,rank_B_mean6,qty_mean6,rank versus quantity,exact_rate,10,-0.03,-0.06999999999999999,0.0,0,8,2
+exploratory,rank_B_mean6,qty_mean6,rank versus quantity,full_rank_mae,10,4.1000000000000005,2.12,6.3100000000000005,2,0,8
+exploratory,rank_B_mean6,qty_mean6,rank versus quantity,capped_rank_mae,10,0.07999999999999996,-0.039999999999999994,0.1999999999999999,1,6,3
+exploratory,rank_B_mean6,qty_mean6,rank versus quantity,entrant_hits,10,-0.2,-0.4,0.0,0,8,2
+exploratory,rank_A_weighted6,qty_weighted6,rank versus quantity,precision,10,-0.019999999999999997,-0.04999999999999999,0.0,0,8,2
+exploratory,rank_A_weighted6,qty_weighted6,rank versus quantity,ndcg,10,-0.014487851327629985,-0.03234449819632061,-0.0020098915357762872,2,3,5
+exploratory,rank_A_weighted6,qty_weighted6,rank versus quantity,exact_rate,10,-0.010000000000000004,-0.040000000000000015,0.020000000000000007,1,7,2
+exploratory,rank_A_weighted6,qty_weighted6,rank versus quantity,full_rank_mae,10,3.8099999999999996,1.9599999999999997,5.89,1,1,8
+exploratory,rank_A_weighted6,qty_weighted6,rank versus quantity,capped_rank_mae,10,0.08999999999999994,0.029999999999999964,0.14999999999999997,1,4,5
+exploratory,rank_A_weighted6,qty_weighted6,rank versus quantity,entrant_hits,10,-0.2,-0.4,0.0,0,8,2
+exploratory,rank_B_weighted6,qty_weighted6,rank versus quantity,precision,10,-0.019999999999999997,-0.04999999999999999,0.0,0,8,2
+exploratory,rank_B_weighted6,qty_weighted6,rank versus quantity,ndcg,10,-0.014487851327629985,-0.03262214855077247,-0.0017626061189627523,2,3,5
+exploratory,rank_B_weighted6,qty_weighted6,rank versus quantity,exact_rate,10,-0.010000000000000004,-0.03000000000000001,0.020000000000000007,1,7,2
+exploratory,rank_B_weighted6,qty_weighted6,rank versus quantity,full_rank_mae,10,3.8,2.02,5.91,1,0,9
+exploratory,rank_B_weighted6,qty_weighted6,rank versus quantity,capped_rank_mae,10,0.08999999999999994,0.02999999999999998,0.15,1,4,5
+exploratory,rank_B_weighted6,qty_weighted6,rank versus quantity,entrant_hits,10,-0.2,-0.4,0.0,0,8,2
+exploratory,rank_A_ewm,qty_ewm,rank versus quantity,precision,10,-0.030000000000000006,-0.06000000000000001,0.0,0,7,3
+exploratory,rank_A_ewm,qty_ewm,rank versus quantity,ndcg,10,-0.017897675599448083,-0.0340229262134804,-0.005103272274536915,1,3,6
+exploratory,rank_A_ewm,qty_ewm,rank versus quantity,exact_rate,10,0.019999999999999997,0.0,0.039999999999999994,2,8,0
+exploratory,rank_A_ewm,qty_ewm,rank versus quantity,full_rank_mae,10,2.85,1.4399999999999997,4.469999999999999,2,0,8
+exploratory,rank_A_ewm,qty_ewm,rank versus quantity,capped_rank_mae,10,0.039999999999999945,-0.040000000000000036,0.1099999999999999,2,3,5
+exploratory,rank_A_ewm,qty_ewm,rank versus quantity,entrant_hits,10,-0.3,-0.5,-0.1,0,7,3
+exploratory,rank_B_ewm,qty_ewm,rank versus quantity,precision,10,-0.030000000000000006,-0.06000000000000001,0.0,0,7,3
+exploratory,rank_B_ewm,qty_ewm,rank versus quantity,ndcg,10,-0.017897675599448083,-0.03496058892434361,-0.005089713142559393,1,3,6
+exploratory,rank_B_ewm,qty_ewm,rank versus quantity,exact_rate,10,0.019999999999999997,0.0,0.039999999999999994,2,8,0
+exploratory,rank_B_ewm,qty_ewm,rank versus quantity,full_rank_mae,10,2.81,1.42,4.400500000000002,2,0,8
+exploratory,rank_B_ewm,qty_ewm,rank versus quantity,capped_rank_mae,10,0.039999999999999945,-0.040000000000000015,0.10999999999999988,2,3,5
+exploratory,rank_B_ewm,qty_ewm,rank versus quantity,entrant_hits,10,-0.3,-0.5,-0.1,0,7,3
+exploratory,rank_A_year,qty_year,rank versus quantity,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,qty_year,rank versus quantity,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,qty_year,rank versus quantity,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,qty_year,rank versus quantity,full_rank_mae,10,0.009999999999999964,0.0,0.029999999999999895,0,9,1
+exploratory,rank_A_year,qty_year,rank versus quantity,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,qty_year,rank versus quantity,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_B_year,qty_year,rank versus quantity,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_B_year,qty_year,rank versus quantity,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_B_year,qty_year,rank versus quantity,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_B_year,qty_year,rank versus quantity,full_rank_mae,10,0.009999999999999964,0.0,0.029999999999999895,0,9,1
+exploratory,rank_B_year,qty_year,rank versus quantity,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_B_year,qty_year,rank versus quantity,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_last,rank_B_last,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_last,rank_B_last,normalized versus raw,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_last,rank_B_last,normalized versus raw,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_last,rank_B_last,normalized versus raw,full_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_last,rank_B_last,normalized versus raw,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_last,rank_B_last,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean3,rank_B_mean3,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean3,rank_B_mean3,normalized versus raw,ndcg,10,-5.962888408088674e-05,-0.0001788866522426602,0.0,0,9,1
+exploratory,rank_A_mean3,rank_B_mean3,normalized versus raw,exact_rate,10,-0.02,-0.06000000000000001,0.0,0,9,1
+exploratory,rank_A_mean3,rank_B_mean3,normalized versus raw,full_rank_mae,10,0.049999999999999864,-0.029999999999999895,0.13999999999999954,1,6,3
+exploratory,rank_A_mean3,rank_B_mean3,normalized versus raw,capped_rank_mae,10,0.019999999999999997,0.0,0.059999999999999984,0,9,1
+exploratory,rank_A_mean3,rank_B_mean3,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean6,rank_B_mean6,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean6,rank_B_mean6,normalized versus raw,ndcg,10,-0.002286715790232119,-0.005705792208480154,-7.63324113406405e-05,0,7,3
+exploratory,rank_A_mean6,rank_B_mean6,normalized versus raw,exact_rate,10,0.010000000000000005,-0.019999999999999997,0.04000000000000001,2,7,1
+exploratory,rank_A_mean6,rank_B_mean6,normalized versus raw,full_rank_mae,10,0.039999999999999945,0.0,0.07999999999999999,0,8,2
+exploratory,rank_A_mean6,rank_B_mean6,normalized versus raw,capped_rank_mae,10,0.019999999999999997,0.0,0.059999999999999984,0,9,1
+exploratory,rank_A_mean6,rank_B_mean6,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean12,rank_B_mean12,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean12,rank_B_mean12,normalized versus raw,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean12,rank_B_mean12,normalized versus raw,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean12,rank_B_mean12,normalized versus raw,full_rank_mae,10,-0.030000000000000072,-0.08000000000000007,0.009999999999999964,3,6,1
+exploratory,rank_A_mean12,rank_B_mean12,normalized versus raw,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_mean12,rank_B_mean12,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_median3,rank_B_median3,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_median3,rank_B_median3,normalized versus raw,ndcg,10,-0.0004626789640971185,-0.0013880368922913554,0.0,0,9,1
+exploratory,rank_A_median3,rank_B_median3,normalized versus raw,exact_rate,10,-0.009999999999999998,-0.029999999999999992,0.0,0,9,1
+exploratory,rank_A_median3,rank_B_median3,normalized versus raw,full_rank_mae,10,0.040000000000000036,-0.059999999999999956,0.12000000000000009,2,4,4
+exploratory,rank_A_median3,rank_B_median3,normalized versus raw,capped_rank_mae,10,0.019999999999999997,0.0,0.059999999999999984,0,9,1
+exploratory,rank_A_median3,rank_B_median3,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_median6,rank_B_median6,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_median6,rank_B_median6,normalized versus raw,ndcg,10,0.0012623016116729779,-0.0013294787732873402,0.005090448421701732,2,6,2
+exploratory,rank_A_median6,rank_B_median6,normalized versus raw,exact_rate,10,0.020000000000000004,0.0,0.05000000000000001,2,8,0
+exploratory,rank_A_median6,rank_B_median6,normalized versus raw,full_rank_mae,10,-0.020000000000000018,-0.09000000000000008,0.049999999999999954,4,4,2
+exploratory,rank_A_median6,rank_B_median6,normalized versus raw,capped_rank_mae,10,2.2204460492503132e-17,-0.05999999999999992,0.059999999999999984,1,8,1
+exploratory,rank_A_median6,rank_B_median6,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_weighted6,rank_B_weighted6,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_weighted6,rank_B_weighted6,normalized versus raw,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_weighted6,rank_B_weighted6,normalized versus raw,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_weighted6,rank_B_weighted6,normalized versus raw,full_rank_mae,10,0.009999999999999964,-0.029999999999999895,0.04999999999999982,2,6,2
+exploratory,rank_A_weighted6,rank_B_weighted6,normalized versus raw,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_weighted6,rank_B_weighted6,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_ewm,rank_B_ewm,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_ewm,rank_B_ewm,normalized versus raw,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_ewm,rank_B_ewm,normalized versus raw,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_ewm,rank_B_ewm,normalized versus raw,full_rank_mae,10,0.039999999999999855,0.0,0.07999999999999971,0,8,2
+exploratory,rank_A_ewm,rank_B_ewm,normalized versus raw,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_ewm,rank_B_ewm,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,rank_B_year,normalized versus raw,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,rank_B_year,normalized versus raw,ndcg,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,rank_B_year,normalized versus raw,exact_rate,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,rank_B_year,normalized versus raw,full_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,rank_B_year,normalized versus raw,capped_rank_mae,10,0.0,0.0,0.0,0,10,0
+exploratory,rank_A_year,rank_B_year,normalized versus raw,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,qty_mean3,qty_ewm,strong or persistence baseline,precision,10,1.1102230246251566e-17,-0.029999999999999992,0.030000000000000027,1,8,1
+exploratory,qty_mean3,qty_ewm,strong or persistence baseline,ndcg,10,-0.0021372386196390593,-0.010549432629709789,0.006742891702025527,3,1,6
+exploratory,qty_mean3,qty_ewm,strong or persistence baseline,exact_rate,10,0.010000000000000005,-0.039999999999999994,0.06000000000000001,3,5,2
+exploratory,qty_mean3,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.05,-0.36999999999999994,0.55,6,0,4
+exploratory,qty_mean3,qty_ewm,strong or persistence baseline,capped_rank_mae,10,0.07999999999999993,-0.050000000000000044,0.20999999999999988,3,3,4
+exploratory,qty_mean3,qty_ewm,strong or persistence baseline,entrant_hits,10,0.0,-0.3,0.3,1,8,1
+exploratory,qty_mean3,last_month,strong or persistence baseline,precision,10,0.010000000000000009,-0.030000000000000016,0.06000000000000003,3,5,2
+exploratory,qty_mean3,last_month,strong or persistence baseline,ndcg,10,0.007972844557356862,-0.02716283190930452,0.03526366569651591,7,0,3
+exploratory,qty_mean3,last_month,strong or persistence baseline,exact_rate,10,-0.02999999999999999,-0.09999999999999998,0.040000000000000015,4,2,4
+exploratory,qty_mean3,last_month,strong or persistence baseline,full_rank_mae,10,-4.119999999999999,-11.559999999999999,-0.01474999999999927,7,0,3
+exploratory,qty_mean3,last_month,strong or persistence baseline,capped_rank_mae,10,-0.06000000000000003,-0.42000000000000004,0.3199999999999999,5,1,4
+exploratory,qty_mean3,last_month,strong or persistence baseline,entrant_hits,10,0.5,0.1,1.0,4,6,0
+exploratory,qty_weighted6,qty_ewm,strong or persistence baseline,precision,10,-0.010000000000000009,-0.030000000000000027,0.0,0,9,1
+exploratory,qty_weighted6,qty_ewm,strong or persistence baseline,ndcg,10,-0.003461193006024865,-0.010431903551429167,0.0008920701274658603,4,3,3
+exploratory,qty_weighted6,qty_ewm,strong or persistence baseline,exact_rate,10,0.04,0.009999999999999998,0.07000000000000002,3,7,0
+exploratory,qty_weighted6,qty_ewm,strong or persistence baseline,full_rank_mae,10,-0.14999999999999997,-0.36000000000000004,0.04000000000000008,5,2,3
+exploratory,qty_weighted6,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.04,-0.09999999999999995,0.019999999999999983,4,5,1
+exploratory,qty_weighted6,qty_ewm,strong or persistence baseline,entrant_hits,10,-0.1,-0.3,0.0,0,9,1
+exploratory,qty_weighted6,last_month,strong or persistence baseline,precision,10,-1.1102230246251566e-17,-0.030000000000000027,0.029999999999999992,2,6,2
+exploratory,qty_weighted6,last_month,strong or persistence baseline,ndcg,10,0.006648890170971056,-0.030280358712630694,0.0347113365687182,6,0,4
+exploratory,qty_weighted6,last_month,strong or persistence baseline,exact_rate,10,5.551115123125783e-18,-0.06999999999999998,0.06000000000000001,4,3,3
+exploratory,qty_weighted6,last_month,strong or persistence baseline,full_rank_mae,10,-4.32,-11.46525,-0.1547499999999991,7,0,3
+exploratory,qty_weighted6,last_month,strong or persistence baseline,capped_rank_mae,10,-0.17999999999999997,-0.61,0.28,5,1,4
+exploratory,qty_weighted6,last_month,strong or persistence baseline,entrant_hits,10,0.4,0.1,0.7,3,7,0
+exploratory,rank_A_mean3,qty_ewm,strong or persistence baseline,precision,10,-0.009999999999999986,-0.04999999999999999,0.020000000000000028,1,7,2
+exploratory,rank_A_mean3,qty_ewm,strong or persistence baseline,ndcg,10,-0.013778925267085084,-0.031422766725577096,0.00029083085052075225,5,0,5
+exploratory,rank_A_mean3,qty_ewm,strong or persistence baseline,exact_rate,10,-0.01,-0.06,0.03,4,3,3
+exploratory,rank_A_mean3,qty_ewm,strong or persistence baseline,full_rank_mae,10,3.72,0.8747499999999997,6.970000000000001,3,0,7
+exploratory,rank_A_mean3,qty_ewm,strong or persistence baseline,capped_rank_mae,10,0.10999999999999996,-0.06999999999999998,0.26999999999999996,4,1,5
+exploratory,rank_A_mean3,qty_ewm,strong or persistence baseline,entrant_hits,10,-0.1,-0.4,0.2,1,7,2
+exploratory,rank_A_mean3,last_month,strong or persistence baseline,precision,10,1.1102230246251566e-17,-0.05000000000000002,0.060000000000000026,3,4,3
+exploratory,rank_A_mean3,last_month,strong or persistence baseline,ndcg,10,-0.003668842090089164,-0.04658726720329392,0.030431562704567826,7,0,3
+exploratory,rank_A_mean3,last_month,strong or persistence baseline,exact_rate,10,-0.04999999999999999,-0.11000000000000001,0.010000000000000005,2,4,4
+exploratory,rank_A_mean3,last_month,strong or persistence baseline,full_rank_mae,10,-0.44999999999999984,-6.35,4.081000000000003,4,0,6
+exploratory,rank_A_mean3,last_month,strong or persistence baseline,capped_rank_mae,10,-0.030000000000000006,-0.4000000000000001,0.4052500000000009,5,1,4
+exploratory,rank_A_mean3,last_month,strong or persistence baseline,entrant_hits,10,0.4,0.0,0.9,3,7,0
+exploratory,ewm_rank,qty_ewm,strong or persistence baseline,precision,10,0.020000000000000007,0.0,0.04000000000000002,2,8,0
+exploratory,ewm_rank,qty_ewm,strong or persistence baseline,ndcg,10,0.0030840166131972935,0.001624730619463034,0.0044782183374144965,8,1,1
+exploratory,ewm_rank,qty_ewm,strong or persistence baseline,exact_rate,10,0.05,0.009999999999999998,0.1,4,6,0
+exploratory,ewm_rank,qty_ewm,strong or persistence baseline,full_rank_mae,10,-0.02000000000000004,-0.2600000000000001,0.235250000000001,5,2,3
+exploratory,ewm_rank,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.040000000000000015,-0.07000000000000003,-0.009999999999999998,4,4,2
+exploratory,ewm_rank,qty_ewm,strong or persistence baseline,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,ewm_rank,last_month,strong or persistence baseline,precision,10,0.030000000000000006,-0.009999999999999998,0.050000000000000024,4,5,1
+exploratory,ewm_rank,last_month,strong or persistence baseline,ndcg,10,0.013194099790193214,-0.024949191759522534,0.04018181284062755,7,0,3
+exploratory,ewm_rank,last_month,strong or persistence baseline,exact_rate,10,0.010000000000000005,-0.06999999999999999,0.08,3,4,3
+exploratory,ewm_rank,last_month,strong or persistence baseline,full_rank_mae,10,-4.1899999999999995,-11.270499999999998,0.0752500000000008,7,0,3
+exploratory,ewm_rank,last_month,strong or persistence baseline,capped_rank_mae,10,-0.17999999999999997,-0.5899999999999999,0.26999999999999996,5,1,4
+exploratory,ewm_rank,last_month,strong or persistence baseline,entrant_hits,10,0.5,0.2,0.8,4,6,0
+exploratory,ridge_natural_counts,qty_ewm,strong or persistence baseline,precision,10,0.009999999999999998,0.0,0.029999999999999992,1,9,0
+exploratory,ridge_natural_counts,qty_ewm,strong or persistence baseline,ndcg,10,0.0012648920541234788,-0.0019688201189080766,0.004433868899167949,6,0,4
+exploratory,ridge_natural_counts,qty_ewm,strong or persistence baseline,exact_rate,10,0.02,-0.009999999999999998,0.06,2,7,1
+exploratory,ridge_natural_counts,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.31999999999999995,0.15000000000000005,0.53,2,1,7
+exploratory,ridge_natural_counts,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.040000000000000036,-0.17000000000000007,0.09000000000000004,5,2,3
+exploratory,ridge_natural_counts,qty_ewm,strong or persistence baseline,entrant_hits,10,0.1,0.0,0.3,1,9,0
+exploratory,ridge_natural_counts,last_month,strong or persistence baseline,precision,10,0.019999999999999997,-0.019999999999999997,0.059999999999999984,4,4,2
+exploratory,ridge_natural_counts,last_month,strong or persistence baseline,ndcg,10,0.0113749752311194,-0.028181932807825043,0.039619556838272556,7,0,3
+exploratory,ridge_natural_counts,last_month,strong or persistence baseline,exact_rate,10,-0.019999999999999993,-0.09999999999999998,0.06000000000000001,4,0,6
+exploratory,ridge_natural_counts,last_month,strong or persistence baseline,full_rank_mae,10,-3.849999999999999,-11.099999999999998,0.40050000000000163,7,0,3
+exploratory,ridge_natural_counts,last_month,strong or persistence baseline,capped_rank_mae,10,-0.18,-0.59,0.25999999999999995,7,0,3
+exploratory,ridge_natural_counts,last_month,strong or persistence baseline,entrant_hits,10,0.6,0.2,1.0,5,5,0
+exploratory,rank_stores_expanding,qty_ewm,strong or persistence baseline,precision,10,0.030000000000000016,0.0,0.06000000000000003,3,7,0
+exploratory,rank_stores_expanding,qty_ewm,strong or persistence baseline,ndcg,10,-0.0016954627982027847,-0.01791303002470326,0.015714659537135835,6,0,4
+exploratory,rank_stores_expanding,qty_ewm,strong or persistence baseline,exact_rate,10,0.06,0.029999999999999992,0.09,7,2,1
+exploratory,rank_stores_expanding,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.29999999999999993,-0.19000000000000003,0.8852500000000008,2,1,7
+exploratory,rank_stores_expanding,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.06000000000000001,-0.17000000000000004,0.06999999999999998,5,2,3
+exploratory,rank_stores_expanding,qty_ewm,strong or persistence baseline,entrant_hits,10,0.1,-0.3,0.5,3,5,2
+exploratory,rank_stores_expanding,last_month,strong or persistence baseline,precision,10,0.040000000000000015,-0.009999999999999998,0.09000000000000001,4,5,1
+exploratory,rank_stores_expanding,last_month,strong or persistence baseline,ndcg,10,0.008414620378793137,-0.038561119355214425,0.045693813294112165,8,0,2
+exploratory,rank_stores_expanding,last_month,strong or persistence baseline,exact_rate,10,0.020000000000000007,-0.030000000000000006,0.08,4,3,3
+exploratory,rank_stores_expanding,last_month,strong or persistence baseline,full_rank_mae,10,-3.87,-10.59,0.2552500000000009,6,1,3
+exploratory,rank_stores_expanding,last_month,strong or persistence baseline,capped_rank_mae,10,-0.2,-0.65,0.2652500000000009,6,1,3
+exploratory,rank_stores_expanding,last_month,strong or persistence baseline,entrant_hits,10,0.6,0.2,1.0,5,5,0
+exploratory,ridge_core,qty_ewm,strong or persistence baseline,precision,10,0.009999999999999998,0.0,0.029999999999999992,1,9,0
+exploratory,ridge_core,qty_ewm,strong or persistence baseline,ndcg,10,-0.0006436534398912896,-0.007499883311879274,0.004528919950136369,7,0,3
+exploratory,ridge_core,qty_ewm,strong or persistence baseline,exact_rate,10,0.039999999999999994,0.009999999999999998,0.07,3,7,0
+exploratory,ridge_core,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.3,0.01475000000000002,0.5700000000000001,3,1,6
+exploratory,ridge_core,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.07000000000000002,-0.18000000000000008,0.030000000000000047,5,3,2
+exploratory,ridge_core,qty_ewm,strong or persistence baseline,entrant_hits,10,0.0,-0.2,0.2,1,8,1
+exploratory,ridge_core,last_month,strong or persistence baseline,precision,10,0.019999999999999997,-0.020000000000000007,0.059999999999999984,4,4,2
+exploratory,ridge_core,last_month,strong or persistence baseline,ndcg,10,0.009466429737104631,-0.028529902241349853,0.03766540817567697,7,0,3
+exploratory,ridge_core,last_month,strong or persistence baseline,exact_rate,10,5.551115123125783e-18,-0.07999999999999999,0.08,4,1,5
+exploratory,ridge_core,last_month,strong or persistence baseline,full_rank_mae,10,-3.87,-11.245249999999999,0.5000000000000001,7,0,3
+exploratory,ridge_core,last_month,strong or persistence baseline,capped_rank_mae,10,-0.20999999999999996,-0.59,0.22,7,0,3
+exploratory,ridge_core,last_month,strong or persistence baseline,entrant_hits,10,0.5,0.2,0.9,4,6,0
+exploratory,ridge_intensity,qty_ewm,strong or persistence baseline,precision,10,0.009999999999999998,0.0,0.029999999999999992,1,9,0
+exploratory,ridge_intensity,qty_ewm,strong or persistence baseline,ndcg,10,-0.0035468231360587963,-0.014243798269587257,0.0037114988137244647,5,0,5
+exploratory,ridge_intensity,qty_ewm,strong or persistence baseline,exact_rate,10,0.04,0.0,0.07000000000000002,4,5,1
+exploratory,ridge_intensity,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.41,0.13,0.7499999999999998,3,0,7
+exploratory,ridge_intensity,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.06000000000000003,-0.19000000000000009,0.07999999999999999,5,2,3
+exploratory,ridge_intensity,qty_ewm,strong or persistence baseline,entrant_hits,10,0.2,0.0,0.4,2,8,0
+exploratory,ridge_intensity,last_month,strong or persistence baseline,precision,10,0.019999999999999997,-0.019999999999999997,0.06,4,4,2
+exploratory,ridge_intensity,last_month,strong or persistence baseline,ndcg,10,0.006563260040937125,-0.035552495824154054,0.039461625427494706,7,0,3
+exploratory,ridge_intensity,last_month,strong or persistence baseline,exact_rate,10,5.551115123125783e-18,-0.06999999999999998,0.07999999999999999,4,0,6
+exploratory,ridge_intensity,last_month,strong or persistence baseline,full_rank_mae,10,-3.7599999999999993,-10.940000000000001,0.4152500000000007,6,1,3
+exploratory,ridge_intensity,last_month,strong or persistence baseline,capped_rank_mae,10,-0.2,-0.6100000000000001,0.25999999999999995,7,0,3
+exploratory,ridge_intensity,last_month,strong or persistence baseline,entrant_hits,10,0.7,0.4,1.0,6,4,0
+exploratory,rank_extended,qty_ewm,strong or persistence baseline,precision,10,0.040000000000000015,0.009999999999999998,0.07000000000000003,4,6,0
+exploratory,rank_extended,qty_ewm,strong or persistence baseline,ndcg,10,0.0069279852178879995,-0.004089076793390491,0.01775453235583376,5,0,5
+exploratory,rank_extended,qty_ewm,strong or persistence baseline,exact_rate,10,-0.009999999999999998,-0.08,0.04000000000000001,2,7,1
+exploratory,rank_extended,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.14999999999999997,-0.08000000000000003,0.41999999999999993,4,1,5
+exploratory,rank_extended,qty_ewm,strong or persistence baseline,capped_rank_mae,10,0.19,-0.030000000000000006,0.44000000000000006,4,1,5
+exploratory,rank_extended,qty_ewm,strong or persistence baseline,entrant_hits,10,0.2,0.0,0.4,2,8,0
+exploratory,rank_extended,last_month,strong or persistence baseline,precision,10,0.05000000000000001,-0.009999999999999998,0.11000000000000001,4,5,1
+exploratory,rank_extended,last_month,strong or persistence baseline,ndcg,10,0.01703806839488392,-0.024268066064735062,0.04947591959369174,7,0,3
+exploratory,rank_extended,last_month,strong or persistence baseline,exact_rate,10,-0.04999999999999999,-0.13999999999999999,0.04000000000000001,2,2,6
+exploratory,rank_extended,last_month,strong or persistence baseline,full_rank_mae,10,-4.02,-11.159999999999998,0.2899999999999999,6,0,4
+exploratory,rank_extended,last_month,strong or persistence baseline,capped_rank_mae,10,0.050000000000000024,-0.33999999999999997,0.5,5,0,5
+exploratory,rank_extended,last_month,strong or persistence baseline,entrant_hits,10,0.7,0.3,1.1,5,5,0
+exploratory,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,precision,10,0.040000000000000015,0.009999999999999998,0.07000000000000003,4,6,0
+exploratory,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,ndcg,10,0.009505168260702001,0.0003438274271017189,0.018674458003032777,7,0,3
+exploratory,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,exact_rate,10,0.019999999999999997,-0.05,0.11000000000000001,2,6,2
+exploratory,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,full_rank_mae,10,-0.07000000000000002,-0.23000000000000004,0.10000000000000003,6,1,3
+exploratory,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,capped_rank_mae,10,0.059999999999999984,-0.10000000000000007,0.22000000000000003,4,3,3
+exploratory,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,entrant_hits,10,0.2,0.0,0.4,2,8,0
+exploratory,lgb_rank_no_undefined,last_month,strong or persistence baseline,precision,10,0.05000000000000001,-0.009999999999999986,0.10999999999999999,4,5,1
+exploratory,lgb_rank_no_undefined,last_month,strong or persistence baseline,ndcg,10,0.019615251437697923,-0.022688729529298613,0.051384119255519105,7,0,3
+exploratory,lgb_rank_no_undefined,last_month,strong or persistence baseline,exact_rate,10,-0.019999999999999997,-0.11999999999999997,0.11999999999999997,2,2,6
+exploratory,lgb_rank_no_undefined,last_month,strong or persistence baseline,full_rank_mae,10,-4.24,-11.315249999999999,4.4408920985006264e-17,6,2,2
+exploratory,lgb_rank_no_undefined,last_month,strong or persistence baseline,capped_rank_mae,10,-0.08,-0.48000000000000004,0.35,5,1,4
+exploratory,lgb_rank_no_undefined,last_month,strong or persistence baseline,entrant_hits,10,0.7,0.3,1.1,5,5,0
+exploratory,rank_without_activity,qty_ewm,strong or persistence baseline,precision,10,0.040000000000000015,0.009999999999999998,0.07000000000000003,4,6,0
+exploratory,rank_without_activity,qty_ewm,strong or persistence baseline,ndcg,10,0.00804371301032809,-0.0025942212031623553,0.017737572896831096,6,1,3
+exploratory,rank_without_activity,qty_ewm,strong or persistence baseline,exact_rate,10,0.030000000000000006,-0.03,0.1,4,5,1
+exploratory,rank_without_activity,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.22999999999999998,-0.2200000000000001,0.78,4,1,5
+exploratory,rank_without_activity,qty_ewm,strong or persistence baseline,capped_rank_mae,10,0.13999999999999996,-0.09000000000000004,0.38,4,3,3
+exploratory,rank_without_activity,qty_ewm,strong or persistence baseline,entrant_hits,10,0.2,0.0,0.4,2,8,0
+exploratory,rank_without_activity,last_month,strong or persistence baseline,precision,10,0.05000000000000001,-0.009999999999999986,0.10999999999999999,4,5,1
+exploratory,rank_without_activity,last_month,strong or persistence baseline,ndcg,10,0.01815379618732401,-0.022899897964306404,0.05083767744620302,7,0,3
+exploratory,rank_without_activity,last_month,strong or persistence baseline,exact_rate,10,-0.009999999999999992,-0.09,0.09000000000000001,3,3,4
+exploratory,rank_without_activity,last_month,strong or persistence baseline,full_rank_mae,10,-3.94,-10.95,0.16999999999999993,6,0,4
+exploratory,rank_without_activity,last_month,strong or persistence baseline,capped_rank_mae,10,0.0,-0.4304999999999999,0.41000000000000003,5,0,5
+exploratory,rank_without_activity,last_month,strong or persistence baseline,entrant_hits,10,0.7,0.3,1.1,5,5,0
+exploratory,two_stage,qty_ewm,strong or persistence baseline,precision,10,0.030000000000000016,0.0,0.06000000000000003,3,7,0
+exploratory,two_stage,qty_ewm,strong or persistence baseline,ndcg,10,0.002387561079954448,-0.004857111046577297,0.011683719687174321,4,1,5
+exploratory,two_stage,qty_ewm,strong or persistence baseline,exact_rate,10,0.06999999999999999,0.009999999999999998,0.12000000000000002,7,2,1
+exploratory,two_stage,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.59,0.21475,0.9800000000000001,3,0,7
+exploratory,two_stage,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.03000000000000006,-0.14000000000000004,0.06999999999999994,4,2,4
+exploratory,two_stage,qty_ewm,strong or persistence baseline,entrant_hits,10,0.1,0.0,0.3,1,9,0
+exploratory,two_stage,last_month,strong or persistence baseline,precision,10,0.040000000000000015,-0.015249999999999972,0.1,4,5,1
+exploratory,two_stage,last_month,strong or persistence baseline,ndcg,10,0.01249764425695037,-0.029375581240803885,0.04560311389911794,7,0,3
+exploratory,two_stage,last_month,strong or persistence baseline,exact_rate,10,0.03000000000000001,-0.039999999999999994,0.1,4,3,3
+exploratory,two_stage,last_month,strong or persistence baseline,full_rank_mae,10,-3.579999999999999,-10.8905,0.7799999999999999,6,0,4
+exploratory,two_stage,last_month,strong or persistence baseline,capped_rank_mae,10,-0.17000000000000004,-0.54525,0.23999999999999994,6,0,4
+exploratory,two_stage,last_month,strong or persistence baseline,entrant_hits,10,0.6,0.24750000000000014,1.0,5,5,0
+exploratory,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,ndcg,10,-0.006017578429977277,-0.020938234967029852,0.0020697706034276007,4,3,3
+exploratory,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,exact_rate,10,0.09,0.030000000000000006,0.15,5,5,0
+exploratory,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,full_rank_mae,10,0.23999999999999982,0.0699999999999999,0.41999999999999976,3,0,7
+exploratory,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,capped_rank_mae,10,-0.11000000000000003,-0.19000000000000006,-0.02999999999999998,5,4,1
+exploratory,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,entrant_hits,10,0.1,0.0,0.3,1,9,0
+exploratory,ridge_frozen_recipe,last_month,strong or persistence baseline,precision,10,0.009999999999999998,-0.020000000000000018,0.040000000000000015,3,5,2
+exploratory,ridge_frozen_recipe,last_month,strong or persistence baseline,ndcg,10,0.004092504747018643,-0.04307592433240156,0.03855028237010487,7,0,3
+exploratory,ridge_frozen_recipe,last_month,strong or persistence baseline,exact_rate,10,0.05000000000000001,-0.03999999999999999,0.13525000000000093,4,3,3
+exploratory,ridge_frozen_recipe,last_month,strong or persistence baseline,full_rank_mae,10,-3.9299999999999997,-11.20525,0.35050000000000153,7,1,2
+exploratory,ridge_frozen_recipe,last_month,strong or persistence baseline,capped_rank_mae,10,-0.25,-0.72,0.21999999999999997,5,2,3
+exploratory,ridge_frozen_recipe,last_month,strong or persistence baseline,entrant_hits,10,0.6,0.3,0.9,5,5,0
+exploratory,ridge_no_undefined,ridge_intensity,remove undefined fields,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,ridge_no_undefined,ridge_intensity,remove undefined fields,ndcg,10,0.004811715190182276,-0.0017477044147943487,0.016182849985341176,1,7,2
+exploratory,ridge_no_undefined,ridge_intensity,remove undefined fields,exact_rate,10,-0.019999999999999997,-0.05,0.0,0,8,2
+exploratory,ridge_no_undefined,ridge_intensity,remove undefined fields,full_rank_mae,10,-0.08999999999999997,-0.22999999999999998,0.050000000000000024,3,4,3
+exploratory,ridge_no_undefined,ridge_intensity,remove undefined fields,capped_rank_mae,10,0.019999999999999997,0.0,0.059999999999999984,0,9,1
+exploratory,ridge_no_undefined,ridge_intensity,remove undefined fields,entrant_hits,10,-0.1,-0.3,0.0,0,9,1
+exploratory,ridge_natural_counts,ridge_intensity,remove undefined fields,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,ridge_natural_counts,ridge_intensity,remove undefined fields,ndcg,10,0.004811715190182276,-0.0017477044147943487,0.016182849985341176,1,7,2
+exploratory,ridge_natural_counts,ridge_intensity,remove undefined fields,exact_rate,10,-0.019999999999999997,-0.05,0.0,0,8,2
+exploratory,ridge_natural_counts,ridge_intensity,remove undefined fields,full_rank_mae,10,-0.08999999999999997,-0.2699999999999999,0.06000000000000003,3,4,3
+exploratory,ridge_natural_counts,ridge_intensity,remove undefined fields,capped_rank_mae,10,0.019999999999999997,0.0,0.059999999999999984,0,9,1
+exploratory,ridge_natural_counts,ridge_intensity,remove undefined fields,entrant_hits,10,-0.1,-0.3,0.0,0,9,1
+exploratory,lgb_rank_no_undefined,rank_extended,remove undefined fields,precision,10,0.0,0.0,0.0,0,10,0
+exploratory,lgb_rank_no_undefined,rank_extended,remove undefined fields,ndcg,10,0.0025771830428140017,-5.429376009677965e-05,0.00588798359719665,6,1,3
+exploratory,lgb_rank_no_undefined,rank_extended,remove undefined fields,exact_rate,10,0.029999999999999992,-0.05,0.12999999999999998,3,6,1
+exploratory,lgb_rank_no_undefined,rank_extended,remove undefined fields,full_rank_mae,10,-0.21999999999999997,-0.38,-0.05999999999999996,5,2,3
+exploratory,lgb_rank_no_undefined,rank_extended,remove undefined fields,capped_rank_mae,10,-0.13,-0.28,-0.019999999999999973,5,3,2
+exploratory,lgb_rank_no_undefined,rank_extended,remove undefined fields,entrant_hits,10,0.0,0.0,0.0,0,10,0
+exploratory,lgb_rank_natural_counts,rank_extended,remove undefined fields,precision,10,-0.030000000000000006,-0.06999999999999999,0.0,0,8,2
+exploratory,lgb_rank_natural_counts,rank_extended,remove undefined fields,ndcg,10,-0.009071535090991322,-0.022473220851979992,0.005044822159827569,6,1,3
+exploratory,lgb_rank_natural_counts,rank_extended,remove undefined fields,exact_rate,10,0.029999999999999992,-0.010000000000000005,0.07999999999999999,2,7,1
+exploratory,lgb_rank_natural_counts,rank_extended,remove undefined fields,full_rank_mae,10,0.15999999999999998,-0.30525,0.9099999999999999,5,1,4
+exploratory,lgb_rank_natural_counts,rank_extended,remove undefined fields,capped_rank_mae,10,-0.17000000000000004,-0.31000000000000005,-0.04000000000000002,7,1,2
+exploratory,lgb_rank_natural_counts,rank_extended,remove undefined fields,entrant_hits,10,-0.1,-0.4,0.2,1,7,2
+validation,rank_A_mean3,qty_mean3,rank versus quantity,precision,12,0.008333333333333331,0.0,0.024999999999999994,1,11,0
+validation,rank_A_mean3,qty_mean3,rank versus quantity,ndcg,12,0.0017682154771586727,-0.002151869100813835,0.0070338921179559834,4,2,6
+validation,rank_A_mean3,qty_mean3,rank versus quantity,exact_rate,12,-0.03333333333333335,-0.0666666666666667,0.00833333333333332,1,6,5
+validation,rank_A_mean3,qty_mean3,rank versus quantity,full_rank_mae,12,1.0999999999999999,0.008333333333333002,2.6377083333333338,2,3,7
+validation,rank_A_mean3,qty_mean3,rank versus quantity,capped_rank_mae,12,0.06666666666666668,0.008333333333333312,0.14166666666666666,2,4,6
+validation,rank_A_mean3,qty_mean3,rank versus quantity,entrant_hits,12,0.08333333333333333,0.0,0.25,1,11,0
+validation,rank_B_mean3,qty_mean3,rank versus quantity,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_mean3,qty_mean3,rank versus quantity,ndcg,12,-0.000687180059773899,-0.0028090260275192083,0.001510525024340383,5,0,7
+validation,rank_B_mean3,qty_mean3,rank versus quantity,exact_rate,12,-0.008333333333333337,-0.04166666666666668,0.02499999999999999,2,6,4
+validation,rank_B_mean3,qty_mean3,rank versus quantity,full_rank_mae,12,1.108333333333333,-0.00437500000000023,2.696041666666667,1,3,8
+validation,rank_B_mean3,qty_mean3,rank versus quantity,capped_rank_mae,12,0.05833333333333334,-0.008333333333333318,0.12499999999999999,3,3,6
+validation,rank_B_mean3,qty_mean3,rank versus quantity,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean6,qty_mean6,rank versus quantity,precision,12,-0.00833333333333334,-0.025000000000000022,0.0,0,11,1
+validation,rank_A_mean6,qty_mean6,rank versus quantity,ndcg,12,-5.100170487604139e-06,-0.004430424153567349,0.004355928023905516,6,1,5
+validation,rank_A_mean6,qty_mean6,rank versus quantity,exact_rate,12,-0.05833333333333334,-0.10833333333333334,-0.008333333333333333,2,4,6
+validation,rank_A_mean6,qty_mean6,rank versus quantity,full_rank_mae,12,1.3833333333333335,0.07500000000000014,3.6,2,2,8
+validation,rank_A_mean6,qty_mean6,rank versus quantity,capped_rank_mae,12,0.00833333333333334,-0.08333333333333333,0.09166666666666674,4,3,5
+validation,rank_A_mean6,qty_mean6,rank versus quantity,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_mean6,qty_mean6,rank versus quantity,precision,12,-0.00833333333333334,-0.025000000000000022,0.0,0,11,1
+validation,rank_B_mean6,qty_mean6,rank versus quantity,ndcg,12,-0.00043121516192583714,-0.005539464200281399,0.004429006023301309,6,1,5
+validation,rank_B_mean6,qty_mean6,rank versus quantity,exact_rate,12,-0.05833333333333334,-0.10833333333333334,-0.008333333333333333,2,4,6
+validation,rank_B_mean6,qty_mean6,rank versus quantity,full_rank_mae,12,1.3916666666666666,0.10000000000000012,3.5583333333333327,2,2,8
+validation,rank_B_mean6,qty_mean6,rank versus quantity,capped_rank_mae,12,0.025000000000000005,-0.0666666666666667,0.10833333333333335,4,3,5
+validation,rank_B_mean6,qty_mean6,rank versus quantity,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_weighted6,qty_weighted6,rank versus quantity,precision,12,-9.25185853854297e-18,-0.025000000000000022,0.024999999999999994,1,10,1
+validation,rank_A_weighted6,qty_weighted6,rank versus quantity,ndcg,12,-0.0003057870529089568,-0.007829550733239168,0.006340011582092731,6,1,5
+validation,rank_A_weighted6,qty_weighted6,rank versus quantity,exact_rate,12,-0.05833333333333335,-0.10000000000000002,-0.00833333333333334,1,4,7
+validation,rank_A_weighted6,qty_weighted6,rank versus quantity,full_rank_mae,12,1.3083333333333333,0.06229166666666678,3.2087500000000015,2,1,9
+validation,rank_A_weighted6,qty_weighted6,rank versus quantity,capped_rank_mae,12,0.03333333333333329,-0.10000000000000002,0.14166666666666658,3,2,7
+validation,rank_A_weighted6,qty_weighted6,rank versus quantity,entrant_hits,12,0.0,-0.25,0.25,1,10,1
+validation,rank_B_weighted6,qty_weighted6,rank versus quantity,precision,12,0.008333333333333323,-0.01666666666666669,0.033333333333333326,2,9,1
+validation,rank_B_weighted6,qty_weighted6,rank versus quantity,ndcg,12,0.00174170577547747,-0.007424001784410322,0.009640626120189755,7,1,4
+validation,rank_B_weighted6,qty_weighted6,rank versus quantity,exact_rate,12,-0.05833333333333335,-0.10000000000000002,-0.00833333333333334,1,4,7
+validation,rank_B_weighted6,qty_weighted6,rank versus quantity,full_rank_mae,12,1.3166666666666669,0.07500000000000011,3.2960416666666674,2,1,9
+validation,rank_B_weighted6,qty_weighted6,rank versus quantity,capped_rank_mae,12,0.02499999999999995,-0.10833333333333335,0.13333333333333325,3,2,7
+validation,rank_B_weighted6,qty_weighted6,rank versus quantity,entrant_hits,12,0.08333333333333333,-0.16666666666666666,0.3333333333333333,2,9,1
+validation,rank_A_ewm,qty_ewm,rank versus quantity,precision,12,-0.016666666666666663,-0.05000000000000001,0.00833333333333336,2,6,4
+validation,rank_A_ewm,qty_ewm,rank versus quantity,ndcg,12,-0.010408649747860507,-0.021675262295784547,-0.000988120279042027,5,0,7
+validation,rank_A_ewm,qty_ewm,rank versus quantity,exact_rate,12,-0.008333333333333338,-0.07500000000000001,0.05833333333333333,4,3,5
+validation,rank_A_ewm,qty_ewm,rank versus quantity,full_rank_mae,12,1.6583333333333332,0.12500000000000003,3.8793750000000005,3,2,7
+validation,rank_A_ewm,qty_ewm,rank versus quantity,capped_rank_mae,12,0.15,0.01229166666666671,0.2666666666666666,3,1,8
+validation,rank_A_ewm,qty_ewm,rank versus quantity,entrant_hits,12,0.0,-0.16666666666666666,0.16666666666666666,2,8,2
+validation,rank_B_ewm,qty_ewm,rank versus quantity,precision,12,-0.016666666666666663,-0.05000000000000001,0.00833333333333335,2,6,4
+validation,rank_B_ewm,qty_ewm,rank versus quantity,ndcg,12,-0.010408649747860507,-0.021544150306794487,-0.0012720698238906831,5,0,7
+validation,rank_B_ewm,qty_ewm,rank versus quantity,exact_rate,12,-0.008333333333333338,-0.075,0.058333333333333334,4,3,5
+validation,rank_B_ewm,qty_ewm,rank versus quantity,full_rank_mae,12,1.6416666666666666,0.11666666666666668,3.741666666666667,3,2,7
+validation,rank_B_ewm,qty_ewm,rank versus quantity,capped_rank_mae,12,0.15,0.003958333333333396,0.2666666666666666,3,1,8
+validation,rank_B_ewm,qty_ewm,rank versus quantity,entrant_hits,12,0.0,-0.16666666666666666,0.16666666666666666,2,8,2
+validation,rank_A_year,qty_year,rank versus quantity,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,qty_year,rank versus quantity,ndcg,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,qty_year,rank versus quantity,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,qty_year,rank versus quantity,full_rank_mae,12,0.008333333333333451,0.0,0.025000000000000355,0,11,1
+validation,rank_A_year,qty_year,rank versus quantity,capped_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,qty_year,rank versus quantity,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_year,qty_year,rank versus quantity,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_year,qty_year,rank versus quantity,ndcg,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_year,qty_year,rank versus quantity,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_year,qty_year,rank versus quantity,full_rank_mae,12,0.008333333333333451,0.0,0.025000000000000355,0,11,1
+validation,rank_B_year,qty_year,rank versus quantity,capped_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_B_year,qty_year,rank versus quantity,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_last,rank_B_last,normalized versus raw,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_last,rank_B_last,normalized versus raw,ndcg,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_last,rank_B_last,normalized versus raw,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_last,rank_B_last,normalized versus raw,full_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_last,rank_B_last,normalized versus raw,capped_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_last,rank_B_last,normalized versus raw,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean3,rank_B_mean3,normalized versus raw,precision,12,0.008333333333333331,0.0,0.024999999999999994,1,11,0
+validation,rank_A_mean3,rank_B_mean3,normalized versus raw,ndcg,12,0.0024553955369325717,-0.0009838791676939074,0.007490462739268705,2,8,2
+validation,rank_A_mean3,rank_B_mean3,normalized versus raw,exact_rate,12,-0.025000000000000005,-0.05833333333333335,0.0,0,10,2
+validation,rank_A_mean3,rank_B_mean3,normalized versus raw,full_rank_mae,12,-0.008333333333333323,-0.06666666666666671,0.050000000000000065,3,7,2
+validation,rank_A_mean3,rank_B_mean3,normalized versus raw,capped_rank_mae,12,0.00833333333333334,-0.04166666666666665,0.05833333333333333,2,8,2
+validation,rank_A_mean3,rank_B_mean3,normalized versus raw,entrant_hits,12,0.08333333333333333,0.0,0.25,1,11,0
+validation,rank_A_mean6,rank_B_mean6,normalized versus raw,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean6,rank_B_mean6,normalized versus raw,ndcg,12,0.000426114991438233,0.0,0.001278344974314699,1,11,0
+validation,rank_A_mean6,rank_B_mean6,normalized versus raw,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean6,rank_B_mean6,normalized versus raw,full_rank_mae,12,-0.008333333333333082,-0.06666666666666661,0.04604166666666826,2,9,1
+validation,rank_A_mean6,rank_B_mean6,normalized versus raw,capped_rank_mae,12,-0.016666666666666663,-0.04999999999999999,0.0,1,11,0
+validation,rank_A_mean6,rank_B_mean6,normalized versus raw,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean12,rank_B_mean12,normalized versus raw,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean12,rank_B_mean12,normalized versus raw,ndcg,12,0.0002484536836703984,0.0,0.0007453610510111952,1,11,0
+validation,rank_A_mean12,rank_B_mean12,normalized versus raw,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_mean12,rank_B_mean12,normalized versus raw,full_rank_mae,12,-0.016666666666666535,-0.06666666666666658,0.03333333333333336,3,7,2
+validation,rank_A_mean12,rank_B_mean12,normalized versus raw,capped_rank_mae,12,-0.01666666666666668,-0.050000000000000044,0.0,1,11,0
+validation,rank_A_mean12,rank_B_mean12,normalized versus raw,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_median3,rank_B_median3,normalized versus raw,precision,12,-0.008333333333333331,-0.024999999999999994,0.0,0,11,1
+validation,rank_A_median3,rank_B_median3,normalized versus raw,ndcg,12,-0.0017824265006371558,-0.004465803971398597,0.0008045165402645696,1,7,4
+validation,rank_A_median3,rank_B_median3,normalized versus raw,exact_rate,12,-0.016666666666666663,-0.033333333333333326,0.0,0,10,2
+validation,rank_A_median3,rank_B_median3,normalized versus raw,full_rank_mae,12,0.008333333333333507,-0.09166666666666673,0.11666666666666718,4,5,3
+validation,rank_A_median3,rank_B_median3,normalized versus raw,capped_rank_mae,12,0.033333333333333354,-0.02499999999999999,0.09166666666666669,1,7,4
+validation,rank_A_median3,rank_B_median3,normalized versus raw,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_median6,rank_B_median6,normalized versus raw,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_median6,rank_B_median6,normalized versus raw,ndcg,12,0.00158155974184034,6.361034278387634e-05,0.00316311948368068,5,6,1
+validation,rank_A_median6,rank_B_median6,normalized versus raw,exact_rate,12,0.024999999999999994,-0.008333333333333338,0.05833333333333332,4,7,1
+validation,rank_A_median6,rank_B_median6,normalized versus raw,full_rank_mae,12,-0.03333333333333321,-0.13333333333333322,0.058333333333333806,4,4,4
+validation,rank_A_median6,rank_B_median6,normalized versus raw,capped_rank_mae,12,-0.06666666666666668,-0.13333333333333333,-0.016666666666666663,4,8,0
+validation,rank_A_median6,rank_B_median6,normalized versus raw,entrant_hits,12,0.08333333333333333,0.0,0.25,1,11,0
+validation,rank_A_weighted6,rank_B_weighted6,normalized versus raw,precision,12,-0.008333333333333331,-0.024999999999999994,0.0,0,11,1
+validation,rank_A_weighted6,rank_B_weighted6,normalized versus raw,ndcg,12,-0.002047492828386427,-0.007234793744405776,0.0010923152592464958,1,10,1
+validation,rank_A_weighted6,rank_B_weighted6,normalized versus raw,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_weighted6,rank_B_weighted6,normalized versus raw,full_rank_mae,12,-0.00833333333333334,-0.03333333333333347,0.008333333333333562,2,9,1
+validation,rank_A_weighted6,rank_B_weighted6,normalized versus raw,capped_rank_mae,12,0.00833333333333334,0.0,0.025000000000000022,0,11,1
+validation,rank_A_weighted6,rank_B_weighted6,normalized versus raw,entrant_hits,12,-0.08333333333333333,-0.25,0.0,0,11,1
+validation,rank_A_ewm,rank_B_ewm,normalized versus raw,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_ewm,rank_B_ewm,normalized versus raw,ndcg,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_ewm,rank_B_ewm,normalized versus raw,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_ewm,rank_B_ewm,normalized versus raw,full_rank_mae,12,0.01666666666666668,-0.008333333333333304,0.050000000000000044,1,9,2
+validation,rank_A_ewm,rank_B_ewm,normalized versus raw,capped_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_ewm,rank_B_ewm,normalized versus raw,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,rank_B_year,normalized versus raw,precision,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,rank_B_year,normalized versus raw,ndcg,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,rank_B_year,normalized versus raw,exact_rate,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,rank_B_year,normalized versus raw,full_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,rank_B_year,normalized versus raw,capped_rank_mae,12,0.0,0.0,0.0,0,12,0
+validation,rank_A_year,rank_B_year,normalized versus raw,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,qty_mean3,qty_ewm,strong or persistence baseline,precision,12,-0.016666666666666653,-0.04999999999999999,0.00833333333333336,2,6,4
+validation,qty_mean3,qty_ewm,strong or persistence baseline,ndcg,12,-0.005347117656945094,-0.013793303634863991,0.0019669249479568377,6,0,6
+validation,qty_mean3,qty_ewm,strong or persistence baseline,exact_rate,12,0.06666666666666668,-4.625929269271485e-18,0.13333333333333336,7,2,3
+validation,qty_mean3,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.14166666666666686,-0.5333333333333338,0.25833333333333336,6,0,6
+validation,qty_mean3,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.10833333333333335,-0.19166666666666668,-0.01666666666666672,9,1,2
+validation,qty_mean3,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.16666666666666666,-0.5,0.08333333333333333,2,6,4
+validation,qty_mean3,last_month,strong or persistence baseline,precision,12,0.05000000000000002,0.00833333333333334,0.10000000000000002,4,7,1
+validation,qty_mean3,last_month,strong or persistence baseline,ndcg,12,0.05520309118347205,0.02972467756143922,0.08802036330569155,10,0,2
+validation,qty_mean3,last_month,strong or persistence baseline,exact_rate,12,0.05833333333333333,3.411622836087724e-18,0.11666666666666668,6,3,3
+validation,qty_mean3,last_month,strong or persistence baseline,full_rank_mae,12,-3.974999999999999,-9.274999999999999,-1.0833333333333333,12,0,0
+validation,qty_mean3,last_month,strong or persistence baseline,capped_rank_mae,12,-0.4833333333333334,-0.6710416666666666,-0.3166666666666667,10,0,2
+validation,qty_mean3,last_month,strong or persistence baseline,entrant_hits,12,0.75,0.3333333333333333,1.1666666666666667,6,6,0
+validation,qty_weighted6,qty_ewm,strong or persistence baseline,precision,12,-0.033333333333333326,-0.04999999999999999,-0.016666666666666663,0,8,4
+validation,qty_weighted6,qty_ewm,strong or persistence baseline,ndcg,12,-0.009098963783912173,-0.016578946015625835,-0.0014256264586631085,6,0,6
+validation,qty_weighted6,qty_ewm,strong or persistence baseline,exact_rate,12,0.03333333333333334,-0.016666666666666673,0.08333333333333333,5,5,2
+validation,qty_weighted6,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.1916666666666671,-0.4416666666666671,0.04999999999999864,8,0,4
+validation,qty_weighted6,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.024999999999999984,-0.1583333333333333,0.12500000000000003,7,1,4
+validation,qty_weighted6,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.3333333333333333,-0.5,-0.16666666666666666,0,8,4
+validation,qty_weighted6,last_month,strong or persistence baseline,precision,12,0.03333333333333335,0.0,0.06666666666666668,4,7,1
+validation,qty_weighted6,last_month,strong or persistence baseline,ndcg,12,0.051451245056504974,0.028545567172065175,0.08166689069456526,10,0,2
+validation,qty_weighted6,last_month,strong or persistence baseline,exact_rate,12,0.025000000000000005,-0.024999999999999998,0.05833333333333335,5,4,3
+validation,qty_weighted6,last_month,strong or persistence baseline,full_rank_mae,12,-4.025,-9.133333333333335,-1.2166666666666668,12,0,0
+validation,qty_weighted6,last_month,strong or persistence baseline,capped_rank_mae,12,-0.39999999999999997,-0.5666666666666667,-0.2333333333333334,9,1,2
+validation,qty_weighted6,last_month,strong or persistence baseline,entrant_hits,12,0.5833333333333334,0.25,1.0,5,7,0
+validation,rank_A_mean3,qty_ewm,strong or persistence baseline,precision,12,-0.008333333333333323,-0.03333333333333332,0.008333333333333368,2,7,3
+validation,rank_A_mean3,qty_ewm,strong or persistence baseline,ndcg,12,-0.0035789021797864216,-0.009368111386031807,0.002797163399944865,6,0,6
+validation,rank_A_mean3,qty_ewm,strong or persistence baseline,exact_rate,12,0.033333333333333326,-0.03333333333333335,0.08333333333333333,6,3,3
+validation,rank_A_mean3,qty_ewm,strong or persistence baseline,full_rank_mae,12,0.9583333333333327,-0.00833333333333335,2.3083333333333322,3,1,8
+validation,rank_A_mean3,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.041666666666666685,-0.15,0.058333333333333286,5,3,4
+validation,rank_A_mean3,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.08333333333333333,-0.3333333333333333,0.16666666666666666,2,7,3
+validation,rank_A_mean3,last_month,strong or persistence baseline,precision,12,0.05833333333333335,0.01666666666666668,0.10000000000000002,5,6,1
+validation,rank_A_mean3,last_month,strong or persistence baseline,ndcg,12,0.05697130666063072,0.032986877733047516,0.08849797878174623,11,0,1
+validation,rank_A_mean3,last_month,strong or persistence baseline,exact_rate,12,0.02499999999999999,-0.016666666666666684,0.06666666666666665,6,3,3
+validation,rank_A_mean3,last_month,strong or persistence baseline,full_rank_mae,12,-2.875,-6.608333333333333,-0.5956249999999993,11,0,1
+validation,rank_A_mean3,last_month,strong or persistence baseline,capped_rank_mae,12,-0.4166666666666667,-0.6416666666666666,-0.20000000000000004,10,0,2
+validation,rank_A_mean3,last_month,strong or persistence baseline,entrant_hits,12,0.8333333333333334,0.4166666666666667,1.25,6,6,0
+validation,ewm_rank,qty_ewm,strong or persistence baseline,precision,12,0.0,0.0,0.0,0,12,0
+validation,ewm_rank,qty_ewm,strong or persistence baseline,ndcg,12,0.00047373426977179167,-0.0012555714787418914,0.0025211658370079743,5,3,4
+validation,ewm_rank,qty_ewm,strong or persistence baseline,exact_rate,12,0.016666666666666663,-0.016666666666666677,0.05833333333333333,2,9,1
+validation,ewm_rank,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.20000000000000007,-0.6710416666666668,0.21666666666666656,6,1,5
+validation,ewm_rank,qty_ewm,strong or persistence baseline,capped_rank_mae,12,0.016666666666666653,-0.06666666666666667,0.09166666666666667,3,4,5
+validation,ewm_rank,qty_ewm,strong or persistence baseline,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,ewm_rank,last_month,strong or persistence baseline,precision,12,0.06666666666666667,0.025000000000000005,0.10833333333333335,6,6,0
+validation,ewm_rank,last_month,strong or persistence baseline,ndcg,12,0.06102394311018894,0.03885288898635966,0.09406958161192258,11,0,1
+validation,ewm_rank,last_month,strong or persistence baseline,exact_rate,12,0.00833333333333333,-0.03333333333333335,0.05833333333333333,4,4,4
+validation,ewm_rank,last_month,strong or persistence baseline,full_rank_mae,12,-4.033333333333333,-9.454374999999999,-1.0499999999999996,12,0,0
+validation,ewm_rank,last_month,strong or persistence baseline,capped_rank_mae,12,-0.35833333333333334,-0.6166666666666666,-0.13333333333333344,9,0,3
+validation,ewm_rank,last_month,strong or persistence baseline,entrant_hits,12,0.9166666666666666,0.5,1.3333333333333333,8,4,0
+validation,ridge_natural_counts,qty_ewm,strong or persistence baseline,precision,12,0.0,0.0,0.0,0,12,0
+validation,ridge_natural_counts,qty_ewm,strong or persistence baseline,ndcg,12,0.00531146910350852,-0.0007244775286656449,0.012088852449445606,9,0,3
+validation,ridge_natural_counts,qty_ewm,strong or persistence baseline,exact_rate,12,0.05833333333333334,-0.041666666666666664,0.15000000000000002,5,4,3
+validation,ridge_natural_counts,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.125,-0.43333333333333324,0.19166666666666662,5,3,4
+validation,ridge_natural_counts,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.1333333333333333,-0.28333333333333327,0.01666666666666673,8,1,3
+validation,ridge_natural_counts,qty_ewm,strong or persistence baseline,entrant_hits,12,0.0,0.0,0.0,0,12,0
+validation,ridge_natural_counts,last_month,strong or persistence baseline,precision,12,0.06666666666666667,0.024999999999999994,0.10833333333333335,6,6,0
+validation,ridge_natural_counts,last_month,strong or persistence baseline,ndcg,12,0.06586167794392567,0.044966973763445245,0.09624172445577701,11,0,1
+validation,ridge_natural_counts,last_month,strong or persistence baseline,exact_rate,12,0.049999999999999996,-0.00833333333333334,0.11666666666666668,4,6,2
+validation,ridge_natural_counts,last_month,strong or persistence baseline,full_rank_mae,12,-3.9583333333333326,-9.350416666666666,-0.9999999999999998,11,0,1
+validation,ridge_natural_counts,last_month,strong or persistence baseline,capped_rank_mae,12,-0.5083333333333332,-0.7916666666666666,-0.27499999999999997,10,0,2
+validation,ridge_natural_counts,last_month,strong or persistence baseline,entrant_hits,12,0.9166666666666666,0.5,1.3333333333333333,8,4,0
+validation,rank_stores_expanding,qty_ewm,strong or persistence baseline,precision,12,0.00833333333333335,-0.024999999999999984,0.041666666666666706,2,9,1
+validation,rank_stores_expanding,qty_ewm,strong or persistence baseline,ndcg,12,0.011041306346186608,-0.004799262646446518,0.03329449998879386,9,0,3
+validation,rank_stores_expanding,qty_ewm,strong or persistence baseline,exact_rate,12,0.03333333333333333,-0.03333333333333335,0.09166666666666669,5,4,3
+validation,rank_stores_expanding,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.08333333333333348,-1.1793750000000003,0.8793750000000009,5,1,6
+validation,rank_stores_expanding,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.10000000000000003,-0.18333333333333343,-0.01666666666666668,7,1,4
+validation,rank_stores_expanding,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.08333333333333333,-0.3333333333333333,0.16666666666666666,1,9,2
+validation,rank_stores_expanding,last_month,strong or persistence baseline,precision,12,0.07500000000000002,0.04166666666666668,0.10833333333333339,8,4,0
+validation,rank_stores_expanding,last_month,strong or persistence baseline,ndcg,12,0.07159151518660375,0.04660917392627111,0.10261652022124561,12,0,0
+validation,rank_stores_expanding,last_month,strong or persistence baseline,exact_rate,12,0.024999999999999998,-0.02500000000000001,0.06666666666666668,4,5,3
+validation,rank_stores_expanding,last_month,strong or persistence baseline,full_rank_mae,12,-3.916666666666666,-9.879374999999998,-0.49999999999999994,9,1,2
+validation,rank_stores_expanding,last_month,strong or persistence baseline,capped_rank_mae,12,-0.47500000000000003,-0.7000000000000001,-0.3000000000000001,9,0,3
+validation,rank_stores_expanding,last_month,strong or persistence baseline,entrant_hits,12,0.8333333333333334,0.5833333333333334,1.1666666666666667,9,3,0
+validation,ridge_core,qty_ewm,strong or persistence baseline,precision,12,-0.008333333333333331,-0.024999999999999994,0.0,0,11,1
+validation,ridge_core,qty_ewm,strong or persistence baseline,ndcg,12,-0.0008107671632052541,-0.011168664691889428,0.008116574515895161,8,0,4
+validation,ridge_core,qty_ewm,strong or persistence baseline,exact_rate,12,0.041666666666666664,-0.049999999999999996,0.12500000000000003,6,3,3
+validation,ridge_core,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.09166666666666688,-0.3666666666666669,0.1416666666666666,6,0,6
+validation,ridge_core,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.07500000000000002,-0.16666666666666666,-4.140206695997895e-17,8,0,4
+validation,ridge_core,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.08333333333333333,-0.25,0.0,0,11,1
+validation,ridge_core,last_month,strong or persistence baseline,precision,12,0.05833333333333334,0.016666666666666663,0.10000000000000005,6,5,1
+validation,ridge_core,last_month,strong or persistence baseline,ndcg,12,0.059739441677211895,0.03600937715571288,0.09141217340894195,11,0,1
+validation,ridge_core,last_month,strong or persistence baseline,exact_rate,12,0.033333333333333326,-0.025000000000000005,0.09999999999999999,5,4,3
+validation,ridge_core,last_month,strong or persistence baseline,full_rank_mae,12,-3.9249999999999994,-9.28375,-0.9749999999999999,11,0,1
+validation,ridge_core,last_month,strong or persistence baseline,capped_rank_mae,12,-0.45,-0.6916666666666665,-0.20833333333333345,10,0,2
+validation,ridge_core,last_month,strong or persistence baseline,entrant_hits,12,0.8333333333333334,0.4166666666666667,1.25,7,5,0
+validation,ridge_intensity,qty_ewm,strong or persistence baseline,precision,12,0.008333333333333331,0.0,0.024999999999999994,1,11,0
+validation,ridge_intensity,qty_ewm,strong or persistence baseline,ndcg,12,0.007088019404587763,7.789783740329874e-05,0.014132328575277972,9,0,3
+validation,ridge_intensity,qty_ewm,strong or persistence baseline,exact_rate,12,0.016666666666666666,-0.06666666666666667,0.09166666666666667,5,4,3
+validation,ridge_intensity,qty_ewm,strong or persistence baseline,full_rank_mae,12,0.024999999999999984,-0.2166666666666667,0.2916666666666667,6,1,5
+validation,ridge_intensity,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.09999999999999998,-0.26666666666666666,0.06666666666666672,7,1,4
+validation,ridge_intensity,qty_ewm,strong or persistence baseline,entrant_hits,12,0.08333333333333333,0.0,0.25,1,11,0
+validation,ridge_intensity,last_month,strong or persistence baseline,precision,12,0.075,0.025000000000000005,0.12500000000000003,6,6,0
+validation,ridge_intensity,last_month,strong or persistence baseline,ndcg,12,0.06763822824500491,0.04488248591507483,0.10187874980007182,11,0,1
+validation,ridge_intensity,last_month,strong or persistence baseline,exact_rate,12,0.008333333333333331,-0.041666666666666664,0.049999999999999996,4,5,3
+validation,ridge_intensity,last_month,strong or persistence baseline,full_rank_mae,12,-3.8083333333333322,-8.996041666666665,-0.8916666666666666,11,0,1
+validation,ridge_intensity,last_month,strong or persistence baseline,capped_rank_mae,12,-0.47500000000000003,-0.7416666666666666,-0.2372916666666659,9,1,2
+validation,ridge_intensity,last_month,strong or persistence baseline,entrant_hits,12,1.0,0.5,1.5,8,4,0
+validation,rank_extended,qty_ewm,strong or persistence baseline,precision,12,-0.025000000000000005,-0.041666666666666685,-0.008333333333333331,0,9,3
+validation,rank_extended,qty_ewm,strong or persistence baseline,ndcg,12,-0.00948100430065064,-0.017268936000597545,-0.0004427042280420731,4,0,8
+validation,rank_extended,qty_ewm,strong or persistence baseline,exact_rate,12,-0.025000000000000005,-0.058333333333333355,0.01666666666666666,2,5,5
+validation,rank_extended,qty_ewm,strong or persistence baseline,full_rank_mae,12,0.03333333333333329,-1.0250000000000001,1.0710416666666673,5,1,6
+validation,rank_extended,qty_ewm,strong or persistence baseline,capped_rank_mae,12,0.11666666666666665,-0.03333333333333336,0.25,3,2,7
+validation,rank_extended,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.16666666666666666,-0.3333333333333333,0.0,0,10,2
+validation,rank_extended,last_month,strong or persistence baseline,precision,12,0.041666666666666664,-1.850371707708594e-17,0.08333333333333336,5,6,1
+validation,rank_extended,last_month,strong or persistence baseline,ndcg,12,0.05106920453976651,0.03151202790834145,0.08109850013709312,10,0,2
+validation,rank_extended,last_month,strong or persistence baseline,exact_rate,12,-0.03333333333333333,-0.06666666666666667,-0.008333333333333333,1,6,5
+validation,rank_extended,last_month,strong or persistence baseline,full_rank_mae,12,-3.7999999999999994,-9.825000000000001,-0.31229166666666586,9,1,2
+validation,rank_extended,last_month,strong or persistence baseline,capped_rank_mae,12,-0.25833333333333336,-0.5,-0.04166666666666672,8,0,4
+validation,rank_extended,last_month,strong or persistence baseline,entrant_hits,12,0.75,0.4166666666666667,1.0833333333333333,8,4,0
+validation,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,precision,12,-0.03333333333333333,-0.06666666666666667,-0.008333333333333331,0,8,4
+validation,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,ndcg,12,-0.006944240584902135,-0.017005814072063176,0.0033375928616991104,4,0,8
+validation,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,exact_rate,12,0.024999999999999994,-0.041666666666666664,0.08333333333333333,5,4,3
+validation,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.10000000000000049,-1.191666666666668,0.9249999999999996,6,1,5
+validation,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,capped_rank_mae,12,0.016666666666666663,-0.12500000000000006,0.16666666666666669,5,2,5
+validation,lgb_rank_no_undefined,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.25,-0.5,0.0,0,9,3
+validation,lgb_rank_no_undefined,last_month,strong or persistence baseline,precision,12,0.03333333333333333,-0.016666666666666673,0.08333333333333336,5,5,2
+validation,lgb_rank_no_undefined,last_month,strong or persistence baseline,ndcg,12,0.05360596825551501,0.029870302308553656,0.08712318852579824,9,0,3
+validation,lgb_rank_no_undefined,last_month,strong or persistence baseline,exact_rate,12,0.016666666666666663,-0.01666666666666667,0.05833333333333333,2,9,1
+validation,lgb_rank_no_undefined,last_month,strong or persistence baseline,full_rank_mae,12,-3.9333333333333336,-9.95,-0.5916666666666666,11,0,1
+validation,lgb_rank_no_undefined,last_month,strong or persistence baseline,capped_rank_mae,12,-0.35833333333333334,-0.6710416666666666,-0.07499999999999997,9,0,3
+validation,lgb_rank_no_undefined,last_month,strong or persistence baseline,entrant_hits,12,0.6666666666666666,0.3333333333333333,1.0833333333333333,7,5,0
+validation,rank_without_activity,qty_ewm,strong or persistence baseline,precision,12,-0.016666666666666663,-0.033333333333333326,0.0,0,10,2
+validation,rank_without_activity,qty_ewm,strong or persistence baseline,ndcg,12,-0.006681239455989502,-0.01546762108117988,0.0022310539153948456,4,0,8
+validation,rank_without_activity,qty_ewm,strong or persistence baseline,exact_rate,12,-0.00833333333333334,-0.05833333333333334,0.04166666666666666,3,5,4
+validation,rank_without_activity,qty_ewm,strong or persistence baseline,full_rank_mae,12,-0.0666666666666671,-1.2250000000000014,1.1960416666666671,5,0,7
+validation,rank_without_activity,qty_ewm,strong or persistence baseline,capped_rank_mae,12,0.05833333333333329,-0.08333333333333337,0.2166666666666667,3,2,7
+validation,rank_without_activity,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.25,-0.5,0.0,0,9,3
+validation,rank_without_activity,last_month,strong or persistence baseline,precision,12,0.05000000000000001,0.016666666666666663,0.09166666666666667,5,7,0
+validation,rank_without_activity,last_month,strong or persistence baseline,ndcg,12,0.053868969384427645,0.03284895255542369,0.08639336044753294,10,0,2
+validation,rank_without_activity,last_month,strong or persistence baseline,exact_rate,12,-0.016666666666666673,-0.041666666666666664,0.016666666666666656,2,6,4
+validation,rank_without_activity,last_month,strong or persistence baseline,full_rank_mae,12,-3.9,-9.908333333333333,-0.3333333333333333,10,0,2
+validation,rank_without_activity,last_month,strong or persistence baseline,capped_rank_mae,12,-0.3166666666666667,-0.5583333333333335,-0.10000000000000003,7,1,4
+validation,rank_without_activity,last_month,strong or persistence baseline,entrant_hits,12,0.6666666666666666,0.3333333333333333,1.0833333333333333,7,5,0
+validation,two_stage,qty_ewm,strong or persistence baseline,precision,12,-0.033333333333333326,-0.06666666666666665,-0.008333333333333331,0,8,4
+validation,two_stage,qty_ewm,strong or persistence baseline,ndcg,12,-0.010408720023559378,-0.01849026967947971,0.0006376229557325351,2,0,10
+validation,two_stage,qty_ewm,strong or persistence baseline,exact_rate,12,0.04166666666666666,-0.08333333333333333,0.14166666666666666,6,2,4
+validation,two_stage,qty_ewm,strong or persistence baseline,full_rank_mae,12,0.23333333333333328,-0.20833333333333323,0.65,5,0,7
+validation,two_stage,qty_ewm,strong or persistence baseline,capped_rank_mae,12,0.04166666666666662,-0.10833333333333343,0.20833333333333334,6,2,4
+validation,two_stage,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.25,-0.5,0.0,0,9,3
+validation,two_stage,last_month,strong or persistence baseline,precision,12,0.03333333333333335,-0.008333333333333331,0.07500000000000002,4,7,1
+validation,two_stage,last_month,strong or persistence baseline,ndcg,12,0.05014148881685777,0.02938861476355084,0.08244442914302426,10,0,2
+validation,two_stage,last_month,strong or persistence baseline,exact_rate,12,0.033333333333333326,-0.049999999999999996,0.10833333333333332,5,3,4
+validation,two_stage,last_month,strong or persistence baseline,full_rank_mae,12,-3.5999999999999996,-8.958333333333334,-0.6789583333333326,12,0,0
+validation,two_stage,last_month,strong or persistence baseline,capped_rank_mae,12,-0.3333333333333334,-0.6,-0.11666666666666675,8,0,4
+validation,two_stage,last_month,strong or persistence baseline,entrant_hits,12,0.6666666666666666,0.3333333333333333,1.0,7,5,0
+validation,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,precision,12,-0.008333333333333331,-0.024999999999999994,0.0,0,11,1
+validation,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,ndcg,12,0.0007158323118638584,-0.0042688416731335626,0.0062448868317227825,8,1,3
+validation,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,exact_rate,12,0.041666666666666664,-0.07500000000000001,0.1416666666666667,4,6,2
+validation,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,full_rank_mae,12,0.1333333333333333,-0.11666666666666659,0.3916666666666666,4,0,8
+validation,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,capped_rank_mae,12,-0.04166666666666674,-0.15833333333333335,0.07499999999999991,4,1,7
+validation,ridge_frozen_recipe,qty_ewm,strong or persistence baseline,entrant_hits,12,-0.08333333333333333,-0.25,0.0,0,11,1
+validation,ridge_frozen_recipe,last_month,strong or persistence baseline,precision,12,0.05833333333333334,0.024999999999999994,0.10000000000000002,6,6,0
+validation,ridge_frozen_recipe,last_month,strong or persistence baseline,ndcg,12,0.06126604115228101,0.04045606689653686,0.09193006836362344,11,0,1
+validation,ridge_frozen_recipe,last_month,strong or persistence baseline,exact_rate,12,0.033333333333333326,-0.05000000000000001,0.11666666666666665,5,4,3
+validation,ridge_frozen_recipe,last_month,strong or persistence baseline,full_rank_mae,12,-3.6999999999999997,-8.791666666666666,-0.7916666666666665,11,0,1
+validation,ridge_frozen_recipe,last_month,strong or persistence baseline,capped_rank_mae,12,-0.4166666666666667,-0.725,-0.1456249999999994,10,0,2
+validation,ridge_frozen_recipe,last_month,strong or persistence baseline,entrant_hits,12,0.8333333333333334,0.4166666666666667,1.25,8,4,0
+validation,ridge_no_undefined,ridge_intensity,remove undefined fields,precision,12,-0.008333333333333331,-0.024999999999999994,0.0,0,11,1
+validation,ridge_no_undefined,ridge_intensity,remove undefined fields,ndcg,12,-0.001776550301079242,-0.0068691827930908445,0.0012251175401717107,2,8,2
+validation,ridge_no_undefined,ridge_intensity,remove undefined fields,exact_rate,12,0.041666666666666664,0.008333333333333333,0.07500000000000001,3,9,0
+validation,ridge_no_undefined,ridge_intensity,remove undefined fields,full_rank_mae,12,-0.15,-0.3,-0.03333333333333344,6,4,2
+validation,ridge_no_undefined,ridge_intensity,remove undefined fields,capped_rank_mae,12,-0.03333333333333335,-0.06666666666666667,-0.00833333333333334,3,9,0
+validation,ridge_no_undefined,ridge_intensity,remove undefined fields,entrant_hits,12,-0.08333333333333333,-0.25,0.0,0,11,1
+validation,ridge_natural_counts,ridge_intensity,remove undefined fields,precision,12,-0.008333333333333331,-0.024999999999999994,0.0,0,11,1
+validation,ridge_natural_counts,ridge_intensity,remove undefined fields,ndcg,12,-0.001776550301079242,-0.006769801319622691,0.001233659253042114,2,8,2
+validation,ridge_natural_counts,ridge_intensity,remove undefined fields,exact_rate,12,0.041666666666666664,0.008333333333333333,0.07500000000000001,3,9,0
+validation,ridge_natural_counts,ridge_intensity,remove undefined fields,full_rank_mae,12,-0.15,-0.2916666666666667,-0.033333333333333534,6,4,2
+validation,ridge_natural_counts,ridge_intensity,remove undefined fields,capped_rank_mae,12,-0.03333333333333335,-0.06666666666666667,-0.00833333333333334,3,9,0
+validation,ridge_natural_counts,ridge_intensity,remove undefined fields,entrant_hits,12,-0.08333333333333333,-0.25,0.0,0,11,1
+validation,lgb_rank_no_undefined,rank_extended,remove undefined fields,precision,12,-0.008333333333333331,-0.033333333333333326,0.008333333333333331,1,9,2
+validation,lgb_rank_no_undefined,rank_extended,remove undefined fields,ndcg,12,0.0025367637157485043,-0.004741808054304114,0.009317076764493634,6,1,5
+validation,lgb_rank_no_undefined,rank_extended,remove undefined fields,exact_rate,12,0.049999999999999996,0.00833333333333334,0.09166666666666667,5,6,1
+validation,lgb_rank_no_undefined,rank_extended,remove undefined fields,full_rank_mae,12,-0.13333333333333372,-0.2500000000000007,-0.01666666666666658,8,0,4
+validation,lgb_rank_no_undefined,rank_extended,remove undefined fields,capped_rank_mae,12,-0.09999999999999999,-0.25,0.033333333333333416,7,2,3
+validation,lgb_rank_no_undefined,rank_extended,remove undefined fields,entrant_hits,12,-0.08333333333333333,-0.25,0.0,0,11,1
+validation,lgb_rank_natural_counts,rank_extended,remove undefined fields,precision,12,-0.008333333333333323,-0.03333333333333332,0.01666666666666668,1,9,2
+validation,lgb_rank_natural_counts,rank_extended,remove undefined fields,ndcg,12,-0.0034829650163205883,-0.010583137405050555,0.0033579474933176966,3,2,7
+validation,lgb_rank_natural_counts,rank_extended,remove undefined fields,exact_rate,12,0.075,0.01666666666666668,0.13333333333333333,7,4,1
+validation,lgb_rank_natural_counts,rank_extended,remove undefined fields,full_rank_mae,12,-0.24166666666666695,-0.4250000000000003,-0.053958333333333205,9,1,2
+validation,lgb_rank_natural_counts,rank_extended,remove undefined fields,capped_rank_mae,12,-0.08333333333333333,-0.16666666666666666,-0.008333333333333304,6,4,2
+validation,lgb_rank_natural_counts,rank_extended,remove undefined fields,entrant_hits,12,-0.16666666666666666,-0.3333333333333333,0.0,0,10,2

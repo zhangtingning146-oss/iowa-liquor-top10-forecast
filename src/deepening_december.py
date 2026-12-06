@@ -125,6 +125,8 @@ def origins(out, archive, actual, features, market):
 
 def config_columns(panel, group):
     base=choose_columns(panel,"D" if group!="core" else "A")
+    if group=="natural_intensity":
+        return base+["int_positive","int_lines"]
     prefixes={"extended":("store_","int_","th_","state_"), "stores":("store_",),
               "threshold":("th_",),"activity":("state_",),"intensity":("int_",)}.get(group,())
     return base+[c for c in panel if prefixes and c.startswith(prefixes)]

@@ -1,0 +1,21 @@
+﻿model,rule,operation,calendar_months,scored_months,score,exponential_half_life,tie_order,quantity_comparator
+rank_A_last,A,last,1,t-1 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",
+rank_B_last,B,last,1,t-1 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",
+rank_A_mean3,A,mean,3,t-3 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",qty_mean3
+rank_B_mean3,B,mean,3,t-3 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",qty_mean3
+rank_A_mean6,A,mean,6,t-6 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",qty_mean6
+rank_B_mean6,B,mean,6,t-6 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",qty_mean6
+rank_A_mean12,A,mean,12,t-12 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",
+rank_B_mean12,B,mean,12,t-12 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",
+rank_A_median3,A,median,3,t-3 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",
+rank_B_median3,B,median,3,t-3 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",
+rank_A_median6,A,median,6,t-6 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",
+rank_B_median6,B,median,6,t-6 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",
+rank_A_weighted6,A,linear,6,t-6 through t-1,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",qty_weighted6
+rank_B_weighted6,B,linear,6,t-6 through t-1,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",qty_weighted6
+rank_A_ewm,A,exponential,12,t-12 through t-1,(N-r+1)/N; absent zero points,3.0,"previous actual rank, then item ID",qty_ewm
+rank_B_ewm,B,exponential,12,t-12 through t-1,negative aggregate of actual rank; absent N+1,3.0,"previous actual rank, then item ID",qty_ewm
+rank_A_year,A,year,12,t-12 only,(N-r+1)/N; absent zero points,,"previous actual rank, then item ID",qty_year
+rank_B_year,B,year,12,t-12 only,negative aggregate of actual rank; absent N+1,,"previous actual rank, then item ID",qty_year
+rank_top10_frequency3,actual top10 occurrence,fixed denominator frequency,3,t-3 through t-1,count of full-category top10 ranks / 3,,"previous rank, then item ID",
+rank_top10_frequency6,actual top10 occurrence,fixed denominator frequency,6,t-6 through t-1,count of full-category top10 ranks / 6,,"previous rank, then item ID",
