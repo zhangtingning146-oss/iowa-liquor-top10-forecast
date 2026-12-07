@@ -1,0 +1,15 @@
+weight,rule
+uniform,"Uniform weight, one for every training row"
+prior10,Past full-category rank 1–10
+prior20,Past full-category rank 1–20
+prior_boundary,"Ranks 6–20 get full emphasis, 1–5 half"
+prior_continuous,"Declining quadratic weight around prior rank 10, over ranks 1–30"
+prior_signals,"Mean of prior boundary emphasis, expanding stores and positive 4-week growth flags"
+actual10,Completed training labels only: actual Top 10
+actual20,Completed training labels only: actual Top 20
+actual_entrant,Completed training labels only: actual Top 10 outside prior Top 10
+actual_boundary,Completed training labels only: actual rank 8–15
+scale_absolute,Weighted squared loss using inverse historical mean absolute changes
+scale_squared,Weighted squared loss using inverse historical mean squared changes
+size,Weighted squared loss using inverse historical mean absolute level
+priority_scaled,Product of 6–20 emphasis and inverse historical mean squared changes

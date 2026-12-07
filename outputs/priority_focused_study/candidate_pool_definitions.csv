@@ -1,0 +1,22 @@
+pool,rule
+full,Original dynamic six-month pool
+last15,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+last20,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+last30,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+last50,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+mean315,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+mean320,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+mean330,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+mean350,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+ewm15,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+ewm20,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+ewm30,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+ewm50,First N ordered by declared prior rank/three-month mean/EWM; ID breaks ties
+seen3_top10,"Union of historical category ranks, intersected with the original universe"
+seen3_top20,"Union of historical category ranks, intersected with the original universe"
+seen6_top10,"Union of historical category ranks, intersected with the original universe"
+seen6_top20,"Union of historical category ranks, intersected with the original universe"
+growth,"EWM20 plus up to 8; d_growth28 >=24, d_positive28>=48, g1_growth3_vs6>0; largest growth first"
+stores,EWM20 plus up to 8; s_growth14>=4 and d_positive28>=48; largest store expansion first
+returning,"EWM20 plus up to 8; >=2 Top10 months last 12, outside prior Top10; prior mean6"
+dynamic,"Union of growth, stores and returning"

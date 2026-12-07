@@ -1,0 +1,9 @@
+check,passed,rows_checked,source
+Target and future label injection,True,406,priority_focused_data.pools
+Completed label months only,True,2222,training_fold_audit.csv
+Supervision labels excluded from all feature manifests,True,2222,training_fold_audit.csv
+Full pool identical to archived candidate IDs,True,2464,priority_focused_models.run
+Rank and bottle units isolated,True,938926,priority_focused_models.ranking_fusion
+Official denominator retains missing candidate,True,22,ranking_refinement.evaluate and candidate_pool_monthly.csv
+Replacement labels and net gain identities,True,1056,ranking_replacement_metrics.csv
+Six original SHA-256 checks,True,6,november_freeze_verification.csv
