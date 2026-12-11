@@ -1,0 +1,77 @@
+step,category,mode,seconds
+raw archive scan and category names,,computed,0.26964830001816154
+monthly SKU and same-store amounts,,computed,2.9608801999129355
+category-month aggregate,,computed,1.3752279998734593
+state daily aggregate,,computed,0.023819099878892303
+cache write monthly,,computed,0.1572879001032561
+cache write market,,computed,0.03781880019232631
+cache write mapping,,computed,0.032902600010856986
+cache write state_daily,,computed,0.031221299897879362
+statewide baseline selection,,computed,5.631055499892682
+candidate generation and monthly features,1011100,computed,1.0909394000191242
+candidate generation and monthly features,1011200,computed,1.2618471998721361
+daily store aggregation,1011200,computed,0.5086318999528885
+daily and weekly preparation,1011200,computed,0.31829530000686646
+daily weekly lag features and prior same-spec prices,1011200,computed,16.41007039998658
+store-day case cache,1011200,computed,0.17916910001076758
+feature cache save,1011200,computed,0.15148880006745458
+candidate generation and monthly features,1011400,computed,0.6087278998456895
+candidate generation and monthly features,1011600,computed,0.5973596000112593
+candidate generation and monthly features,1012100,computed,0.681158100022003
+daily store aggregation,1012100,computed,0.39897199999541044
+daily and weekly preparation,1012100,computed,0.16940789995715022
+daily weekly lag features and prior same-spec prices,1012100,computed,9.314289399888366
+store-day case cache,1012100,computed,0.1755197001621127
+feature cache save,1012100,computed,0.08602760010398924
+candidate generation and monthly features,1012200,computed,0.6790010000113398
+candidate generation and monthly features,1012300,computed,0.6823031001258641
+candidate generation and monthly features,1012400,computed,0.6828767000697553
+candidate generation and monthly features,1022100,computed,0.6305547999218106
+candidate generation and monthly features,1022200,computed,0.9342831999529153
+daily store aggregation,1022200,computed,0.22222590004093945
+daily and weekly preparation,1022200,computed,0.15675850003026426
+daily weekly lag features and prior same-spec prices,1022200,computed,11.122801799792796
+store-day case cache,1022200,computed,0.09550930000841618
+feature cache save,1022200,computed,0.140023099957034
+candidate generation and monthly features,1031100,computed,0.6936805001460016
+daily store aggregation,1031100,computed,0.535761300008744
+daily and weekly preparation,1031100,computed,0.3200628999620676
+daily weekly lag features and prior same-spec prices,1031100,computed,14.159897800069302
+store-day case cache,1031100,computed,0.31913159997202456
+feature cache save,1031100,computed,0.11666639987379313
+candidate generation and monthly features,1031200,computed,0.7216059998609126
+daily store aggregation,1031200,computed,0.17963359993882477
+daily and weekly preparation,1031200,computed,0.12927729985676706
+daily weekly lag features and prior same-spec prices,1031200,computed,8.635671600000933
+store-day case cache,1031200,computed,0.09669880010187626
+feature cache save,1031200,computed,0.10366919985972345
+candidate generation and monthly features,1032100,computed,0.6285612001083791
+candidate generation and monthly features,1032200,computed,0.692669800017029
+candidate generation and monthly features,1041100,computed,0.6758815001230687
+candidate generation and monthly features,1042100,computed,0.6401596001815051
+candidate generation and monthly features,1051100,computed,0.6343787000514567
+candidate generation and monthly features,1052100,computed,0.6214892999269068
+candidate generation and monthly features,1062200,computed,0.6172200001310557
+candidate generation and monthly features,1062300,computed,0.6086027000565082
+candidate generation and monthly features,1062400,computed,0.6135213000234216
+candidate generation and monthly features,1062500,computed,0.6318479999899864
+candidate generation and monthly features,1081200,computed,0.709872999927029
+candidate generation and monthly features,1081300,computed,0.6532529999967664
+candidate generation and monthly features,1081400,computed,0.6470631000120193
+candidate generation and monthly features,1081600,computed,0.6157627000939101
+daily store aggregation,1081600,computed,0.22750560007989407
+daily and weekly preparation,1081600,computed,0.09821329987607896
+daily weekly lag features and prior same-spec prices,1081600,computed,6.064468299970031
+store-day case cache,1081600,computed,0.12324889982119203
+feature cache save,1081600,computed,0.06654260004870594
+candidate generation and monthly features,1082100,computed,0.7287755999714136
+candidate generation and monthly features,1082200,computed,0.6684524000156671
+candidate generation and monthly features,1091300,computed,0.6635803000535816
+candidate generation and monthly features,1092100,computed,0.7288951999507844
+candidate generation and monthly features,1701100,computed,0.768037399975583
+candidate generation and monthly features,whiskey_all,computed,1.2108495000284165
+daily store aggregation,whiskey_all,computed,1.0078709998633713
+daily and weekly preparation,whiskey_all,computed,0.8716571999248117
+daily weekly lag features and prior same-spec prices,whiskey_all,computed,41.71206369996071
+store-day case cache,whiskey_all,computed,0.5829335001762956
+feature cache save,whiskey_all,computed,0.47471520002000034

@@ -1,0 +1,10 @@
+check,passed
+Every rolling training fold ends before prediction,True
+Full candidate counts match within category-month,True
+No official category-month outside evaluation scope,True
+Lambdas use rank score only,True
+Natural zero cause partition,True
+No overlap aggregate in cross-category training,True
+Statewide signed bottles reconcile,True
+Whiskey aggregate each component once,True
+Six November hashes match original,True

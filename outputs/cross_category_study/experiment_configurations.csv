@@ -1,0 +1,26 @@
+model,family,objective,ridge_alpha,depth,tree_count,tree_regularization,training_month_min,training_month_max,input_columns_min,input_columns_max,seed,threads,device,source
+ablate_cumulative_G1,ridge,squared loss,30.0,,,,24,24,26,26,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ablate_cumulative_G2,ridge,squared loss,30.0,,,,24,24,29,29,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ablate_cumulative_G3,ridge,squared loss,30.0,,,,24,24,36,36,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ablate_cumulative_G4,ridge,squared loss,30.0,,,,24,24,40,40,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ablate_cumulative_G5,ridge,squared loss,30.0,,,,24,24,49,49,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ablate_cumulative_G6,ridge,squared loss,30.0,,,,24,24,131,131,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ablate_cumulative_G7,ridge,squared loss,30.0,,,,24,24,134,134,42,2,CPU,cross_category_models.py and system_study_models.model_for
+cat_reg,cat_reg,squared loss,,5.0,60.0,3.0,24,24,53,53,42,2,CPU,cross_category_models.py and system_study_models.model_for
+joint_global_scaled,ridge,squared loss,30.0,,,,24,24,37,37,42,2,CPU,cross_category_models.py and system_study_models.model_for
+joint_leave_out,ridge,squared loss,30.0,,,,24,24,37,37,42,2,CPU,cross_category_models.py and system_study_models.model_for
+joint_local_matched,ridge,squared loss,30.0,,,,24,24,36,36,42,2,CPU,cross_category_models.py and system_study_models.model_for
+joint_selected_rank,lgb_rank,linear Top10 relevance,,5.0,60.0,3.0,24,24,37,37,42,2,CPU,cross_category_models.py and system_study_models.model_for
+joint_selected_raw,ridge,squared loss,30.0,,,,24,24,37,37,42,2,CPU,cross_category_models.py and system_study_models.model_for
+joint_selected_scaled,ridge,squared loss,30.0,,,,24,24,37,37,42,2,CPU,cross_category_models.py and system_study_models.model_for
+lambda,lgb_rank,linear Top10 relevance,,5.0,60.0,3.0,24,24,40,40,42,2,CPU,cross_category_models.py and system_study_models.model_for
+lambda_enhanced,lgb_rank,linear Top10 relevance,,5.0,60.0,3.0,24,24,131,131,42,2,CPU,cross_category_models.py and system_study_models.model_for
+lambda_specialist,lgb_rank,linear Top10 relevance,,5.0,60.0,3.0,24,24,131,131,42,2,CPU,cross_category_models.py and system_study_models.model_for
+lgb_reg,lgb_reg,squared loss,,5.0,60.0,3.0,24,24,122,122,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ridge_daily,ridge,squared loss,30.0,,,,18,24,53,53,42,2,CPU,cross_category_models.py and system_study_models.model_for
+ridge_flow,ridge,squared loss,30.0,,,,24,24,43,43,42,2,CPU,cross_category_models.py and system_study_models.model_for
+tune_lambda_binary,lgb_rank,binary relevance,,5.0,60.0,3.0,24,24,131,131,42,2,CPU,cross_category_models.py and system_study_models.model_for
+tune_lgb_shallow,lgb_reg,squared loss,,4.0,40.0,6.0,24,24,122,122,42,2,CPU,cross_category_models.py and system_study_models.model_for
+tune_ridge36,ridge,squared loss,30.0,,,,30,36,43,43,42,2,CPU,cross_category_models.py and system_study_models.model_for
+tune_ridge_alpha100,ridge,squared loss,100.0,,,,24,24,43,43,42,2,CPU,cross_category_models.py and system_study_models.model_for
+tune_ridge_exp,ridge,squared loss,30.0,,,,30,51,43,43,42,2,CPU,cross_category_models.py and system_study_models.model_for

@@ -1,0 +1,70 @@
+year,code,category_name,lines,net,skus,aggregation
+2021,1011000,AMERICAN WHISKIES,1,66.0,1,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011100,BLENDED WHISKIES,112516,993887.0,202,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011200,STRAIGHT BOURBON WHISKIES,188784,1684275.0,327,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011300,SINGLE BARREL BOURBON WHISKIES,4724,31423.0,43,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011400,TENNESSEE WHISKIES,74478,739980.0,56,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011500,BOTTLED IN BOND BOURBON,3900,27296.0,24,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011600,STRAIGHT RYE WHISKIES,23692,152818.0,108,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1011700,CORN WHISKIES,1662,13738.0,37,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1012000,IMPORTED WHISKIES,10,60.0,4,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1012100,CANADIAN WHISKIES,250562,3129698.0,136,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1012200,SCOTCH WHISKIES,35561,215955.0,105,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1012300,SINGLE MALT SCOTCH,21476,94323.0,137,101 prefix; count each order once; Whiskey Liqueur excluded
+2021,1012400,IRISH WHISKIES,32660,361506.0,97,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011100,BLENDED WHISKIES,97295,875409.0,218,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011200,STRAIGHT BOURBON WHISKIES,191004,1644960.0,346,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011300,SINGLE BARREL BOURBON WHISKIES,5136,37432.0,43,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011400,TENNESSEE WHISKIES,72714,714674.0,61,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011500,BOTTLED IN BOND BOURBON,8860,33149.0,23,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011600,STRAIGHT RYE WHISKIES,21950,142943.0,126,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1011700,CORN WHISKIES,1674,13886.0,46,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1012000,IMPORTED WHISKIES,2,12.0,2,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1012100,CANADIAN WHISKIES,226756,2905763.0,147,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1012200,SCOTCH WHISKIES,32977,205166.0,104,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1012300,SINGLE MALT SCOTCH,17702,87956.0,144,101 prefix; count each order once; Whiskey Liqueur excluded
+2022,1012400,IRISH WHISKIES,30913,351189.0,90,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011100,BLENDED WHISKIES,91344,833781.0,235,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011200,STRAIGHT BOURBON WHISKIES,201242,1712963.0,421,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011300,SINGLE BARREL BOURBON WHISKIES,7459,55426.0,51,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011400,TENNESSEE WHISKIES,76568,732134.0,77,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011500,BOTTLED IN BOND BOURBON,9958,41918.0,29,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011600,STRAIGHT RYE WHISKIES,22012,138549.0,149,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1011700,CORN WHISKIES,1467,9475.0,35,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1012100,CANADIAN WHISKIES,252525,3060865.0,142,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1012200,SCOTCH WHISKIES,31767,196826.0,128,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1012300,SINGLE MALT SCOTCH,17623,80438.0,176,101 prefix; count each order once; Whiskey Liqueur excluded
+2023,1012400,IRISH WHISKIES,33219,353826.0,112,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011100,BLENDED WHISKIES,88701,825531.0,237,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011200,STRAIGHT BOURBON WHISKIES,206369,1730330.0,460,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011300,SINGLE BARREL BOURBON WHISKIES,7674,49945.0,59,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011400,TENNESSEE WHISKIES,77600,744634.0,81,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011500,BOTTLED IN BOND BOURBON,7685,44000.0,30,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011600,STRAIGHT RYE WHISKIES,19504,116644.0,137,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1011700,CORN WHISKIES,1030,6020.0,32,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1012100,CANADIAN WHISKIES,247039,2982159.0,147,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1012200,SCOTCH WHISKIES,30344,186949.0,114,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1012300,SINGLE MALT SCOTCH,16244,64531.0,157,101 prefix; count each order once; Whiskey Liqueur excluded
+2024,1012400,IRISH WHISKIES,32866,344609.0,107,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011100,BLENDED WHISKIES,81992,753363.0,228,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011200,STRAIGHT BOURBON WHISKIES,198138,1708727.0,480,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011300,SINGLE BARREL BOURBON WHISKIES,10959,50818.0,62,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011400,TENNESSEE WHISKIES,74218,704218.0,86,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011500,BOTTLED IN BOND BOURBON,12155,50202.0,31,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011600,STRAIGHT RYE WHISKIES,18465,104468.0,133,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1011700,CORN WHISKIES,672,5035.0,28,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1012100,CANADIAN WHISKIES,227625,2768276.0,134,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1012200,SCOTCH WHISKIES,28370,163422.0,114,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1012300,SINGLE MALT SCOTCH,13926,53905.0,156,101 prefix; count each order once; Whiskey Liqueur excluded
+2025,1012400,IRISH WHISKIES,29430,325479.0,90,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011100,BLENDED WHISKIES,61435,573075.0,189,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011200,STRAIGHT BOURBON WHISKIES,165499,1409652.0,468,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011300,SINGLE BARREL BOURBON WHISKIES,8282,38485.0,61,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011400,TENNESSEE WHISKIES,56570,560182.0,79,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011500,BOTTLED IN BOND BOURBON,8822,43241.0,29,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011600,STRAIGHT RYE WHISKIES,12998,79117.0,98,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1011700,CORN WHISKIES,362,2745.0,23,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1012100,CANADIAN WHISKIES,192902,2287920.0,142,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1012200,SCOTCH WHISKIES,20978,132053.0,92,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1012300,SINGLE MALT SCOTCH,10073,39998.0,113,101 prefix; count each order once; Whiskey Liqueur excluded
+2026,1012400,IRISH WHISKIES,22775,255487.0,77,101 prefix; count each order once; Whiskey Liqueur excluded

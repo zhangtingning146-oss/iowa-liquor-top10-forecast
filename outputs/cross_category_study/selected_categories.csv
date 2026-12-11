@@ -1,0 +1,8 @@
+code,name,reason,through_2025_net
+1022200,100% AGAVE TEQUILA,original Agave benchmark,5229480.0
+1011200,STRAIGHT BOURBON WHISKIES,Straight Bourbon comparison,8481255.0
+1012100,CANADIAN WHISKIES,largest Canadian whiskey category before 2026,14846761.0
+1031100,AMERICAN VODKAS,largest American Vodka,31775996.0
+1031200,AMERICAN FLAVORED VODKA,flavored vodka peer,5023616.0
+1081600,WHISKEY LIQUEUR,large whiskey liqueur comparator outside whiskey group,21832095.0
+whiskey_all,ALL WHISKIES (101 family),"aggregate whiskey; overlaps component categories, excluded from joint training",35457030.0
