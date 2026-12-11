@@ -1,0 +1,2 @@
+earliest_checkpoint,last_checkpoint_write,elapsed_span_seconds,note
+2026-12-11T12:37:27.751582146+00:00,2026-12-11T17:13:18.132577896+00:00,16550.380995750427,Overlapping search interval based on checkpoint timestamps; excludes data audit before first checkpoint and final export

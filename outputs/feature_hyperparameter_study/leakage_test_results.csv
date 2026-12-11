@@ -1,0 +1,13 @@
+check,passed
+All model label dates before origin,True
+Cutoff excludes November and later,True
+All evaluation pools match the category archive,True
+Rank scores absent from bottle error tables,True
+Candidate misses retained,True
+Nested selections use earlier inner folds,True
+All gate donor labels precede origin,True
+Original 44 runs have 44 group features,True
+Unique config identifiers by category,True
+All reported candidate selection finalists cover 12 development and 10 exploration origins,True
+44 individual ablations complete in both periods by declared family,True
+All six frozen files match,True

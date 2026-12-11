@@ -1,0 +1,22 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "logical_threads": 22,
+  "physical_cores": 16,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 621.01",
+  "memory_total_bytes": 33945935872,
+  "memory_available_bytes_when_recorded": 8377286656,
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "duckdb": "1.4.2",
+  "pandas": "2.3.3",
+  "sklearn": "1.7.2",
+  "lightgbm": "4.6.0",
+  "catboost": "1.2.8",
+  "device": "CPU",
+  "model_threads": 1,
+  "duckdb_threads": 4,
+  "seed": 42,
+  "rss_peak": null,
+  "selection_months": "2025",
+  "evaluation_end": "2026-10"
+}

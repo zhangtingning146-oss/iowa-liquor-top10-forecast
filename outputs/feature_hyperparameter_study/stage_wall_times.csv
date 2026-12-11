@@ -1,0 +1,26 @@
+code,stage,wall,cache_hits,provenance
+1011200,ablation,1067.204146000091,21,
+1011200,linear,218.09840789996088,72,
+1011200,trees,2976.6,196,"first completed CLI run, rounded to 0.1 seconds"
+1012100,ablation,427.4632230999414,9,
+1012100,linear,80.0372478000354,72,
+1012100,trees,2237.5,186,"first completed CLI run, rounded to 0.1 seconds"
+1022200,ablation,1006.1999210999348,9,
+1022200,linear,114.35284019983374,82,
+1022200,trees,3410.9,186,"first completed CLI run, rounded to 0.1 seconds"
+1031100,ablation,1153.8103040000424,2322,
+1031100,ablation_part,494.9175511000212,50,
+1031100,ablation_part,409.0703730001114,40,
+1031100,linear,97.47980000008828,82,
+1031100,trees,3008.6,670,"first completed CLI run, rounded to 0.1 seconds"
+1031200,ablation,648.8103756001219,12,
+1031200,linear,122.14997909986414,82,
+1031200,trees,2557.8,196,"first completed CLI run, rounded to 0.1 seconds"
+1081600,ablation,347.3251027998049,6,
+1081600,linear,67.73527600010857,92,
+1081600,trees,1385.0,339,"first completed CLI run, rounded to 0.1 seconds"
+whiskey_all,ablation,1701.8429413000122,2013,
+whiskey_all,ablation_part,719.0420737001114,40,
+whiskey_all,ablation_part,899.8036453998648,52,
+whiskey_all,linear,733.1879201000556,72,
+whiskey_all,trees,2070.9468849000987,1774,
