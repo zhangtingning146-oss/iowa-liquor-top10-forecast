@@ -138,7 +138,7 @@ def month_features(code,j,ids,q,pos,seen,stores,r,market,state):
     return s,ix
 
 
-def enrich(c,code,panel,state_daily,log):
+def enrich(c,code,panel,state_daily,log,*,write_store_cache=True):
     cond="starts_with(code,'101')" if code==WH else f"code='{code}'"
     base=f"FROM orders WHERE {cond} AND item_no IS NOT NULL"
     store=timed(log,"daily store aggregation",lambda:c.sql(f"""SELECT day,item_no,store_no,sum(net) net,
@@ -152,7 +152,7 @@ def enrich(c,code,panel,state_daily,log):
     price.day=pd.to_datetime(price.day)
     store.day=pd.to_datetime(store.day)
     d=timed(log,"daily and weekly preparation",lambda:store.groupby(["day","item_no"],as_index=False)[["net","positive","returns","lines"]].sum(),code)
-    dates=pd.date_range(FIRST,LAST)
+    dates=pd.date_range(FIRST,max(LAST,pd.Period(panel.month.max()).start_time))
     labels=pd.Index(sorted(d.item_no.unique()))
     arrays=[matrix(d,labels,dates,col) for col in ("net","positive","returns","lines")]
     market=state_daily.set_index("day").reindex(dates,fill_value=0)
@@ -174,5 +174,6 @@ def enrich(c,code,panel,state_daily,log):
             g[f"g5_{k}"]=g[f"s_{k}14"]
         pieces.append(g)
     log.append(dict(step="daily weekly lag features and prior same-spec prices",category=code,mode="computed",seconds=perf_counter()-t))
-    timed(log,"store-day case cache",lambda:write_parquet(store,CACHE/f"store_{code}.parquet"),code)
+    if write_store_cache:
+        timed(log,"store-day case cache",lambda:write_parquet(store,CACHE/f"store_{code}.parquet"),code)
     return pd.concat(pieces,ignore_index=True)
