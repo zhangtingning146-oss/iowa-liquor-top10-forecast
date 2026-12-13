@@ -1,0 +1,35 @@
+check,passed
+six original hashes,True
+read-only order cutoff,True
+census source 99 counties statewide official total,True
+all transaction county FIPS mapped,True
+dominant county label matches for every FIPS,True
+1022200 target labels withheld,True
+1022200 key unique,True
+1022200 no-order labels natural zero,True
+1022200 prior-appearance sequence stays unknown,True
+1022200 identical 22 candidate counts,True
+1031100 target labels withheld,True
+1031100 key unique,True
+1031100 no-order labels natural zero,True
+1031100 prior-appearance sequence stays unknown,True
+1031100 identical 22 candidate counts,True
+1031200 target labels withheld,True
+1031200 key unique,True
+1031200 no-order labels natural zero,True
+1031200 prior-appearance sequence stays unknown,True
+1031200 identical 22 candidate counts,True
+1011200 target labels withheld,True
+1011200 key unique,True
+1011200 no-order labels natural zero,True
+1011200 prior-appearance sequence stays unknown,True
+1011200 identical 22 candidate counts,True
+1012100 target labels withheld,True
+1012100 key unique,True
+1012100 no-order labels natural zero,True
+1012100 prior-appearance sequence stays unknown,True
+1012100 identical 22 candidate counts,True
+all supervised fits ended before target month,True
+all rank predictions lack bottle MAE,True
+failed fits absent,True
+all model monthly combinations unique,True

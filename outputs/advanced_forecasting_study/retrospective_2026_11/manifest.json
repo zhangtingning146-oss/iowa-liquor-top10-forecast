@@ -1,0 +1,698 @@
+{
+  "generated_at": "2026-12-14T01:09:27.910795+08:00",
+  "cutoff": "2026-10-31",
+  "target_month": "2026-11",
+  "forecast_type": "retrospective_post_release",
+  "seed": 42,
+  "source_commit": "2fb048fa6de7b27cf2a56481f8288878185ad156",
+  "source_files": {
+    "advanced_forecast_audit.py": "7a747c96ab99705b567bd4f30b3219e824b74f884413c5379897eee8640502e3",
+    "advanced_forecast_data.py": "8b6f6b4f285d5bae2fecba7ad968c00b13a267f135acfa296452ecdd0454db8f",
+    "advanced_forecast_extra.py": "e0fce9d01dc3654fd1ee7a881256cc774239a1b5c6f0b44992df8fc07c3ff230",
+    "advanced_forecast_figures.py": "d5815071ad1a8e38316335cb42be69dee0e7fd6e9d8afc3db2a6a0a530ea9853",
+    "advanced_forecast_models.py": "215ab780773ebee69499fc6c1425315d25f8ea4d78b429cf6d1f91eaed68ccfb",
+    "advanced_forecast_neural.py": "a32205bf047a45397401581bcaf96d6bf459c6660a1cfe189a301e9124c51209",
+    "advanced_forecast_report.py": "ea9582fb2724943fdc442831ef9a5e8c289bad4958dc013bfe279e0da970e895",
+    "advanced_forecast_summary.py": "4fcf6fb9b9ba4a091db62d594a2af5e977b4f80e2a1ba10465f60ee5cf908b6c",
+    "advanced_forecast_validate.py": "05688f441438e76ef8a31314e5114ec9c477b307e71ae5f7d6387b878f03b61b"
+  },
+  "selection_sha256": "b4ff1e6cba4cba264bccf80ac6d56a4c60079100fb1881253c7456509793e808",
+  "python": "3.13.5",
+  "configurations": {
+    "1022200": {
+      "panel_sha256": "9eb6834eeea08be6b21993ebfbf96ea24651458739ca4171e0cfa4550568841c",
+      "features_sha256": "ce3e942fac1cc18a96ea63206f4a0c5491260ed36e3c5aa61f6b77befb6d8dfa",
+      "combined_training_input_sha256": "527e954f50d11277ce33bbf1cfb3b115f618d652c35041c8b77bf938d1784b09",
+      "tasks": {
+        "membership": {
+          "spec": {
+            "name": "rank_hard",
+            "family": "rank",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "difficulty",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "169f84b7a69ffb03",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1022200_membership.joblib",
+          "model_sha256": "af29b0a0a8f4171fb4544d56d37a812cfbc237dacc42465ddd151b7a3c007cf1",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 67,
+            "pooled": 1,
+            "unknown_vendors": 0,
+            "matrix_bytes": 9289944,
+            "density": 0.3974491127180099,
+            "encoded_columns": 123,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 9441,
+            "seconds": 0.19475960009731352
+          }
+        },
+        "ranking": {
+          "spec": {
+            "name": "rank_hard",
+            "family": "rank",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "difficulty",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "169f84b7a69ffb03",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1022200_ranking.joblib",
+          "model_sha256": "af29b0a0a8f4171fb4544d56d37a812cfbc237dacc42465ddd151b7a3c007cf1",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 67,
+            "pooled": 1,
+            "unknown_vendors": 0,
+            "matrix_bytes": 9289944,
+            "density": 0.3974491127180099,
+            "encoded_columns": 123,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 9441,
+            "seconds": 0.20724579994566739
+          }
+        },
+        "top5_quantity": {
+          "spec": {
+            "name": "ridge_12",
+            "family": "ridge",
+            "inputs": "daily",
+            "window": 12,
+            "encoding": "freq5",
+            "alpha": 10,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "aaa537e9b96c24b1",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1022200_top5_quantity.joblib",
+          "model_sha256": "531ff281795bf4662682eb6421bd070acad48787b941e6018716ab7b1b30aef7",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 58,
+            "pooled": 5,
+            "unknown_vendors": 0,
+            "matrix_bytes": 6256208,
+            "density": 0.3433734939759036,
+            "encoded_columns": 166,
+            "first": "2025-11",
+            "last": "2026-10",
+            "rows": 4711,
+            "seconds": 0.034420899813994765
+          }
+        },
+        "probability": {
+          "spec": {
+            "name": "lgb_quantile",
+            "family": "quantile",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "7c4c9e69869af81a",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1022200_probability.joblib",
+          "model_sha256": "d3961e712e65aa8a6b998eff054812247b7ef5c709b8d1e4997d4a9496f9e412",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 67,
+            "pooled": 1,
+            "unknown_vendors": 0,
+            "matrix_bytes": 9289944,
+            "density": 0.3974491127180099,
+            "encoded_columns": 123,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 9441,
+            "seconds": 0.5496057001873851
+          }
+        }
+      }
+    },
+    "1031100": {
+      "panel_sha256": "23d05c95d27eec15d652225e9618b65306c97bb16cc50d52d580d6beff2a059b",
+      "features_sha256": "eb776ef0af3c69fbf2d99272665d52fd0cf4a989d943a5379cf820461953a109",
+      "combined_training_input_sha256": "306c7fe7ba42113e7de213155f9dcc9a68bf101927a5ff0caf9f7fa722c13e0e",
+      "tasks": {
+        "membership": {
+          "spec": {
+            "name": "rank_binary",
+            "family": "rank",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "binary",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "78dc5d5087c7e0f5",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031100_membership.joblib",
+          "model_sha256": "60045f0fe780b44fa2d238d40ef95d5911f53169449c87e9df61f648399db4c1",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 69,
+            "pooled": 5,
+            "unknown_vendors": 3,
+            "matrix_bytes": 4578640,
+            "density": 0.4349204130484161,
+            "encoded_columns": 121,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 4730,
+            "seconds": 0.08938869996927679
+          }
+        },
+        "ranking": {
+          "spec": {
+            "name": "cat_native_ohe",
+            "family": "cat",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "native_ohe",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "07c80eabf9f13998",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031100_ranking.joblib",
+          "model_sha256": "f527b62ad8a7d60c0dcb31e947392b3dc890658a7eca17909f93a8af33f451f8",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 69,
+            "pooled": 0,
+            "unknown_vendors": 3,
+            "matrix_bytes": 2365132,
+            "density": 0.9232521048922517,
+            "encoded_columns": 57,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 4730,
+            "seconds": 0.7096031999681145
+          }
+        },
+        "top5_quantity": {
+          "spec": {
+            "name": "season_mean3_9",
+            "family": "baseline",
+            "inputs": "core",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "a2125de929efffd4",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031100_top5_quantity.joblib",
+          "model_sha256": "9dd652889c3b784e9b831a912c0be92f39ed949160e9d7ba8afdaa6a8f193e9a",
+          "fit_info": {
+            "first": null,
+            "last": "2026-10"
+          }
+        },
+        "probability": {
+          "spec": {
+            "name": "lgb_quantile",
+            "family": "quantile",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "7c4c9e69869af81a",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031100_probability.joblib",
+          "model_sha256": "6c58dfc72ff8b2165ec73b683cc113aa6e61a93b5d0c84ebf1728c31f24ff8bb",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 69,
+            "pooled": 5,
+            "unknown_vendors": 3,
+            "matrix_bytes": 4578640,
+            "density": 0.4349204130484161,
+            "encoded_columns": 121,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 4730,
+            "seconds": 0.2313490998931229
+          }
+        }
+      }
+    },
+    "1031200": {
+      "panel_sha256": "fd42006e06b6698c7736b1daac6f94d0983071852a4cff7011b3d4e5545b1115",
+      "features_sha256": "b614a0044679dd253014ab699fc12aa7b98f3dbeb08b52cddc2b7b3dc90cff2d",
+      "combined_training_input_sha256": "66287ee088bb7bfb22d6aa847524d1d42d4c6252119b67a42456377c8f855ff0",
+      "tasks": {
+        "membership": {
+          "spec": {
+            "name": "rank_edge",
+            "family": "rank",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "edge",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "495f1605bb5c85d9",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031200_membership.joblib",
+          "model_sha256": "cfaee762fd3d18d1f9341ee00232c752a60fc95ec4fae8d8ba74e180b4d3720f",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 44,
+            "pooled": 2,
+            "unknown_vendors": 0,
+            "matrix_bytes": 4279176,
+            "density": 0.5265836226413684,
+            "encoded_columns": 99,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 5403,
+            "seconds": 0.11394469998776913
+          }
+        },
+        "ranking": {
+          "spec": {
+            "name": "lgb_ridge_oof_relative",
+            "family": "residual_lgb",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 300,
+            "label": "linear",
+            "weight": "",
+            "offset": "ridge_oof",
+            "transform": "relative",
+            "seed": 42
+          },
+          "config_hash": "1a233561c1350be0",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031200_ranking.joblib",
+          "model_sha256": "ed5ebcadf16a442a18e55377344a1e5715bb6dd3fe0ad7d670a1d5481bd19642",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 44,
+            "pooled": 2,
+            "unknown_vendors": 0,
+            "matrix_bytes": 4279176,
+            "density": 0.5265836226413684,
+            "encoded_columns": 99,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 5403,
+            "seconds": 0.10823959996923804
+          }
+        },
+        "top5_quantity": {
+          "spec": {
+            "name": "cat_ohe",
+            "family": "cat",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "72d62f0d08ba4cb8",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031200_top5_quantity.joblib",
+          "model_sha256": "92adba90d9e89b5cb0bb6989c32f8dfb959897429f0c863f614d8a9a682f90ac",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 44,
+            "pooled": 2,
+            "unknown_vendors": 0,
+            "matrix_bytes": 4279176,
+            "density": 0.5265836226413684,
+            "encoded_columns": 99,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 5403,
+            "seconds": 0.6650191999506205
+          }
+        },
+        "probability": {
+          "spec": {
+            "name": "lgb_quantile",
+            "family": "quantile",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "7c4c9e69869af81a",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1031200_probability.joblib",
+          "model_sha256": "4c38b09cfe882c6331bcca0a6f3f96df672d36d72afba25bbaeda0b8fa1103bc",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 44,
+            "pooled": 2,
+            "unknown_vendors": 0,
+            "matrix_bytes": 4279176,
+            "density": 0.5265836226413684,
+            "encoded_columns": 99,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 5403,
+            "seconds": 0.3009627000428736
+          }
+        }
+      }
+    },
+    "1011200": {
+      "panel_sha256": "3dc1d0b85f52099514c9cf450b556e9e696b025271dafd840429ecb3e9727e20",
+      "features_sha256": "ba6f89050a62b4f7cffab5cd4dbd983ba2065c5048e208b50ed12f5c5a938fe4",
+      "combined_training_input_sha256": "a68ce76ecf564eed44760072afb17b0c46291764f9e4de9f70e71569233c0c0d",
+      "tasks": {
+        "membership": {
+          "spec": {
+            "name": "rank_hard",
+            "family": "rank",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "difficulty",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "169f84b7a69ffb03",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1011200_membership.joblib",
+          "model_sha256": "654aa1a40b25cb89a0d58f40aeb261db59347113d934c7bc699074938ee6e03f",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 95,
+            "pooled": 10,
+            "unknown_vendors": 6,
+            "matrix_bytes": 10694304,
+            "density": 0.3391068740892348,
+            "encoded_columns": 142,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 9414,
+            "seconds": 0.17407350009307265
+          }
+        },
+        "ranking": {
+          "spec": {
+            "name": "season_1",
+            "family": "baseline",
+            "inputs": "core",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "1bf0e98f8c112a4b",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1011200_ranking.joblib",
+          "model_sha256": "27ec3e464c8a6582b4e30fc3ab2eed488278d31295a0c21ffe704195ddc05324",
+          "fit_info": {
+            "first": null,
+            "last": "2026-10"
+          }
+        },
+        "top5_quantity": {
+          "spec": {
+            "name": "ewm_h8",
+            "family": "baseline",
+            "inputs": "core",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "3a588fab6dbd5906",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1011200_top5_quantity.joblib",
+          "model_sha256": "c73bb657259ee5ab3008030c3c83c071d8c5334229d45ab56f32aac24e51f634",
+          "fit_info": {
+            "first": null,
+            "last": "2026-10"
+          }
+        },
+        "probability": {
+          "spec": {
+            "name": "lgb_quantile",
+            "family": "quantile",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "7c4c9e69869af81a",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1011200_probability.joblib",
+          "model_sha256": "bf8e7708c83cd530306c359f1ac574b9445affb6e7c2926dadb67cbce6440e9b",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 95,
+            "pooled": 10,
+            "unknown_vendors": 6,
+            "matrix_bytes": 10694304,
+            "density": 0.3391068740892348,
+            "encoded_columns": 142,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 9414,
+            "seconds": 0.5144585000816733
+          }
+        }
+      }
+    },
+    "1012100": {
+      "panel_sha256": "3991409a600170ba70b9376daf3b4de3712123c215f9a5ae88e7b657b2644c51",
+      "features_sha256": "6d08477e2f70ef48b6a21549b21cc72db09ebac9d2c1d8130ea98a4fd21f325f",
+      "combined_training_input_sha256": "36926e244372ca91c202898e34e77f9b4f66e96526b9f9d92c422226702fcc8a",
+      "tasks": {
+        "membership": {
+          "spec": {
+            "name": "ridge_season75_absolute",
+            "family": "residual_ridge",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 300,
+            "label": "linear",
+            "weight": "",
+            "offset": "season75",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "725062152e6cc1bc",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1012100_membership.joblib",
+          "model_sha256": "515d55a8af341634709cbdd847c6aa2885ee0857973a9b337e89437f16c70a4b",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 13,
+            "pooled": 0,
+            "unknown_vendors": 0,
+            "matrix_bytes": 3098000,
+            "density": 0.456,
+            "encoded_columns": 125,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 3098,
+            "seconds": 0.017375400057062507
+          }
+        },
+        "ranking": {
+          "spec": {
+            "name": "ridge_season75_absolute",
+            "family": "residual_ridge",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 300,
+            "label": "linear",
+            "weight": "",
+            "offset": "season75",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "725062152e6cc1bc",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1012100_ranking.joblib",
+          "model_sha256": "515d55a8af341634709cbdd847c6aa2885ee0857973a9b337e89437f16c70a4b",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 13,
+            "pooled": 0,
+            "unknown_vendors": 0,
+            "matrix_bytes": 3098000,
+            "density": 0.456,
+            "encoded_columns": 125,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 3098,
+            "seconds": 0.015225199982523918
+          }
+        },
+        "top5_quantity": {
+          "spec": {
+            "name": "ridge_season75_absolute",
+            "family": "residual_ridge",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 300,
+            "label": "linear",
+            "weight": "",
+            "offset": "season75",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "725062152e6cc1bc",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1012100_top5_quantity.joblib",
+          "model_sha256": "515d55a8af341634709cbdd847c6aa2885ee0857973a9b337e89437f16c70a4b",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 13,
+            "pooled": 0,
+            "unknown_vendors": 0,
+            "matrix_bytes": 3098000,
+            "density": 0.456,
+            "encoded_columns": 125,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 3098,
+            "seconds": 0.014964600093662739
+          }
+        },
+        "probability": {
+          "spec": {
+            "name": "lgb_quantile",
+            "family": "quantile",
+            "inputs": "daily",
+            "window": 24,
+            "encoding": "freq5",
+            "alpha": 30,
+            "label": "linear",
+            "weight": "",
+            "offset": "",
+            "transform": "absolute",
+            "seed": 42
+          },
+          "config_hash": "7c4c9e69869af81a",
+          "fitted_artifact": "data\\processed\\advanced_forecasting_study\\retrospective_models\\1012100_probability.joblib",
+          "model_sha256": "0eab024d54ce924ae6284760055e88737d7210b4c321f3f2d5f7370dff3a90b4",
+          "fit_info": {
+            "raw_columns": 57,
+            "vendors": 13,
+            "pooled": 0,
+            "unknown_vendors": 0,
+            "matrix_bytes": 1710096,
+            "density": 0.7676387758348069,
+            "encoded_columns": 69,
+            "first": "2024-11",
+            "last": "2026-10",
+            "rows": 3098,
+            "seconds": 0.1903862999752164
+          }
+        }
+      }
+    }
+  },
+  "files": {
+    "1022200_membership_all.csv": "137f06fdc88ab8fea35f4260ed3365e7328faddb03043da145cf016498c16ed2",
+    "1022200_membership_top10.csv": "63ae7429e423c9b72c7213e2e0b378aafbc89035f8d618798b486d89b8957e0b",
+    "1022200_ranking_all.csv": "ea625b5af4d5f82e0b6e30999b9ed2484369be8b1289a0e7c02e75a71726f3a6",
+    "1022200_ranking_top10.csv": "635aeb28d607b2f444c80f99a9275f2f68561b999bb6523ddffe50590d722963",
+    "1022200_top5_quantity_all.csv": "098d59427273847b154d4570f85b23847c5a11ce3fae1c7f17c61a30f34c200d",
+    "1022200_top5_quantity_top10.csv": "552b72b4bf9e675c041e8b571bdc07ef0f590ec327fff9026e73560e1e5004c9",
+    "1022200_probability_all.csv": "f00d2e3ec897571ad68e4bfec76e50df8758509c8074246f39488d91c614c3d6",
+    "1022200_probability_top10.csv": "587ae80d27e1d2a072d8c1acbc9273d017b5466f3949f51182988b1b959bc4e2",
+    "1022200_baselines.csv": "6cd56e508904e39cdf79fa9cd4ba952fa5d0c6445cc0f0a90ebea88e86fa5f11",
+    "1031100_membership_all.csv": "6ae8ff650bb67986c6edded434fea732154f9350e703ee67ffb34946d59ed43d",
+    "1031100_membership_top10.csv": "5bd47bdd839cc2d07473e85f68eb7716688b2be650c9f71e7294cc5b49eb0e04",
+    "1031100_ranking_all.csv": "98305743a4c1b8a3d81031fb465bf501f59f0fb6a998cbe8e54446595c4f28c3",
+    "1031100_ranking_top10.csv": "4d02dc949dc93d78f31c30cd91a44133bafb91be2490357c1ccc08ac4b1cd99a",
+    "1031100_top5_quantity_all.csv": "ad2296a21f06674a80e53eb13d9ddc80bf1a699854623f60ee536d8f6066cfd1",
+    "1031100_top5_quantity_top10.csv": "de8785aae078aad8863a634358478e0fc15890fdb0e761674a62d8a1bd70b54b",
+    "1031100_probability_all.csv": "d9fdc98797d19636e70b7f50c070dfaadf87896f77e5b74b771acab4e68ee8dc",
+    "1031100_probability_top10.csv": "811eeff3574fcc0385307ca34c32cd27217492709e0f0ea1cbc892983e7a0edf",
+    "1031100_baselines.csv": "e82c7cff6df0750c532563c52d38cc6de8137663edca1401cf25a1fc74f63fe7",
+    "1031200_membership_all.csv": "9d61176e0f21995c1ca72d433bcbf4995b760ab34ff2ddb184d50eba58563de4",
+    "1031200_membership_top10.csv": "7994e071d9c50aa288b64f8f877b268fbb23d2cfec58f278c816b956a53fe67f",
+    "1031200_ranking_all.csv": "6436822e7519f5255a076aab935863d634e24485e1cc474c1c181a42ab2ea80e",
+    "1031200_ranking_top10.csv": "814da635795b7b29430ccac0cadad2e4f18f475597212827c5d1a4bb13aec028",
+    "1031200_top5_quantity_all.csv": "f18898d68475cc8d6162d8459e940c197f713fe81b8175cf9ae85553fd8731c1",
+    "1031200_top5_quantity_top10.csv": "c269dc31d451955d72f16d7c575db89de40097559255dbf91d03299298b99e1d",
+    "1031200_probability_all.csv": "506a8aca91191fa4eff792e3ed22a8ad1516512c052b4cf995eae21af338128c",
+    "1031200_probability_top10.csv": "22562b44c3e830a434c6058a54f158ad33107e6730034b431a8ec4c030adda84",
+    "1031200_baselines.csv": "166ca144c1dfb8424604b4f3158d7108cd711bb68363d647a533062fbdec9e19",
+    "1011200_membership_all.csv": "df071969a739d442dfd0842318f1a86e23a2db3e227a28dd22aaee72ec827988",
+    "1011200_membership_top10.csv": "495c7cbf13ec8ad7259387a5fe4c99250fce7ec0f33a20f684cf705ff4004bec",
+    "1011200_ranking_all.csv": "c36315e00db4a723cc669e7f9d0f512b09fbccb95fc94e66828f6f897c4fc3df",
+    "1011200_ranking_top10.csv": "5924c72f13210d817a1fac561de048d863a61a3646e7b033c53fb29fca1f4840",
+    "1011200_top5_quantity_all.csv": "c5b41a2094559b3a85cfd7c9ee217a3debccad61ec915a7853c689f61970abb7",
+    "1011200_top5_quantity_top10.csv": "3029f01972ef59337220448129ad0e2f35084f531d0381cdda0481bac85942c6",
+    "1011200_probability_all.csv": "8e6d8fad4bd1cb30972a6afa811020f836f5ab5bc95de95ce3b4a2dba19f8a5d",
+    "1011200_probability_top10.csv": "170a895810b6df23b389921fb794fab52f3f62b9ccde841b9cfec514a4ce3da1",
+    "1011200_baselines.csv": "92ce04f48b84bf6ee3e19dfe9f284279a50a41a0543595d9f7e29d6979fc96ad",
+    "1012100_membership_all.csv": "2716ebd0c7ba69020df9235b87b79300c41faad5046ea8d0887f6a1b25cb2ed5",
+    "1012100_membership_top10.csv": "c81a84e57b505e40caa3e5737c109cf537c0995dea1b99dfee5d3a36ded42d0b",
+    "1012100_ranking_all.csv": "49e974e0d85a7638891637e9009be404e062734ab11f53749b1af06f3aac7728",
+    "1012100_ranking_top10.csv": "fc20689fa800a906fc9415c1b9cb12c04ba548b9bdefd8a864c8b6ea96210e16",
+    "1012100_top5_quantity_all.csv": "32b526296bcc5465b6fc0b509a29f81705e88c90558ec9c66a5bffdf073e42e3",
+    "1012100_top5_quantity_top10.csv": "fe5749f867cbc11169cf1430734a09ce8e2023687a71b75f047988eef030f0cd",
+    "1012100_probability_all.csv": "3229b1d4fbb1be60941c81c3ff6f2c4da240aa0e3fb4dbee2fb605fa7668a15e",
+    "1012100_probability_top10.csv": "cb06a09d7c0c08fecb8de5f49845b895f71caebe38bde6e996a77fa9ea129293",
+    "1012100_baselines.csv": "18a43efa1d6dbf4e358e984199a2867b046ca303e6824fb9bd890fa94eed2dcc"
+  }
+}

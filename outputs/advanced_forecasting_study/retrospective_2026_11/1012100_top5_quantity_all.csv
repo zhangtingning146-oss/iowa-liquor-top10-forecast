@@ -1,0 +1,136 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,11788,BLACK VELVET,6,1750.0,25285.97429550353,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+2,11774,BLACK VELVET,24,375.0,19297.741924811144,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+3,11776,BLACK VELVET,12,750.0,8865.866432516043,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+4,10805,CROWN ROYAL REGAL APPLE,24,375.0,8133.861377322893,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+5,11773,BLACK VELVET,48,200.0,7652.704631655156,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+6,10807,CROWN ROYAL REGAL APPLE,12,750.0,7282.966516353282,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+7,11297,CROWN ROYAL,12,1000.0,6486.031642946236,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+8,11777,BLACK VELVET,12,1000.0,6239.124727080431,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+9,11296,CROWN ROYAL,12,750.0,5874.722450663502,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+10,10550,BLACK VELVET TOASTED CARAMEL,12,750.0,5858.599764737641,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+11,10808,CROWN ROYAL REGAL APPLE,12,1000.0,5835.536737301399,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+12,10802,CROWN ROYAL PEACH,12,750.0,5708.001291621086,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+13,11786,BLACK VELVET PET,12,750.0,4834.842479173164,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+14,10803,CROWN ROYAL REGAL APPLE MINI,10,50.0,4769.067597615625,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+15,10804,CROWN ROYAL REGAL APPLE,44,200.0,4343.036133213881,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+16,12888,RICH & RARE,6,1750.0,3670.945967588953,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+17,15248,WINDSOR CANADIAN PET,6,1750.0,3545.076688112069,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+18,11294,CROWN ROYAL,24,375.0,3109.2668367484575,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+19,11290,CROWN ROYAL MINI,10,50.0,3098.6580155455845,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+20,10548,BLACK VELVET TOASTED CARAMEL,6,1750.0,2942.5269090959014,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+21,10785,CROWN ROYAL BLACKBERRY,12,750.0,2872.3194880192877,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+22,11299,CROWN ROYAL,44,200.0,2785.034155671243,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+23,10647,CROWN ROYAL BLACKBERRY,24,375.0,2572.0099141154433,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+24,11298,CROWN ROYAL,6,1750.0,2376.902424528347,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+25,12408,CANADIAN LTD WHISKY,6,1750.0,2350.465975937263,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+26,10777,CROWN ROYAL PEACH,12,1000.0,2202.9050463379413,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+27,10628,CANADIAN CLUB WHISKY,6,1750.0,2166.1897463261694,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+28,14192,PENDLETON CANADIAN WHISKEY,12,750.0,2051.7353825344217,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+29,11771,BLACK VELVET MINI,8,50.0,1998.4845507183843,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+30,911070,MEMBERS MARK CANADIAN WHISKY,6,1750.0,1836.7703885217677,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+31,10646,CROWN ROYAL BLACKBERRY MINI,10,50.0,1657.9101371635556,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+32,10776,CROWN ROYAL PEACH,24,375.0,1581.6469851803363,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+33,10809,CROWN ROYAL REGAL APPLE,6,1750.0,1492.6808726891124,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+34,908806,KIRKLAND SIGNATURE CANADIAN WHISKEY,6,1750.0,1447.2975900383356,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+35,11348,SEAGRAMS VO CANADIAN WHISKEY PET,6,1750.0,1279.223690040182,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+36,86456,BLACK VELVET APPLE,6,1750.0,1190.9794110377268,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+37,11588,BLACK VELVET RESERVE,6,1750.0,1175.3176128908794,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+38,10775,CROWN ROYAL PEACH MINI,10,50.0,1156.386723521729,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+39,10627,CANADIAN CLUB WHISKY,12,1000.0,1152.1649419737648,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+40,10791,CROWN ROYAL VANILLA,12,750.0,1061.610175370687,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+41,86019,BLACK VELVET PEACH CANADIAN WHISKEY,6,1750.0,1041.2201912883809,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+42,86455,BLACK VELVET APPLE,12,750.0,958.8985973796272,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+43,11791,BLACK VELVET BLACKBERRY CANADIAN WHISKEY,6,1750.0,939.2750951998827,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+44,12404,CANADIAN LTD WHISKY,24,375.0,884.6046114186677,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+45,11301,CROWN ROYAL REGAL APPLE,48,100.0,863.5772012933214,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+46,10778,CROWN ROYAL PEACH,6,1750.0,824.6173646888494,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+47,11790,BLACK VELVET BLACKBERRY CANADIAN WHISKEY,12,750.0,809.2804033794685,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+48,102286,CROWN ROYAL APPLE AND PEACH MINI,6,50.0,791.9995674935474,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+49,11300,CROWN ROYAL DELUXE,48,100.0,775.6999487962967,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+50,11302,CROWN ROYAL PEACH,48,100.0,765.8451442010181,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+51,10790,CROWN ROYAL VANILLA,24,375.0,721.1851595307123,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+52,11303,CROWN ROYAL BLACKBERRY,48,100.0,702.6239594299989,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+53,12478,CANADIAN MIST WHISKY PET,6,1750.0,599.8704424425773,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+54,86018,BLACK VELVET PEACH CANADIAN WHISKEY,12,750.0,594.0256671116709,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+55,12900,CARIBOU CROSSING,3,750.0,581.5415506153383,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+56,13038,CANADIAN RESERVE WHISKY DISCO,6,1750.0,572.1220071485458,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+57,10626,CANADIAN CLUB WHISKY,12,750.0,568.6051511003509,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+58,10788,CROWN ROYAL VANILLA MINI,10,50.0,566.4888284557215,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+59,15247,WINDSOR CANADIAN,12,1000.0,533.9535798196895,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+60,10789,CROWN ROYAL VANILLA,44,200.0,530.3088222055228,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+61,11356,CROWN ROYAL MARQUIS,12,750.0,509.26032592843046,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+62,12407,CANADIAN LTD WHISKY,12,1000.0,508.72989075601095,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+63,12860,RICH & RARE RESERVE,12,750.0,505.5781220777402,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+64,11363,CROWN ROYAL RESERVE 12 YEAR,12,750.0,491.8148829992976,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+65,10836,CROWN ROYAL BLACK,12,750.0,489.8730559235672,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+66,14199,PENDLETON CANADIAN WHISKEY,6,1750.0,458.2114416744441,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+67,10649,CROWN ROYAL BLACKBERRY,6,1750.0,448.06711106704756,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+68,12872,RICH & RARE PEACH,12,750.0,424.77602927916774,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+69,12862,RICH & RARE CARAMEL,12,750.0,403.1763452460093,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+70,910839,CROWN ROYAL HAND SELECT BARREL BUY THE BARREL,12,750.0,399.2053471367545,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+71,15246,WINDSOR CANADIAN,12,750.0,395.69605298430764,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+72,11792,BLACK VELVET BLACKBERRY CANADIAN WHISKEY MINI,8,50.0,391.38906114891256,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+73,15296,WINDSOR CANADIAN PET,12,750.0,379.663147732449,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+74,11586,BLACK VELVET RESERVE,12,750.0,376.9897574383466,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+75,10834,CROWN ROYAL BLACK,24,375.0,360.0850444336031,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+76,14474,REVEL STOKE SHELLSHOCKED ROASTED PECAN,12,750.0,352.0550088385294,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+77,12882,RICH & RARE CANADIAN WHISKEY PET,48,200.0,345.07442301383423,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+78,11357,CROWN ROYAL MARQUIS,24,375.0,336.08959924667914,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+79,11910,CALIBER CANADIAN WHISKEY,12,750.0,334.87647592468915,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+80,10792,CROWN ROYAL VANILLA,12,1000.0,324.78252349317785,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+81,12871,RICH & RARE RESERVE PEACH MINI,10,50.0,303.1385723168725,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+82,911328,SEAGRAMS VO GOLD,6,1750.0,300.2401505128577,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+83,913388,SOOH NORTHERN LIGHT,6,1750.0,294.7419724954357,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+84,12863,RICH & RARE APPLE,12,750.0,291.24783290106353,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+85,911479,HA JP WISERS 24YR,6,750.0,276.0143750114474,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+86,10624,CANADIAN CLUB WHISKY,24,375.0,271.31406253380646,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+87,12865,RICH & RARE RESERVE APPLE MINI,10,50.0,268.1214481499167,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+88,914206,PENDLETON DIRECTORS RESERVE,4,750.0,263.57765877243395,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+89,11346,SEAGRAMS VO CANADIAN WHISKEY,12,750.0,254.48121025012034,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+90,13638,LORD CALVERT,6,1750.0,252.59644787663785,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+91,15258,WINDSOR CANADIAN BLACK CHERRY,6,1750.0,248.53780581478105,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+92,76330,WINDSOR BLACKBERRY,6,1750.0,243.7492592987775,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+93,11347,SEAGRAMS VO CANADIAN WHISKEY,12,1000.0,237.270749775263,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+94,14210,PENDLETON MIDNIGHT,6,750.0,232.64882246475892,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+95,10882,GIBSONS FINEST 12Y,12,750.0,231.52779481804615,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+96,11912,CALIBER CANADIAN WHISKEY,6,1750.0,219.70663735810652,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+97,10625,CANADIAN CLUB WHISKY PET,12,750.0,199.1285671580533,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+98,14484,REVEL STOKE HARDCORE ROASTED APPLE,12,750.0,193.428783125465,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+99,12476,CANADIAN MIST WHISKY PET,12,750.0,181.5141969030815,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+100,12887,RICH & RARE CANADIAN WHISKEY PET,12,1000.0,173.5701963931667,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+101,11940,CANADIAN HUNTER RYE,12,750.0,169.47780437375033,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+102,76331,WINDSOR BLACKBERRY MINI,12,50.0,167.524229146122,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+103,10793,CROWN ROYAL VANILLA,6,1750.0,167.25106689262824,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+104,14536,REVEL STOKE SMOREGASM TOASTED SMORES WHISKY,12,750.0,163.10240761434792,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+105,12880,RICH & RARE CANADIAN WHISKEY PET,24,375.0,152.97408613731514,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+106,14516,REVEL STOKE CRACKBERRY BLACKBERRY,12,750.0,139.66112710532587,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+107,78219,WINDSOR APPLE,6,1750.0,137.19431042900635,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+108,914099,HA NIGHT SAGE 25 YR ORPHAN BARREL,6,750.0,132.8522086506049,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+109,14501,REVEL STOKE SMOKESCREEN SMOKED VANILLA,12,750.0,130.32474907205406,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+110,12858,RICH & RARE RESERVE,6,1750.0,123.99793484644921,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+111,13718,MASTER DISTILLERS CANADIAN,12,750.0,122.39459953944501,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+112,12406,CANADIAN LTD WHISKY,12,750.0,112.50119325605073,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+113,10890,FORTY CREEK,12,750.0,110.78808117880061,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+114,10826,CROWN ROYAL XO,12,750.0,108.11288612912793,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+115,10846,CANADIAN CLUB SMALL BATCH CLASSIC,12,750.0,106.64430621577831,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+116,11936,CANADIAN LTD WHISKY PET,12,750.0,99.49275918739447,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+117,13928,MCMASTERS CANADIAN WHISKEY,6,1750.0,93.7724911284029,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+118,14191,PENDLETON ORIGINAL MINI,10,50.0,82.418303712804,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+119,64593,CANADIAN CLUB BLACKBERRY,12,750.0,71.75606555251514,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+120,10935,HAWKEYE CANADIAN WHISKY,6,1750.0,64.74196037835594,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+121,14208,PENDLETON 1910,6,750.0,64.49184478721706,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+122,14519,REVEL STOKE NUTCRUSHER PEANUT BUTTER WHISKY,12,750.0,61.47522328591233,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+123,64590,CANADIAN CLUB BLACKBERRY MINI,12,50.0,60.08398711329413,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+124,13037,CANADIAN RESERVE WHISKY DISCO,12,1000.0,58.31574753192105,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+125,14490,REVEL STOKE ROOT OF EVIL ROOT BEER,12,750.0,56.406370034788615,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+126,10828,CROWN ROYAL NORTHERN HARVEST RYE,12,750.0,47.26838660359363,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+127,10838,CROWN ROYAL BLACK,6,1750.0,36.17317025211885,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+128,14523,REVEL STOKE SON OF A PEACH,12,750.0,27.114578901907336,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+129,910882,GIBSONS FINEST AGED 12YR,12,750.0,23.107911716715837,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+130,915257,SOOH WINDSOR BLACK CHERRY,12,1000.0,17.127106189860143,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+131,21055,PENDLETON 1910 10YR BOURBON,6,750.0,12.045248168637578,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+132,11287,CROWN ROYAL 18YR EXTRA RARE,6,750.0,4.209550229795347,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+133,14465,REVEL STOKE BUTTERSQUATCH BUTTERSCOTCH,12,750.0,-1.3127192912138455,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+134,64595,CANADIAN CLUB BLACKBERRY,6,1750.0,-38.01700612571834,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+135,10858,CROWN ROYAL GOLDEN APPLE,3,750.0,-58.41688921705506,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release

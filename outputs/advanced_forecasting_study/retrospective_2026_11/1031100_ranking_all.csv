@@ -1,0 +1,198 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,36904,MCCORMICK 80PRF VODKA PET,24,375.0,51328.050682839414,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+2,38178,TITOS HANDMADE VODKA,6,1750.0,48717.38067488289,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+3,38177,TITOS HANDMADE VODKA,12,1000.0,32164.812221854605,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+4,38176,TITOS HANDMADE VODKA,12,750.0,31983.020355663855,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+5,36304,HAWKEYE VODKA,24,375.0,31188.506255134937,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+6,38088,PLATINUM 7X VODKA,6,1750.0,23643.103324044543,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+7,38008,SMIRNOFF 80PRF PET,6,1750.0,23481.974491194662,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+8,38174,TITOS HANDMADE VODKA,12,375.0,22873.951373051055,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+9,36903,MCCORMICK 80PRF VODKA,48,200.0,18744.67787974667,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+10,36308,HAWKEYE VODKA,6,1750.0,15077.691212700916,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+11,36305,HAWKEYE VODKA PET,12,750.0,12075.571226502409,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+12,35317,BARTON VODKA,12,1000.0,10681.820305631347,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+13,37994,SMIRNOFF 80PRF,24,375.0,10618.241108903505,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+14,36306,HAWKEYE VODKA,12,750.0,10086.011446471217,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+15,38179,TITOS HANDMADE VODKA,24,200.0,9031.638971402168,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+16,34821,SVEDKA 80PRF,6,1750.0,8979.696284028545,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+17,936600,KIRKLAND SIGNATURE AMERICAN VODKA,6,1750.0,6676.31942022431,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+18,36886,MCCORMICK 80PRF VODKA,12,750.0,6068.044403460496,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+19,36302,HAWKEYE VODKA,48,200.0,5806.346438557416,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+20,33269,FROST TRAIL VODKA,12,375.0,5509.450816536949,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+21,38194,TITOS HANDMADE VODKA MINI,5,50.0,4999.104334613884,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+22,36875,BLUE OX VODKA,6,1750.0,4694.792060506617,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+23,35914,FIVE O'CLOCK VODKA,24,375.0,4664.201264824563,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+24,37996,SMIRNOFF 80PRF,12,750.0,4652.9826180200525,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+25,36889,BARTON NATURALS VODKA,12,1000.0,4158.931802674953,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+26,36985,BLUE OX VODKA,24,375.0,4081.7647082106555,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+27,38185,TITOS HANDMADE VODKA MINI 4 PACK,15,50.0,3979.295410198642,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+28,37991,SMIRNOFF 80PRF MINI,12,50.0,3882.051671571116,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+29,102149,FROST TRAIL VODKA MINI,12,50.0,3840.178390603077,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+30,36301,HAWKEYE VODKA MINI,12,50.0,3839.0742262609447,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+31,37258,GOTCHA VODKA,12,1000.0,3830.8312802873184,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+32,36968,NEW AMSTERDAM 80PRF,24,375.0,3686.330239553907,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+33,35948,FLEISCHMANNS 80PRF VODKA,6,1750.0,3656.310319866289,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+34,36874,BLUE OX VODKA,12,1000.0,3624.622953585704,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+35,36873,BLUE OX VODKA,12,750.0,3569.0145976932154,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+36,38006,SMIRNOFF 80PRF PET,12,750.0,3465.3654504636092,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+37,37868,FROST TRAIL VODKA,12,750.0,3337.442752491714,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+38,35913,FIVE O'CLOCK VODKA,48,200.0,3266.4625682325027,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+39,36965,NEW AMSTERDAM 80PRF MINI,12,50.0,3253.537365771219,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+40,36978,NIKOLAI VODKA,6,1750.0,3174.617948786774,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+41,36908,MCCORMICK 80PRF VODKA PET,6,1750.0,3029.8110576469285,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+42,36900,BARTON NATURALS VODKA,6,1750.0,3001.7921738982495,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+43,35918,FIVE O'CLOCK VODKA,6,1750.0,2989.0794786597753,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+44,35318,BARTON VODKA,6,1750.0,2694.7877220069136,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+45,37067,MR BOSTON VODKA,12,1000.0,2581.532328710679,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+46,37993,SMIRNOFF 80PRF,48,200.0,2423.4352934765398,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+47,36307,HAWKEYE VODKA,12,1000.0,2395.42292179972,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+48,36966,NEW AMSTERDAM 80PRF,48,100.0,2330.7981402949517,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+49,36967,NEW AMSTERDAM 80PRF,24,200.0,2223.274903342116,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+50,35314,BARTON VODKA,24,375.0,2176.501267460549,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+51,35926,FIVE O'CLOCK VODKA PET,12,750.0,2154.991088397525,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+52,35917,FIVE O'CLOCK VODKA,12,1000.0,2149.5943276953585,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+53,36974,NIKOLAI VODKA,24,375.0,2138.6883825245227,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+54,36887,MCCORMICK 80PRF VODKA,12,1000.0,2115.9925853034347,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+55,36650,CALIBER VODKA,6,1750.0,2109.8481051064437,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+56,36969,NEW AMSTERDAM 80PRF,12,750.0,2096.3744752077223,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+57,36989,BLUE OX VODKA PET,12,750.0,2085.7697637440415,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+58,35947,FLEISCHMANNS 80PRF VODKA,12,1000.0,2031.5422190981628,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+59,38089,PLATINUM 7X VODKA,48,100.0,1727.5995398034433,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+60,36648,CALIBER VODKA,12,750.0,1650.7353418270793,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+61,35944,FLEISCHMANNS 80PRF VODKA,24,375.0,1527.894023871903,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+62,37483,NEW AMSTERDAM MINI SHRINK WRAP,12,50.0,1516.9505394532764,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+63,37934,SKOL VODKA,24,375.0,1419.9950366439853,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+64,34820,SVEDKA 80PRF,12,750.0,1362.0675838298032,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+65,37938,SKOL VODKA,6,1750.0,1332.7897728747075,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+66,37997,SMIRNOFF 80PRF,12,1000.0,1292.358465247332,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+67,35315,BARTON VODKA PET,12,750.0,1239.11970764472,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+68,35316,BARTON VODKA,12,750.0,1211.397839701109,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+69,38086,PLATINUM 7X VODKA PET,12,750.0,1196.9796803068489,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+70,37347,PHILLIPS VODKA,12,1000.0,1152.049675566431,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+71,102747,TITOS HANDMADE VODKA,12,100.0,1100.0507141378832,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+72,35916,FIVE O'CLOCK VODKA,12,750.0,1061.608772035588,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+73,36901,MCCORMICK 80PRF VODKA MINI,6,50.0,1053.456193492236,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+74,37889,SEAGRAMS EXTRA SMOOTH VODKA,12,375.0,1040.9087785284394,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+75,37701,BLUE OX VODKA,48,200.0,1032.098338216241,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+76,37880,SEAGRAMS EXTRA SMOOTH VODKA,24,200.0,1018.1358782316033,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+77,36976,NIKOLAI VODKA,12,750.0,1013.3376720585836,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+78,37356,PHILLIPS VODKA,12,750.0,994.6973005344619,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+79,37348,PHILLIPS VODKA,6,1750.0,980.0431234808386,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+80,37663,ROW VODKA,12,750.0,976.7497260146304,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+81,34578,PINNACLE,6,1750.0,966.05221583143,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+82,37886,SEAGRAMS EXTRA SMOOTH VODKA,12,750.0,922.9914340789601,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+83,36971,NEW AMSTERDAM 80PRF,6,1750.0,904.509827092159,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+84,37338,UV VODKA PET,6,1750.0,868.8809163963856,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+85,36970,NEW AMSTERDAM 80PRF,12,1000.0,766.193184575443,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+86,35313,BARTON VODKA,48,200.0,748.8563551699729,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+87,39555,DEEP EDDY LEMON MINI,12,50.0,719.1899132303274,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+88,37665,ROW VODKA,6,1750.0,716.3525106605391,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+89,37935,SKOL VODKA PET,12,750.0,692.9390343741286,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+90,35946,FLEISCHMANNS 80PRF VODKA,12,750.0,684.7800162633152,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+91,37936,SKOL VODKA,12,750.0,598.0129142170908,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+92,36482,SVEDKA 80PRF,24,375.0,596.7373101542489,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+93,33221,PIONEERING THE SPIRIT OF IOWA 1847 VODKA,6,750.0,589.6960348730904,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+94,37642,RIVER PILOT VODKA,6,750.0,546.925331096144,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+95,37259,GOTCHA VODKA,6,1750.0,530.027142112926,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+96,37257,GOTCHA VODKA,12,750.0,485.1148239721274,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+97,37418,POPOV 80PRF,6,1750.0,448.36466429614075,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+98,35418,BURNETTS VODKA 80PRF,6,1750.0,432.6617928733767,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+99,37998,SMIRNOFF 80PRF,6,1750.0,429.773081288919,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+100,37233,NEW AMSTERDAM PET,12,750.0,407.8870489188357,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+101,37890,SEAGRAMS EXTRA SMOOTH VODKA PET,6,1750.0,406.2525791346352,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+102,37630,REVELTON VODKA,6,750.0,358.4512234807071,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+103,38102,PLATINUM 7X VODKA MINI,12,50.0,354.5047072873358,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+104,37500,FRIS DANISH VODKA MINI,12,50.0,351.64659028693995,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+105,37986,SKYY VODKA,12,750.0,316.28186919430755,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+106,37881,SEAGRAMS EXTRA SMOOTH VODKA MINI,12,50.0,310.13717778043156,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+107,38058,SWELL VODKA,12,1000.0,306.71251416912173,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+108,35435,SVEDKA 80PRF PET,12,750.0,302.90207772760004,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+109,35416,BURNETTS VODKA 80PRF,12,750.0,300.4698656457681,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+110,37125,BAGGER VODKA,12,1000.0,299.61551165309174,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+111,37336,UV VODKA,12,750.0,298.26816459484326,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+112,37988,SKYY VODKA,6,1750.0,268.702821244226,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+113,38169,360 VODKA,12,750.0,267.9770823484296,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+114,78293,SMIRNOFF PEACH LEMONADE,12,750.0,253.9343036326486,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+115,37523,PRAIRIE ORGANIC VODKA,12,750.0,246.33831767998572,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+116,37495,BARTON NATURALS VODKA,24,375.0,245.81091339964496,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+117,38516,WHEATLEY VODKA,12,750.0,242.92323604444118,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+118,39866,SMIRNOFF 100PRF,12,750.0,232.82618656364548,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+119,38520,WHEATLEY VODKA,12,1000.0,230.04849354830867,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+120,38056,SWELL VODKA,12,750.0,229.85247838429223,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+121,37465,MULLETS,12,1000.0,224.19986217595624,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+122,78292,SMIRNOFF PEACH LEMONADE MINI,12,50.0,219.4904099428868,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+123,34579,PINNACLE,12,750.0,207.3404898006961,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+124,38530,WHEATLEY VODKA MINI,12,50.0,185.00939897215721,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+125,37426,POPOV 80PRF PET,12,750.0,177.2408439424944,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+126,38738,FRIS VODKA 100PF,6,1750.0,161.2650561701371,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+127,938201,SOOH TYCOGA VODKA,12,750.0,140.349478571472,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+128,72116,POPOV VODKA 100PF,24,375.0,139.4312736977381,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+129,38091,PLATINUM 10X VODKA,12,750.0,136.50771549669935,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+130,36447,INGENIOZ,12,750.0,126.71399318130125,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+131,37937,SKOL VODKA,12,1000.0,116.89007967687667,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+132,37095,BUTCHERS BLOCK VODKA,12,750.0,115.86446875430738,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+133,37900,AMERICAN PREMIUM VODKA,12,750.0,115.7691783529649,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+134,36667,KORSKI VODKA,12,1000.0,115.73210373656366,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+135,36122,DEEP EDDY 80PRF,12,750.0,115.3896322643086,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+136,35776,BARTON VODKA MINI,10,50.0,110.57005925636668,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+137,937563,GOOD BOY VODKA,12,750.0,109.39958316767115,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+138,39466,NEW AMSTERDAM 100PRF,12,750.0,94.07332660497286,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+139,39868,SMIRNOFF 100PRF,6,1750.0,85.49289966376318,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+140,34819,SVEDKA 80PRF,12,1000.0,84.01549648892296,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+141,37712,MEILI VODKA,6,750.0,79.86522441317311,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+142,938148,TLC (TASTES LIKE CHICKEN) VODKA,12,750.0,73.50023881585003,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+143,38449,TITOS HANDMADE VODKA,1,100.0,73.00316773931218,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+144,38649,MASTER DISTILLERS VODKA,12,750.0,68.76519565782428,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+145,37987,SKYY VODKA,12,1000.0,57.899195350460104,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+146,36872,BLUE OX VODKA MINI,1,50.0,56.13358319634881,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+147,936928,SOOH CONCIERE VODKA,12,1000.0,56.04580670578662,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+148,33647,PINNACLE ORIGINAL MINI,12,50.0,55.17358721624851,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+149,37952,IOWA STATE 1858 VODKA,12,750.0,52.55279567501111,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+150,938149,TLC (TASTES LIKE CHICKEN) VODKA,6,1750.0,51.73208638918459,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+151,38046,ZONE VODKA,12,750.0,50.75769507787072,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+152,37905,HOUSE VODKA,12,750.0,47.41383006092792,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+153,38549,TRUMP VODKA THE GREAT AMERICAN SPIRIT,6,750.0,47.23435674221855,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+154,38457,GRAY WHALE VODKA,6,750.0,44.163028474702514,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+155,41226,BURNETTS STRAWBERRY VODKA,12,750.0,39.14383030151248,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+156,37867,173 CRAFT DISTILLERY PREMIUM VODKA,6,750.0,37.20953555119513,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+157,36668,KORSKI VODKA,6,1750.0,34.59731384304996,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+158,37040,OCEAN ORGANIC VODKA,6,750.0,34.07564961680373,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+159,36188,GORDONS 80PRF VODKA PET,6,1750.0,32.94204518385095,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+160,38519,WHEATLEY VODKA,6,1750.0,32.73337196352486,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+161,37020,NORTH FORTY VODKA,6,750.0,31.998245772713744,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+162,36124,DEEP EDDY 80PRF,6,1750.0,31.63112922600203,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+163,37417,POPOV 80PRF,12,1000.0,31.579928763464522,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+164,938509,WESTERN SON VODKA,6,750.0,27.437141480388163,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+165,37871,CENTURY FARMS VODKA,12,750.0,21.94364397497884,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+166,37819,HIGH GROUND ESTATE VODKA,12,750.0,20.572375836534775,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+167,38540,WEBER RANCH VODKA,12,750.0,17.102064201272242,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+168,933217,PEOPLE FOR PETS VODKA,12,750.0,17.02443306042005,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+169,37982,SKYY VODKA MINI,12,50.0,16.276860854760343,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+170,39168,CENTURY FARMS SWEET TEA VODKA,12,750.0,15.355207002970474,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+171,37984,SKYY VODKA,12,375.0,13.146646151272762,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+172,41060,BURNETTS PINK LEMONADE VODKA,12,750.0,12.054378522150273,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+173,36878,FOUNDRY VODKA,12,750.0,9.493239613403603,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+174,38331,AMERICAN PREMIUM VODKA,6,1000.0,5.801247283471184,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+175,936677,HANSON OF SONOMA ORIGINAL VODKA,6,750.0,5.026662278877666,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+176,938030,ST GEORGE ALL PURPOSE VODKA,6,750.0,5.026662278877666,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+177,37737,JR (JUDGE RICHARD) SMALL BATCH AMERICAN VODKA,6,750.0,4.92466704046501,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+178,38283,FANCY CREEK VODKA,6,750.0,4.92466704046501,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+179,34546,PEARL,12,750.0,4.759658500309342,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+180,36558,KARKOV VODKA,6,1750.0,3.3621200513562144,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+181,937502,SOOH AMERICAN HARVEST ORGANIC RED VODKA,6,750.0,1.346606939668618,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+182,37068,MR BOSTON VODKA,6,1750.0,0.8200175713923272,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+183,101873,FRIS VARIETY MINI,12,50.0,-0.5519934217381888,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+184,35356,BLUE ICE AMERICAN POTATO VODKA,12,750.0,-1.4609508823609758,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+185,937698,ASPEN VODKA,6,750.0,-3.3075485281096917,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+186,103157,CALIBER VODKA MINI,12,50.0,-5.559778734648262,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+187,102754,SVEDKA VODKA MINI,12,50.0,-8.678196612646843,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+188,33642,PINNACLE WHIPPED MINI,12,50.0,-15.882634398563823,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+189,37768,BLUE ICE AMERICAN DOUBLE ESPRESSO VODKA,12,750.0,-17.02323396013753,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+190,37959,SWARM VODKA,12,750.0,-18.42434560351421,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+191,38333,EARL GILES VODKA,12,1000.0,-24.342637241370994,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+192,939029,SOOH HIGH ROCK VODKA,6,750.0,-30.441275281599246,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+193,936261,HANGAR ONE STRAIGHT VODKA,12,750.0,-38.07275033676342,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+194,39666,POPOV VODKA 100PF,12,750.0,-82.08341154406071,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+195,37631,REVELTON VODKA MINI,6,50.0,-87.90844101262019,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+196,937631,REVELTON VODKA MINI,6,50.0,-88.49075396145281,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release
+197,970002,BINARY BARREL AMERICAN VODKA,6,750.0,-97.08493341804797,predicted_net_bottles,cat_native_ohe,ranking,2026-11,retrospective_post_release

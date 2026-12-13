@@ -1,0 +1,198 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,36904,MCCORMICK 80PRF VODKA PET,24,375.0,49785.53333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+2,38178,TITOS HANDMADE VODKA,6,1750.0,41682.86666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+3,38177,TITOS HANDMADE VODKA,12,1000.0,32843.83333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+4,38176,TITOS HANDMADE VODKA,12,750.0,31380.7,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+5,36304,HAWKEYE VODKA,24,375.0,29882.13333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+6,38008,SMIRNOFF 80PRF PET,6,1750.0,26328.533333333336,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+7,38174,TITOS HANDMADE VODKA,12,375.0,20139.3,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+8,38088,PLATINUM 7X VODKA,6,1750.0,18976.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+9,36903,MCCORMICK 80PRF VODKA,48,200.0,17259.033333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+10,35317,BARTON VODKA,12,1000.0,14081.800000000001,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+11,36308,HAWKEYE VODKA,6,1750.0,13602.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+12,37994,SMIRNOFF 80PRF,24,375.0,12881.066666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+13,36305,HAWKEYE VODKA PET,12,750.0,12116.466666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+14,36306,HAWKEYE VODKA,12,750.0,9986.7,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+15,38179,TITOS HANDMADE VODKA,24,200.0,8036.633333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+16,936600,KIRKLAND SIGNATURE AMERICAN VODKA,6,1750.0,6348.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+17,36886,MCCORMICK 80PRF VODKA,12,750.0,6128.566666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+18,36875,BLUE OX VODKA,6,1750.0,5249.4,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+19,35914,FIVE O'CLOCK VODKA,24,375.0,5180.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+20,34821,SVEDKA 80PRF,6,1750.0,5022.9,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+21,35948,FLEISCHMANNS 80PRF VODKA,6,1750.0,4917.9,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+22,37996,SMIRNOFF 80PRF,12,750.0,4720.766666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+23,36985,BLUE OX VODKA,24,375.0,4219.733333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+24,36874,BLUE OX VODKA,12,1000.0,4092.1,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+25,36900,BARTON NATURALS VODKA,6,1750.0,4064.5333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+26,36968,NEW AMSTERDAM 80PRF,24,375.0,4057.266666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+27,38194,TITOS HANDMADE VODKA MINI,5,50.0,4012.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+28,36302,HAWKEYE VODKA,48,200.0,3954.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+29,35918,FIVE O'CLOCK VODKA,6,1750.0,3927.6666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+30,36301,HAWKEYE VODKA MINI,12,50.0,3905.2,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+31,36978,NIKOLAI VODKA,6,1750.0,3842.5666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+32,36873,BLUE OX VODKA,12,750.0,3827.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+33,37067,MR BOSTON VODKA,12,1000.0,3690.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+34,37991,SMIRNOFF 80PRF MINI,12,50.0,3646.3,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+35,36965,NEW AMSTERDAM 80PRF MINI,12,50.0,3461.9666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+36,37258,GOTCHA VODKA,12,1000.0,3361.0333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+37,37868,FROST TRAIL VODKA,12,750.0,3260.2666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+38,102149,FROST TRAIL VODKA MINI,12,50.0,3234.9333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+39,36889,BARTON NATURALS VODKA,12,1000.0,3225.633333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+40,36908,MCCORMICK 80PRF VODKA PET,6,1750.0,3116.0333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+41,35913,FIVE O'CLOCK VODKA,48,200.0,2976.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+42,38006,SMIRNOFF 80PRF PET,12,750.0,2670.7000000000003,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+43,35926,FIVE O'CLOCK VODKA PET,12,750.0,2626.766666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+44,36967,NEW AMSTERDAM 80PRF,24,200.0,2583.4666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+45,38185,TITOS HANDMADE VODKA MINI 4 PACK,15,50.0,2559.333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+46,36966,NEW AMSTERDAM 80PRF,48,100.0,2506.0333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+47,36307,HAWKEYE VODKA,12,1000.0,2455.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+48,35917,FIVE O'CLOCK VODKA,12,1000.0,2313.6333333333337,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+49,36974,NIKOLAI VODKA,24,375.0,2248.4333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+50,36989,BLUE OX VODKA PET,12,750.0,2216.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+51,35318,BARTON VODKA,6,1750.0,2186.133333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+52,37993,SMIRNOFF 80PRF,48,200.0,2170.2666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+53,36969,NEW AMSTERDAM 80PRF,12,750.0,2132.6666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+54,35947,FLEISCHMANNS 80PRF VODKA,12,1000.0,2105.1,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+55,36650,CALIBER VODKA,6,1750.0,2056.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+56,35314,BARTON VODKA,24,375.0,1946.2333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+57,36887,MCCORMICK 80PRF VODKA,12,1000.0,1773.2333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+58,38089,PLATINUM 7X VODKA,48,100.0,1769.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+59,38086,PLATINUM 7X VODKA PET,12,750.0,1664.1333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+60,37348,PHILLIPS VODKA,6,1750.0,1593.2,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+61,34820,SVEDKA 80PRF,12,750.0,1572.1000000000001,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+62,36648,CALIBER VODKA,12,750.0,1457.4333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+63,37347,PHILLIPS VODKA,12,1000.0,1411.3666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+64,37997,SMIRNOFF 80PRF,12,1000.0,1398.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+65,37483,NEW AMSTERDAM MINI SHRINK WRAP,12,50.0,1369.2333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+66,36976,NIKOLAI VODKA,12,750.0,1359.6333333333332,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+67,35916,FIVE O'CLOCK VODKA,12,750.0,1301.2,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+68,36901,MCCORMICK 80PRF VODKA MINI,6,50.0,1265.9666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+69,35315,BARTON VODKA PET,12,750.0,1227.1666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+70,34578,PINNACLE,6,1750.0,1223.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+71,37938,SKOL VODKA,6,1750.0,1211.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+72,37880,SEAGRAMS EXTRA SMOOTH VODKA,24,200.0,1203.3,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+73,37934,SKOL VODKA,24,375.0,1199.8000000000002,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+74,38449,TITOS HANDMADE VODKA,1,100.0,1057.5,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+75,37663,ROW VODKA,12,750.0,991.9,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+76,37889,SEAGRAMS EXTRA SMOOTH VODKA,12,375.0,980.9666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+77,35944,FLEISCHMANNS 80PRF VODKA,24,375.0,974.4000000000001,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+78,37356,PHILLIPS VODKA,12,750.0,955.5333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+79,37338,UV VODKA PET,6,1750.0,935.9,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+80,37886,SEAGRAMS EXTRA SMOOTH VODKA,12,750.0,916.9333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+81,37665,ROW VODKA,6,1750.0,876.3333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+82,36970,NEW AMSTERDAM 80PRF,12,1000.0,861.6666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+83,36971,NEW AMSTERDAM 80PRF,6,1750.0,847.6666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+84,39555,DEEP EDDY LEMON MINI,12,50.0,779.4333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+85,37701,BLUE OX VODKA,48,200.0,771.3666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+86,35946,FLEISCHMANNS 80PRF VODKA,12,750.0,742.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+87,35316,BARTON VODKA,12,750.0,716.5999999999999,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+88,37935,SKOL VODKA PET,12,750.0,667.6666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+89,35313,BARTON VODKA,48,200.0,594.0333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+90,37881,SEAGRAMS EXTRA SMOOTH VODKA MINI,12,50.0,548.1333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+91,35418,BURNETTS VODKA 80PRF,6,1750.0,514.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+92,37418,POPOV 80PRF,6,1750.0,497.90000000000003,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+93,36482,SVEDKA 80PRF,24,375.0,474.76666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+94,37936,SKOL VODKA,12,750.0,462.6666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+95,37988,SKYY VODKA,6,1750.0,422.06666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+96,37259,GOTCHA VODKA,6,1750.0,405.1333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+97,37125,BAGGER VODKA,12,1000.0,390.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+98,37233,NEW AMSTERDAM PET,12,750.0,383.76666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+99,37890,SEAGRAMS EXTRA SMOOTH VODKA PET,6,1750.0,345.4,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+100,38056,SWELL VODKA,12,750.0,339.4666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+101,37417,POPOV 80PRF,12,1000.0,337.4666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+102,38102,PLATINUM 7X VODKA MINI,12,50.0,320.56666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+103,37500,FRIS DANISH VODKA MINI,12,50.0,307.4666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+104,37986,SKYY VODKA,12,750.0,305.4,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+105,35416,BURNETTS VODKA 80PRF,12,750.0,293.73333333333335,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+106,37630,REVELTON VODKA,6,750.0,289.46666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+107,37642,RIVER PILOT VODKA,6,750.0,288.93333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+108,37257,GOTCHA VODKA,12,750.0,275.3,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+109,37095,BUTCHERS BLOCK VODKA,12,750.0,262.9666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+110,36667,KORSKI VODKA,12,1000.0,255.23333333333335,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+111,38058,SWELL VODKA,12,1000.0,255.23333333333332,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+112,37495,BARTON NATURALS VODKA,24,375.0,245.43333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+113,37900,AMERICAN PREMIUM VODKA,12,750.0,237.26666666666668,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+114,35435,SVEDKA 80PRF PET,12,750.0,232.70000000000002,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+115,34579,PINNACLE,12,750.0,229.03333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+116,38169,360 VODKA,12,750.0,228.53333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+117,37768,BLUE ICE AMERICAN DOUBLE ESPRESSO VODKA,12,750.0,227.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+118,38520,WHEATLEY VODKA,12,1000.0,226.93333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+119,39868,SMIRNOFF 100PRF,6,1750.0,226.26666666666668,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+120,37426,POPOV 80PRF PET,12,750.0,224.5,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+121,37336,UV VODKA,12,750.0,213.96666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+122,78293,SMIRNOFF PEACH LEMONADE,12,750.0,205.83333333333331,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+123,36447,INGENIOZ,12,750.0,182.36666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+124,38516,WHEATLEY VODKA,12,750.0,178.66666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+125,33269,FROST TRAIL VODKA,12,375.0,158.39999999999998,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+126,39866,SMIRNOFF 100PRF,12,750.0,141.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+127,38046,ZONE VODKA,12,750.0,140.26666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+128,39466,NEW AMSTERDAM 100PRF,12,750.0,135.36666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+129,38530,WHEATLEY VODKA MINI,12,50.0,133.03333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+130,37867,173 CRAFT DISTILLERY PREMIUM VODKA,6,750.0,131.79999999999998,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+131,37523,PRAIRIE ORGANIC VODKA,12,750.0,131.03333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+132,35776,BARTON VODKA MINI,10,50.0,129.76666666666668,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+133,37937,SKOL VODKA,12,1000.0,127.93333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+134,36668,KORSKI VODKA,6,1750.0,120.83333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+135,36122,DEEP EDDY 80PRF,12,750.0,118.36666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+136,102747,TITOS HANDMADE VODKA,12,100.0,117.4333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+137,34819,SVEDKA 80PRF,12,1000.0,109.83333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+138,37987,SKYY VODKA,12,1000.0,98.8,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+139,37952,IOWA STATE 1858 VODKA,12,750.0,97.73333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+140,36878,FOUNDRY VODKA,12,750.0,96.16666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+141,37465,MULLETS,12,1000.0,95.13333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+142,33221,PIONEERING THE SPIRIT OF IOWA 1847 VODKA,6,750.0,93.36666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+143,78292,SMIRNOFF PEACH LEMONADE MINI,12,50.0,84.93333333333332,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+144,36124,DEEP EDDY 80PRF,6,1750.0,80.73333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+145,37712,MEILI VODKA,6,750.0,75.56666666666668,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+146,35356,BLUE ICE AMERICAN POTATO VODKA,12,750.0,61.63333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+147,938201,SOOH TYCOGA VODKA,12,750.0,60.666666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+148,37040,OCEAN ORGANIC VODKA,6,750.0,47.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+149,36188,GORDONS 80PRF VODKA PET,6,1750.0,36.46666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+150,37998,SMIRNOFF 80PRF,6,1750.0,33.36666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+151,37905,HOUSE VODKA,12,750.0,32.06666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+152,38649,MASTER DISTILLERS VODKA,12,750.0,31.7,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+153,102754,SVEDKA VODKA MINI,12,50.0,31.199999999999992,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+154,38519,WHEATLEY VODKA,6,1750.0,30.233333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+155,37982,SKYY VODKA MINI,12,50.0,27.066666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+156,37020,NORTH FORTY VODKA,6,750.0,26.200000000000003,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+157,38091,PLATINUM 10X VODKA,12,750.0,24.866666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+158,39168,CENTURY FARMS SWEET TEA VODKA,12,750.0,23.9,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+159,101873,FRIS VARIETY MINI,12,50.0,23.53333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+160,37959,SWARM VODKA,12,750.0,21.633333333333336,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+161,38283,FANCY CREEK VODKA,6,750.0,21.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+162,38738,FRIS VODKA 100PF,6,1750.0,17.999999999999996,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+163,41226,BURNETTS STRAWBERRY VODKA,12,750.0,17.73333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+164,37871,CENTURY FARMS VODKA,12,750.0,15.866666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+165,36872,BLUE OX VODKA MINI,1,50.0,12.433333333333334,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+166,37737,JR (JUDGE RICHARD) SMALL BATCH AMERICAN VODKA,6,750.0,11.700000000000001,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+167,36558,KARKOV VODKA,6,1750.0,10.866666666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+168,939029,SOOH HIGH ROCK VODKA,6,750.0,10.566666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+169,41060,BURNETTS PINK LEMONADE VODKA,12,750.0,9.83333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+170,38457,GRAY WHALE VODKA,6,750.0,9.666666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+171,936928,SOOH CONCIERE VODKA,12,1000.0,7.499999999999998,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+172,103157,CALIBER VODKA MINI,12,50.0,6.366666666666666,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+173,937502,SOOH AMERICAN HARVEST ORGANIC RED VODKA,6,750.0,6.3,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+174,38331,AMERICAN PREMIUM VODKA,6,1000.0,5.4,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+175,938148,TLC (TASTES LIKE CHICKEN) VODKA,12,750.0,4.799999999999999,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+176,37819,HIGH GROUND ESTATE VODKA,12,750.0,4.4,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+177,938149,TLC (TASTES LIKE CHICKEN) VODKA,6,1750.0,2.7999999999999994,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+178,33642,PINNACLE WHIPPED MINI,12,50.0,2.7333333333333325,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+179,72116,POPOV VODKA 100PF,24,375.0,2.5666666666666664,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+180,38540,WEBER RANCH VODKA,12,750.0,2.433333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+181,38549,TRUMP VODKA THE GREAT AMERICAN SPIRIT,6,750.0,2.4333333333333327,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+182,938509,WESTERN SON VODKA,6,750.0,2.1999999999999993,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+183,37984,SKYY VODKA,12,375.0,2.033333333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+184,33647,PINNACLE ORIGINAL MINI,12,50.0,1.7333333333333327,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+185,39666,POPOV VODKA 100PF,12,750.0,1.4333333333333331,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+186,37068,MR BOSTON VODKA,6,1750.0,1.0999999999999996,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+187,34546,PEARL,12,750.0,0.6999999999999998,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+188,933217,PEOPLE FOR PETS VODKA,12,750.0,0.3999999999999999,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+189,936261,HANGAR ONE STRAIGHT VODKA,12,750.0,0.3999999999999999,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+190,937631,REVELTON VODKA MINI,6,50.0,0.3999999999999999,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+191,970002,BINARY BARREL AMERICAN VODKA,6,750.0,0.19999999999999996,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+192,37631,REVELTON VODKA MINI,6,50.0,0.09999999999999998,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+193,38333,EARL GILES VODKA,12,1000.0,0.06666666666666665,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+194,936677,HANSON OF SONOMA ORIGINAL VODKA,6,750.0,0.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+195,937563,GOOD BOY VODKA,12,750.0,0.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+196,937698,ASPEN VODKA,6,750.0,0.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+197,938030,ST GEORGE ALL PURPOSE VODKA,6,750.0,0.0,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release

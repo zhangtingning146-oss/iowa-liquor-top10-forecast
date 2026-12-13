@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,39422,NEW AMSTERDAM PINK WHITNEY MINI,12,50.0,3.6517474154395986,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+2,76501,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,12,750.0,3.6517474154395986,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+3,39232,NEW AMSTERDAM PINK WHITNEY MINI CLEAR-SHRINK,12,50.0,3.34006371080319,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+4,39492,NEW AMSTERDAM PINK WHITNEY,12,750.0,2.986293103843161,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+5,40053,DEEP EDDY LEMON,12,750.0,2.1608042817263753,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+6,77683,SMIRNOFF KISSED CARAMEL,12,750.0,1.619722471279491,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+7,76843,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,12,750.0,1.4716564369353045,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+8,41692,UV BLUE RASPBERRY,6,1750.0,1.2663512186087185,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+9,39382,NEW AMSTERDAM PINK WHITNEY,24,375.0,0.691959243403474,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+10,77740,SMIRNOFF RASPBERRY,12,750.0,0.29522253832179846,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release

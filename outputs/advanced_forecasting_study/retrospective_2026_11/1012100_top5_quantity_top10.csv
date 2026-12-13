@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,11788,BLACK VELVET,6,1750.0,25285.97429550353,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+2,11774,BLACK VELVET,24,375.0,19297.741924811144,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+3,11776,BLACK VELVET,12,750.0,8865.866432516043,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+4,10805,CROWN ROYAL REGAL APPLE,24,375.0,8133.861377322893,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+5,11773,BLACK VELVET,48,200.0,7652.704631655156,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+6,10807,CROWN ROYAL REGAL APPLE,12,750.0,7282.966516353282,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+7,11297,CROWN ROYAL,12,1000.0,6486.031642946236,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+8,11777,BLACK VELVET,12,1000.0,6239.124727080431,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+9,11296,CROWN ROYAL,12,750.0,5874.722450663502,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release
+10,10550,BLACK VELVET TOASTED CARAMEL,12,750.0,5858.599764737641,predicted_net_bottles,ridge_season75_absolute,top5_quantity,2026-11,retrospective_post_release

@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,36304,HAWKEYE VODKA,24,375.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+2,36904,MCCORMICK 80PRF VODKA PET,24,375.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+3,38088,PLATINUM 7X VODKA,6,1750.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+4,38174,TITOS HANDMADE VODKA,12,375.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+5,38178,TITOS HANDMADE VODKA,6,1750.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+6,38176,TITOS HANDMADE VODKA,12,750.0,3.6067248081624292,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+7,38177,TITOS HANDMADE VODKA,12,1000.0,3.451991213122302,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+8,36903,MCCORMICK 80PRF VODKA,48,200.0,3.3458642053826266,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+9,36308,HAWKEYE VODKA,6,1750.0,2.0847988322546445,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+10,38008,SMIRNOFF 80PRF PET,6,1750.0,0.9635062234714272,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release

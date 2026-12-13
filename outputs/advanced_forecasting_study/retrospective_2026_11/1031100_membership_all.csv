@@ -1,0 +1,198 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,36304,HAWKEYE VODKA,24,375.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+2,36904,MCCORMICK 80PRF VODKA PET,24,375.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+3,38088,PLATINUM 7X VODKA,6,1750.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+4,38174,TITOS HANDMADE VODKA,12,375.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+5,38178,TITOS HANDMADE VODKA,6,1750.0,3.6179472684248224,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+6,38176,TITOS HANDMADE VODKA,12,750.0,3.6067248081624292,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+7,38177,TITOS HANDMADE VODKA,12,1000.0,3.451991213122302,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+8,36903,MCCORMICK 80PRF VODKA,48,200.0,3.3458642053826266,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+9,36308,HAWKEYE VODKA,6,1750.0,2.0847988322546445,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+10,38008,SMIRNOFF 80PRF PET,6,1750.0,0.9635062234714272,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+11,35317,BARTON VODKA,12,1000.0,0.9077520477935108,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+12,36305,HAWKEYE VODKA PET,12,750.0,0.43411865595292704,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+13,37994,SMIRNOFF 80PRF,24,375.0,0.32007290696146773,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+14,36306,HAWKEYE VODKA,12,750.0,-0.6044956461401677,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+15,38179,TITOS HANDMADE VODKA,24,200.0,-1.025570776357273,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+16,936600,KIRKLAND SIGNATURE AMERICAN VODKA,6,1750.0,-1.725070116373002,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+17,34821,SVEDKA 80PRF,6,1750.0,-2.2497615876138246,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+18,36889,BARTON NATURALS VODKA,12,1000.0,-2.5776907267438567,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+19,36302,HAWKEYE VODKA,48,200.0,-3.0063549866445993,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+20,36978,NIKOLAI VODKA,6,1750.0,-3.154271667963873,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+21,33269,FROST TRAIL VODKA,12,375.0,-3.154955228800254,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+22,36985,BLUE OX VODKA,24,375.0,-3.247376479411028,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+23,102149,FROST TRAIL VODKA MINI,12,50.0,-3.3184126185343743,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+24,37067,MR BOSTON VODKA,12,1000.0,-3.5905827773006074,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+25,38185,TITOS HANDMADE VODKA MINI 4 PACK,15,50.0,-3.6153203736856954,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+26,33221,PIONEERING THE SPIRIT OF IOWA 1847 VODKA,6,750.0,-3.6202656840602554,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+27,37997,SMIRNOFF 80PRF,12,1000.0,-3.6202656840602554,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+28,35316,BARTON VODKA,12,750.0,-3.6337051143121384,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+29,37258,GOTCHA VODKA,12,1000.0,-3.6471016492519737,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+30,37996,SMIRNOFF 80PRF,12,750.0,-3.660699230097443,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+31,35314,BARTON VODKA,24,375.0,-3.675816487298969,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+32,35947,FLEISCHMANNS 80PRF VODKA,12,1000.0,-3.6974528919722474,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+33,36900,BARTON NATURALS VODKA,6,1750.0,-3.6974528919722474,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+34,101873,FRIS VARIETY MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+35,102747,TITOS HANDMADE VODKA,12,100.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+36,102754,SVEDKA VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+37,103157,CALIBER VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+38,33642,PINNACLE WHIPPED MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+39,33647,PINNACLE ORIGINAL MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+40,34546,PEARL,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+41,34578,PINNACLE,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+42,34579,PINNACLE,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+43,34819,SVEDKA 80PRF,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+44,34820,SVEDKA 80PRF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+45,35313,BARTON VODKA,48,200.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+46,35315,BARTON VODKA PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+47,35318,BARTON VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+48,35356,BLUE ICE AMERICAN POTATO VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+49,35416,BURNETTS VODKA 80PRF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+50,35418,BURNETTS VODKA 80PRF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+51,35435,SVEDKA 80PRF PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+52,35776,BARTON VODKA MINI,10,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+53,35913,FIVE O'CLOCK VODKA,48,200.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+54,35914,FIVE O'CLOCK VODKA,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+55,35916,FIVE O'CLOCK VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+56,35917,FIVE O'CLOCK VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+57,35918,FIVE O'CLOCK VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+58,35926,FIVE O'CLOCK VODKA PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+59,35944,FLEISCHMANNS 80PRF VODKA,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+60,35946,FLEISCHMANNS 80PRF VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+61,35948,FLEISCHMANNS 80PRF VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+62,36122,DEEP EDDY 80PRF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+63,36124,DEEP EDDY 80PRF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+64,36188,GORDONS 80PRF VODKA PET,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+65,36301,HAWKEYE VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+66,36307,HAWKEYE VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+67,36447,INGENIOZ,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+68,36482,SVEDKA 80PRF,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+69,36558,KARKOV VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+70,36648,CALIBER VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+71,36650,CALIBER VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+72,36667,KORSKI VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+73,36668,KORSKI VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+74,36872,BLUE OX VODKA MINI,1,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+75,36873,BLUE OX VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+76,36874,BLUE OX VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+77,36875,BLUE OX VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+78,36878,FOUNDRY VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+79,36886,MCCORMICK 80PRF VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+80,36887,MCCORMICK 80PRF VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+81,36901,MCCORMICK 80PRF VODKA MINI,6,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+82,36908,MCCORMICK 80PRF VODKA PET,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+83,36965,NEW AMSTERDAM 80PRF MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+84,36966,NEW AMSTERDAM 80PRF,48,100.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+85,36967,NEW AMSTERDAM 80PRF,24,200.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+86,36968,NEW AMSTERDAM 80PRF,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+87,36969,NEW AMSTERDAM 80PRF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+88,36970,NEW AMSTERDAM 80PRF,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+89,36971,NEW AMSTERDAM 80PRF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+90,36974,NIKOLAI VODKA,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+91,36976,NIKOLAI VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+92,36989,BLUE OX VODKA PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+93,37020,NORTH FORTY VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+94,37040,OCEAN ORGANIC VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+95,37068,MR BOSTON VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+96,37095,BUTCHERS BLOCK VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+97,37125,BAGGER VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+98,37233,NEW AMSTERDAM PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+99,37257,GOTCHA VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+100,37259,GOTCHA VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+101,37336,UV VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+102,37338,UV VODKA PET,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+103,37347,PHILLIPS VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+104,37348,PHILLIPS VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+105,37356,PHILLIPS VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+106,37417,POPOV 80PRF,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+107,37418,POPOV 80PRF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+108,37426,POPOV 80PRF PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+109,37465,MULLETS,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+110,37483,NEW AMSTERDAM MINI SHRINK WRAP,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+111,37495,BARTON NATURALS VODKA,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+112,37500,FRIS DANISH VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+113,37523,PRAIRIE ORGANIC VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+114,37630,REVELTON VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+115,37631,REVELTON VODKA MINI,6,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+116,37642,RIVER PILOT VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+117,37663,ROW VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+118,37665,ROW VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+119,37701,BLUE OX VODKA,48,200.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+120,37712,MEILI VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+121,37737,JR (JUDGE RICHARD) SMALL BATCH AMERICAN VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+122,37768,BLUE ICE AMERICAN DOUBLE ESPRESSO VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+123,37819,HIGH GROUND ESTATE VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+124,37867,173 CRAFT DISTILLERY PREMIUM VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+125,37868,FROST TRAIL VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+126,37871,CENTURY FARMS VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+127,37880,SEAGRAMS EXTRA SMOOTH VODKA,24,200.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+128,37881,SEAGRAMS EXTRA SMOOTH VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+129,37886,SEAGRAMS EXTRA SMOOTH VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+130,37889,SEAGRAMS EXTRA SMOOTH VODKA,12,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+131,37890,SEAGRAMS EXTRA SMOOTH VODKA PET,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+132,37900,AMERICAN PREMIUM VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+133,37905,HOUSE VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+134,37934,SKOL VODKA,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+135,37935,SKOL VODKA PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+136,37936,SKOL VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+137,37937,SKOL VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+138,37938,SKOL VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+139,37952,IOWA STATE 1858 VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+140,37959,SWARM VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+141,37982,SKYY VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+142,37984,SKYY VODKA,12,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+143,37986,SKYY VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+144,37987,SKYY VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+145,37988,SKYY VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+146,37991,SMIRNOFF 80PRF MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+147,37993,SMIRNOFF 80PRF,48,200.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+148,37998,SMIRNOFF 80PRF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+149,38006,SMIRNOFF 80PRF PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+150,38046,ZONE VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+151,38056,SWELL VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+152,38058,SWELL VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+153,38086,PLATINUM 7X VODKA PET,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+154,38089,PLATINUM 7X VODKA,48,100.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+155,38091,PLATINUM 10X VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+156,38102,PLATINUM 7X VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+157,38169,360 VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+158,38194,TITOS HANDMADE VODKA MINI,5,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+159,38283,FANCY CREEK VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+160,38331,AMERICAN PREMIUM VODKA,6,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+161,38333,EARL GILES VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+162,38449,TITOS HANDMADE VODKA,1,100.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+163,38457,GRAY WHALE VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+164,38516,WHEATLEY VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+165,38519,WHEATLEY VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+166,38520,WHEATLEY VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+167,38530,WHEATLEY VODKA MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+168,38540,WEBER RANCH VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+169,38549,TRUMP VODKA THE GREAT AMERICAN SPIRIT,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+170,38649,MASTER DISTILLERS VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+171,38738,FRIS VODKA 100PF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+172,39168,CENTURY FARMS SWEET TEA VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+173,39466,NEW AMSTERDAM 100PRF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+174,39555,DEEP EDDY LEMON MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+175,39666,POPOV VODKA 100PF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+176,39866,SMIRNOFF 100PRF,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+177,39868,SMIRNOFF 100PRF,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+178,41060,BURNETTS PINK LEMONADE VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+179,41226,BURNETTS STRAWBERRY VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+180,72116,POPOV VODKA 100PF,24,375.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+181,78292,SMIRNOFF PEACH LEMONADE MINI,12,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+182,78293,SMIRNOFF PEACH LEMONADE,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+183,933217,PEOPLE FOR PETS VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+184,936261,HANGAR ONE STRAIGHT VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+185,936677,HANSON OF SONOMA ORIGINAL VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+186,936928,SOOH CONCIERE VODKA,12,1000.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+187,937502,SOOH AMERICAN HARVEST ORGANIC RED VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+188,937563,GOOD BOY VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+189,937631,REVELTON VODKA MINI,6,50.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+190,937698,ASPEN VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+191,938030,ST GEORGE ALL PURPOSE VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+192,938148,TLC (TASTES LIKE CHICKEN) VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+193,938149,TLC (TASTES LIKE CHICKEN) VODKA,6,1750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+194,938201,SOOH TYCOGA VODKA,12,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+195,938509,WESTERN SON VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+196,939029,SOOH HIGH ROCK VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release
+197,970002,BINARY BARREL AMERICAN VODKA,6,750.0,-3.7190748310707527,relative_rank_score,rank_binary,membership,2026-11,retrospective_post_release

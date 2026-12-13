@@ -1,0 +1,6 @@
+code,source_rows,source_first,source_last,panel_source,local_path,sha256,labelled_rows,no_order_label_rows,observed_net_zero,negative_label_rows,november_candidate_rows
+1022200,14938193,2021-01-04,2026-10-30,cross_category_study/panel_1022200.parquet,data\processed\advanced_forecasting_study\panel_1022200.parquet,9eb6834eeea08be6b21993ebfbf96ea24651458739ca4171e0cfa4550568841c,19265,5395,2,3,385
+1031100,14938193,2021-01-04,2026-10-30,cross_category_study/panel_1031100.parquet,data\processed\advanced_forecasting_study\panel_1031100.parquet,23d05c95d27eec15d652225e9618b65306c97bb16cc50d52d580d6beff2a059b,10477,1345,0,0,197
+1031200,14938193,2021-01-04,2026-10-30,cross_category_study/panel_1031200.parquet,data\processed\advanced_forecasting_study\panel_1031200.parquet,fd42006e06b6698c7736b1daac6f94d0983071852a4cff7011b3d4e5545b1115,11903,1683,0,0,235
+1011200,14938193,2021-01-04,2026-10-30,cross_category_study/panel_1011200.parquet,data\processed\advanced_forecasting_study\panel_1011200.parquet,3dc1d0b85f52099514c9cf450b556e9e696b025271dafd840429ecb3e9727e20,18345,5820,5,4,413
+1012100,14938193,2021-01-04,2026-10-30,cross_category_study/panel_1012100.parquet,data\processed\advanced_forecasting_study\panel_1012100.parquet,3991409a600170ba70b9376daf3b4de3712123c215f9a5ae88e7b657b2644c51,6756,832,0,0,135

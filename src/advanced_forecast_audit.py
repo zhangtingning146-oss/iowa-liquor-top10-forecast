@@ -70,6 +70,7 @@ def run():
     save("new_feature_value_audit",features)
     save("panel_provenance",audits)
     save("candidate_coverage",pd.concat(coverage,ignore_index=True))
+    save("same_spec_price_audit",pd.concat([pd.read_csv(OUT/f"price_audit_{c}.csv",dtype={"code":str}) for c in sorted(CODES)],ignore_index=True))
     rows=pd.concat([pd.read_csv(OUT/f"monthly_{tag}{c}.csv",dtype={"code":str}) for c in CODES
                     for tag in ("","extra_","prior_baselines_")],ignore_index=True)
     timed=rows[rows["last"].notna()]

@@ -1,0 +1,386 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,88296,PATRON SILVER,12,750.0,7397.777272317313,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+2,87402,JOSE CUERVO ESPECIAL SILVER,48,200.0,3408.058152511909,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+3,89155,DON JULIO REPOSADO,12,375.0,2941.178964930635,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+4,89154,DON JULIO REPOSADO,6,750.0,2887.1912059774622,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+5,89120,CAZADORES REPOSADO,24,375.0,2715.917520946306,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+6,88294,PATRON SILVER,12,375.0,2644.6593912124968,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+7,87485,DON JULIO BLANCO,6,750.0,2570.3362409967276,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+8,87619,ESPOLON BLANCO,12,750.0,2387.7973647657013,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+9,88371,TEREMANA BLANCO TEQUILA,6,750.0,2385.1579595146745,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+10,89121,CAZADORES REPOSADO,12,750.0,2295.283145021179,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+11,88548,HORNITOS PLATA,12,750.0,1566.0103821196237,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+12,988063,MEMBERS MARK SILVER TEQUILA,6,1750.0,1502.41954709079,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+13,87280,CASAMIGOS BLANCO,6,750.0,1480.9060666597832,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+14,88018,LUNAZUL BLANCO,12,750.0,1423.1707654938007,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+15,89286,ESPOLON REPOSADO,12,750.0,1414.7439156710964,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+16,87103,ASTRAL BLANCO TEQUILA,6,750.0,1405.9280061005718,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+17,87510,1800 SILVER,12,750.0,1392.7360039784546,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+18,87647,EXOTICO BLANCO,12,1000.0,1385.7887152782712,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+19,85788,LALO TEQUILA BLANCO,6,750.0,1352.576601238175,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+20,88459,ESPOLON REPOSADO,12,375.0,1319.7568910284551,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+21,88186,OLMECA ALTOS PLATA,6,750.0,1310.1966372876702,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+22,88369,TEREMANA REPOSADO TEQUILA,12,375.0,1309.6322746641508,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+23,87380,CORAZON DE AGAVE BLANCO,6,750.0,1300.0339955213824,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+24,88372,TEREMANA REPOSADO TEQUILA,6,750.0,1288.644007284206,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+25,87401,JOSE CUERVO ESPECIAL SILVER MINI,12,50.0,1234.792839845865,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+26,88354,TEREMANA BLANCO TEQUILA,12,375.0,1193.2838520467396,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+27,87484,DON JULIO BLANCO,12,375.0,1157.4375226537516,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+28,87509,1800 SILVER,12,375.0,1018.4664493166536,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+29,89468,LUNAZUL REPOSADO,12,750.0,1000.1707285549026,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+30,88731,LUNAZUL REPOSADO,12,375.0,971.6042700430701,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+31,89177,CASAMIGOS REPOSADO,6,750.0,936.4819459646969,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+32,89836,HORNITOS REPOSADO,12,750.0,918.8367842446353,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+33,87306,CAZADORES BLANCO,12,750.0,852.4617388366271,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+34,87507,1800 SILVER,24,200.0,850.9316885539081,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+35,88290,PATRON SILVER,12,200.0,847.7004395311706,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+36,89175,DON JULIO ANEJO,6,750.0,825.7243010199838,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+37,89174,DON JULIO ANEJO,12,375.0,790.2640252763663,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+38,89200,DON JULIO 70TH ANNIVERSARY,6,750.0,733.7723545754479,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+39,89584,MILAGRO REPOSADO,12,375.0,716.7542760484292,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+40,89242,CORRALEJO REPOSADO,6,750.0,714.3552289779703,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+41,87511,1800 SILVER,6,1000.0,678.788755925359,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+42,88116,MILAGRO SILVER,6,750.0,662.6102474513731,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+43,87586,EL JIMADOR SILVER,12,750.0,655.8995807336637,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+44,87304,CAZADORES BLANCO,24,375.0,655.3657777185924,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+45,84946,MILAGRO REPOSADO,24,200.0,641.2217938545762,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+46,89610,OLMECA ALTOS REPOSADO,6,750.0,630.6467946852008,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+47,89206,1800 REPOSADO,12,750.0,593.8901249327785,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+48,88095,MI CAMPO BLANCO,12,750.0,541.7072748475402,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+49,64933,1800 COCONUT,12,750.0,513.3699192653781,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+50,87615,ESPOLON BLANCO,12,375.0,513.1714717767024,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+51,89626,PATRON REPOSADO,12,750.0,497.95089654321004,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+52,89624,PATRON REPOSADO,12,375.0,497.7021324829958,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+53,89838,HORNITOS REPOSADO,6,1750.0,492.0303107865585,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+54,88355,TEREMANA BLANCO TEQUILA,6,1000.0,468.9011523503867,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+55,89583,MILAGRO REPOSADO,6,750.0,464.1112116141496,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+56,88285,PATRON SILVER 100ML,12,100.0,457.70920979439,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+57,88547,HORNITOS PLATA,12,1000.0,452.10091160322895,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+58,89837,HORNITOS GOLD,12,1000.0,445.1800391539702,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+59,87643,FAMILIA CAMARENA SILVER,12,750.0,410.0915474883123,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+60,89207,1800 REPOSADO,6,1000.0,398.9401008425259,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+61,90138,ESPOLON REPOSADO,12,200.0,394.4422000243335,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+62,87143,ASTRAL REPOSADO,6,750.0,388.97032176630694,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+63,89627,PATRON REPOSADO 200ML,12,200.0,341.3559274163691,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+64,88036,MARGARITAVILLE SILVER TEQUILA,12,750.0,340.7248711685885,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+65,984700,MEMBERS MARK TEQUILA ANEJO,12,1000.0,306.694859839287,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+66,87282,CASAMIGOS BLANCO,12,375.0,301.22317692629537,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+67,87596,EL MAYOR BLANCO,6,750.0,295.06254224812255,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+68,88533,MI CAMPO REPOSADO,12,750.0,292.64339288383,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+69,87513,1800 SILVER,6,1750.0,278.52587223755495,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+70,89153,DON JULIO REPOSADO MINI,6,50.0,268.06278698363894,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+71,87482,DON JULIO BLANCO MINI,6,50.0,260.9000991489529,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+72,89235,CORAZON DE AGAVE REPOSADO,6,750.0,260.8965550596848,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+73,985532,KIRKLAND SIGNATURE BLANCO TEQUILA,6,1750.0,256.4087478137057,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+74,89203,1800 TEQUILA REPOSADO,24,200.0,251.41548951034633,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+75,89204,1800 TEQUILA REPOSADO,12,375.0,240.26745746882625,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+76,87622,ESPOLON BLANCO,6,1000.0,238.6281515387643,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+77,89278,EL JIMADOR REPOSADO,12,750.0,228.1181721063195,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+78,89445,EXOTICO REPOSADO,12,1000.0,221.9496191097056,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+79,89182,EL MAYOR REPOSADO,6,750.0,221.67202453354687,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+80,89644,PATRON ANEJO,12,375.0,208.7124810261002,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+81,84520,PATRON SILVER MINI,6,50.0,208.14559326648555,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+82,88741,CLASE AZUL REPOSADO,6,750.0,205.8320543261885,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+83,88375,TEREMANA REPOSADO TEQUILA,6,1000.0,204.80962816388276,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+84,89256,GRAN CENTENARIO REPOSADO,12,750.0,201.79315236693284,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+85,87416,JOSE CUERVO TRADICIONAL BLANCO,12,750.0,201.01509973888304,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+86,88922,1800 CRISTALINO,6,750.0,195.70279226742892,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+87,89646,PATRON ANEJO,12,750.0,190.81605134207825,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+88,89961,TEQUILA OCHO REPOSADO,6,750.0,190.34491293682674,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+89,88024,LUNAZUL BLANCO,12,375.0,189.53301324086294,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+90,86239,LA GRITONA REPOSADO TEQUILA,12,750.0,187.26631216554682,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+91,88633,TEQUILA OCHO PLATA,6,750.0,183.74247083558572,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+92,87250,CABO WABO BLANCO,6,750.0,183.03311913391212,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+93,88298,PATRON SILVER,3,1750.0,181.81386040917639,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+94,84948,MILAGRO SILVER,24,200.0,178.332770401561,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+95,90139,ESPOLON BLANCO,12,200.0,174.13212470815853,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+96,87369,CODIGO 1530 TEQUILA BLANCO,6,750.0,173.04717368525175,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+97,89533,FAMILIA CAMARENA REPOSADO,12,750.0,169.1754324921647,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+98,89215,JOSE CUERVO TRADICIONAL REPOSADO,12,750.0,167.23066494406706,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+99,89208,1800 REPOSADO,6,1750.0,165.43751830556198,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+100,87283,CASAMIGOS BLANCO,6,1000.0,165.35441570359663,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+101,985534,KIRKLAND SIGNATURE REPOSADO TEQUILA,12,1000.0,163.20930868550585,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+102,88546,HORNITOS PLATA,6,1750.0,161.8789919005012,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+103,87385,CORRALEJO SILVER,6,750.0,161.65390865272326,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+104,88540,HORNITOS LIME SHOT,12,750.0,159.15057526673377,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+105,88606,CAZADORES REPOSADO MINI,10,50.0,157.77904755007808,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+106,85319,LALO TEQUILA BLANCO,12,375.0,156.25943534748092,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+107,87725,GRAN CORAMINO REPOSADO CRISTALINO,6,750.0,154.10959695644542,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+108,89642,PATRON ANEJO 200ML,12,200.0,153.8177143146014,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+109,82497,ASTRAL REPOSADO,12,375.0,150.19692122225018,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+110,89139,CABO WABO REPOSADO,6,750.0,150.15244355334124,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+111,89339,HERRADURA REPOSADO,6,750.0,148.5421489793609,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+112,88114,MILAGRO SILVER,12,375.0,148.2185336598298,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+113,88102,MONTE ALBAN SILVER,12,1000.0,142.80260648664097,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+114,89099,CAZADORES ANEJO,6,750.0,136.84604145800478,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+115,88241,PATRON REPOSADO 100ML,12,100.0,132.67821753547264,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+116,87646,EXOTICO BLANCO,12,750.0,131.38424543527265,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+117,89496,MARGARITAVILLE GOLD TEQUILA,12,750.0,125.90972825237165,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+118,89164,DON JULIO 1942,6,750.0,124.73904545963606,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+119,89617,SAUZA CIEN ANOS REPOSADO,12,750.0,123.40071478130736,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+120,89234,CORAZON ANEJO,6,750.0,117.35434830370895,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+121,982701,MEMBERS MARK REPOSADO TEQUILA,12,1000.0,116.84130721781725,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+122,89501,MARGARITAVILLE GOLD TEQUILA,48,100.0,114.8649819585221,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+123,88549,HORNITOS PLATA,12,375.0,114.26650961527048,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+124,89488,MAESTRO DOBEL DIAMANTE TEQUILA,6,750.0,113.91091090623368,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+125,84666,ESPOLON ANEJO,12,375.0,113.09472062761847,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+126,87782,GHOST TEQUILA BLANCO,6,750.0,112.76171870548899,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+127,87849,HERRADURA SLIVER,6,750.0,111.83915103997916,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+128,984679,HA TEQUILA OCHO REPOSADO BARREL PROOF,6,750.0,110.6619944235639,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+129,87194,818 BLANCO TEQUILA,6,750.0,106.18965847091852,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+130,69888,MARGARITAVILLE SILVER TEQUILA,48,100.0,105.93219394561243,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+131,88189,OLMECA ALTOS PLATA,12,375.0,105.70499815924342,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+132,87150,AVION SILVER,6,750.0,101.7075067359234,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+133,987407,JOSE CUERVO ESPECIAL SILVER FLASK,48,100.0,101.01646850878191,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+134,88980,ESPOLON REPOSADO,6,1750.0,96.71215986954513,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+135,89781,SAUZA GOLD MINI,12,50.0,94.45723477887157,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+136,89268,EL JIMADOR REPOSADO,6,1750.0,94.4485336934357,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+137,85461,EL TEQUILENO REPOSADO TEQUILA,12,750.0,91.29946424637723,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+138,82495,ASTRAL BLANCO,12,375.0,88.88913121909766,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+139,100104,HERRADURA ULTRA ANEJO,6,750.0,87.2062993886496,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+140,84934,MI CAMPO BLANCO,3,1750.0,86.31949156706102,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+141,89841,HORNITOS ANEJO,12,750.0,86.14424003578739,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+142,88205,HORNITOS CRISTALINO,12,750.0,84.8294217749492,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+143,89292,GRAN CENTENARIO ANEJO,6,750.0,83.71042833860031,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+144,85524,EL TEQUILENO BLANCO TEQUILA,12,750.0,83.63718954498938,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+145,84826,TEREMANA ANEJO TEQUILA,12,375.0,80.42846533966082,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+146,89519,ESPOLON ANEJO,6,750.0,79.87918358486482,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+147,88543,SAUZA CIEN ANOS PLATA,12,750.0,79.42715179488721,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+148,987416,JOSE CUERVO TRADICIONAL SILVER,12,750.0,78.25736732645387,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+149,89535,FAMILIA CAMARENA REPOSADO,12,1000.0,75.28609235521753,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+150,88803,CASAMIGOS REPOSADO,6,1000.0,75.1691126176184,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+151,88267,MILAGRO ANEJO,12,375.0,71.59110125998961,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+152,89319,ESPOLON REPOSADO,6,1000.0,67.04469317458097,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+153,88833,CASAMIGOS ANEJO,6,750.0,66.81501531406659,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+154,88830,CASAMIGOS REPOSADO,12,375.0,65.1971770774278,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+155,84627,DON JULIO 70TH ANNIVERSARY,12,375.0,62.451531503899105,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+156,85088,PATRON CRISTALINO,6,750.0,61.512051063647334,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+157,89443,EXOTICO REPOSADO,12,750.0,60.99380910962864,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+158,89158,DON JULIO REPOSADO,3,1750.0,60.96599808005334,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+159,87309,CAZADORES BLANCO MINI,10,50.0,60.76174431708819,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+160,87270,CASA NOBLE REPOSADO,6,750.0,60.41640440845816,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+161,67032,TANTEO JALAPENO TEQUILA,6,750.0,60.01406515341111,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+162,89178,EL MAYOR ANEJO,6,750.0,59.445322173860745,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+163,78401,HORNITOS PINEAPPLE,12,750.0,58.20695067064918,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+164,88819,OLMECA ALTOS ANEJO,6,750.0,58.15100029087995,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+165,86069,G4 BLANCO,6,750.0,57.7733492666799,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+166,86135,G4 REPOSADO,6,750.0,57.479375833818835,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+167,989123,CAZADORES REPOSADO,6,1750.0,56.73444354129393,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+168,85174,GRAN CORAMINO REPOSADO TEQUILA,6,750.0,56.62435179205198,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+169,87508,1800 SILVER MINI,6,50.0,56.533924768318684,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+170,89249,CORRALEJO REPOSADO,6,1750.0,56.276791286045125,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+171,87623,ESPOLON BLANCO,6,1750.0,56.15209238119695,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+172,89475,LUNAZUL TEQUILA ANEJO,6,750.0,55.125302240231775,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+173,85289,DON JULIO BLANCO,6,1000.0,53.90211354805837,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+174,87281,CASAMIGOS BLANCO MINI,5,50.0,51.73784081773647,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+175,89230,1800 ANEJO,6,750.0,51.71005768593676,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+176,87499,DULCE VIDA BLANCO,12,750.0,49.35132505840454,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+177,86139,TEREMANA ANEJO TEQUILA,6,750.0,47.67681939065548,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+178,988687,PATRON REPOSADO BARREL SELECT,12,750.0,43.58169140174553,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+179,87142,ASTRAL ANEJO TEQUILA,6,750.0,42.933797076517976,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+180,984953,MEMBERS MARK TEQUILA REPOSADO,12,750.0,41.854580484058175,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+181,84935,MI CAMPO REPOSADO,3,1750.0,40.58738273408173,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+182,88427,DELEON REPOSADO,12,750.0,39.7007030373442,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+183,87152,AVION SILVER,12,375.0,38.63422851385337,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+184,87563,DELEON PLATINUM,12,750.0,38.577680973248675,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+185,87266,CASA NOBLE CRYSTAL,6,750.0,37.69544755205584,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+186,88310,PELIGROSO SILVER TEQUILA,6,750.0,37.36677669192389,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+187,89834,HORNITOS REPOSADO,12,375.0,35.193314530702594,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+188,990000,PATRON REPOSADO BARREL SELECT LONGHORN,12,750.0,35.03476832553005,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+189,987360,HA CLASE AZUL PLATA,6,750.0,33.156939441416625,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+190,88188,OLMECA ALTOS PLATA,6,1750.0,30.900835776122108,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+191,87027,ADICTIVO REPOSADO,6,750.0,29.804962769831548,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+192,89502,MARGARITAVILLE GOLD TEQUILA MINI,10,50.0,28.99224563982449,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+193,84502,DOS HOMBRES BLANCO TEQUILA,6,750.0,28.282172860727712,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+194,84662,HORNITOS ANEJO RESERVE,12,750.0,28.281443009229577,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+195,89846,TRES GENERACIONES ANEJO,6,750.0,27.968718281684176,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+196,89136,CABO WABO ANEJO,6,750.0,27.857836873377636,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+197,89580,MILAGRO ANEJO,6,750.0,23.44916242985562,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+198,87832,JOSE CUERVO TRADICIONAL CRISTALINO,6,750.0,23.001951626988614,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+199,89329,HERRADURA ANJEO,6,750.0,21.539981325592464,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+200,89233,CORRALEJO ANEJO,6,750.0,21.460182794223783,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+201,85545,PATRON EL ALTO,6,750.0,20.408570172925863,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+202,88303,PARTIDA BLANCO TEQUILA,6,750.0,19.41841333054481,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+203,987506,GRAN CENTENARIO PLATA TEQUILA,12,750.0,19.394760156481567,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+204,989235,CORAZON REPOSADO BUY THE BARREL,6,750.0,19.050251013738347,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+205,990001,PATRON REPOSADO BARREL SELECT TOP GOLF,12,750.0,18.394447318983822,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+206,88841,HORNITOS BLACK BARREL,12,750.0,17.00144930273231,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+207,64955,DULCE VIDA PINEAPPLE JALAPENO,12,750.0,15.915205638213223,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+208,989960,TEQUILA OCHO ANEJO,6,750.0,15.420669890329975,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+209,67174,TANTEO HABANERO TEQUILA,6,750.0,13.96560737031632,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+210,84518,PATRON ANEJO MINI,6,50.0,13.613088665794464,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+211,85220,PANTALONES TEQUILA BLANCO,6,750.0,13.081793498705622,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+212,90062,SIETE LEGUAS BLANCO TEQUILA,6,700.0,12.990302301921702,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+213,87747,TEREMANA BLANCO TEQUILA,6,1750.0,12.488871640682248,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+214,87665,DON FULANO BLANCO,6,750.0,12.151200541284709,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+215,964931,1800 COCONUT,24,200.0,12.048770369034003,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+216,90071,SIETE LEGUAS REPOSADO TEQUILA,6,700.0,11.507282249062996,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+217,88652,CODIGO 1530 TEQUILA REPOSADO,6,750.0,11.308887714750625,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+218,88566,TRES GENERACIONES PLATA,6,750.0,11.16173369001757,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+219,88570,TRES GENERACIONES REPOSADO,6,750.0,10.82513045172135,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+220,88207,DON FULANO REPOSADO,6,750.0,10.264846791012303,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+221,89621,OLMECA ALTOS REPOSADO,6,1750.0,9.669084428067436,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+222,89692,PARTIDA REPOSADA TEQUILA,6,750.0,8.273421005761634,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+223,89585,MILAGRO REPOSADO,6,1750.0,7.8841777299406886,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+224,987779,HA CLASE AZUL GOLD TEQUILA,3,750.0,7.552120678307972,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+225,88263,GRAN CAVA DE ORO EXTRA ANEJO,6,750.0,7.5064738851262405,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+226,89172,DON JULIO ANEJO MINI,6,50.0,6.749657289395827,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+227,84519,PATRON REPOSADO MINI,6,50.0,6.663891764347966,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+228,89343,HUSSONGS REPOSADO,6,750.0,6.575535128739887,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+229,88470,EL MAYOR CRISTALINO,6,750.0,6.355196878000868,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+230,87025,ADICTIVO PLATA,6,750.0,4.673731379190997,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+231,87181,818 REPOSADO TEQUILA,6,750.0,3.2128705211604256,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+232,88824,EL MAYOR REPOSADO,12,375.0,3.0332487666004226,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+233,988780,TRES AGAVE TEQUILA BLANCO,6,750.0,2.592700412753743,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+234,985098,KIRKLAND SIGNATURE CRISTALINO,12,1000.0,2.120522380587829,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+235,87612,MIJENTA BLANCO,6,750.0,1.816849581891745,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+236,87033,ADICTIVO ANEJO TEQUILA,6,750.0,-0.5728150234929785,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+237,85960,EL TEQUILENO PLATINUM,6,750.0,-1.1847004578378915,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+238,85046,DON JULIO 1942,12,375.0,-1.1869657118708687,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+239,85849,UNA FAMILIA TEQUILA BLANCO,6,750.0,-1.5711682076947113,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+240,88829,CASAMIGOS REPOSADO MINI,5,50.0,-2.283490605508007,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+241,88255,OLMECA ALTOS REPOSADO,12,375.0,-2.317007549761854,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+242,87724,GRAN CORAMINO ANEJO,3,750.0,-3.5070798526885483,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+243,85733,PATRON EL CIELO,6,700.0,-4.028938197953323,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+244,85578,CASA AZUL ORGANIC TEQUILA REPOSADO,6,750.0,-5.334010391413756,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+245,85583,CASA AZUL ORGANIC TEQUILA BLANCO,6,750.0,-5.5452074321488,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+246,85850,UNA FAMILIA TEQUILA REPOSADO,6,750.0,-5.56324511853785,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+247,88363,CINCORO REPOSADO TEQUILA,6,750.0,-5.5999055372581665,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+248,85219,PANTALONES TEQUILA REPOSADO,6,750.0,-5.693913464024206,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+249,89274,EL JIMADOR ANEJO,6,750.0,-5.967973801710627,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+250,88598,VOLCAN BLANCO UPGRADE,6,750.0,-6.013923069303985,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+251,88172,SANTO TEQUILA REPOSADO,6,750.0,-6.690328773205181,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+252,986143,TEQUILA TAPATIO REPOSADO,12,750.0,-7.1652835364859015,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+253,87370,CODIGO 1530 TEQUILA ROSA BLANCO,6,750.0,-7.64850908992986,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+254,78541,TEQUILA TRAVESURAS WATERMELON & SPEARMINT,6,750.0,-8.397233361402584,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+255,89674,PELIGROSO REPOSADO TEQUILA,6,750.0,-8.724590847490276,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+256,87745,TEREMANA REPOSADO TEQUILA,6,1750.0,-9.129149912509433,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+257,87904,GRAN CENTENARIO REPOSADO,12,375.0,-10.525033042751318,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+258,89030,AVION REPOSADO,6,750.0,-10.693496052313264,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+259,90049,SIETE LEGUAS ANEJO TEQUILA,6,700.0,-10.881796773104952,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+260,89515,CASA MAESTRI REPOSADO,6,750.0,-11.566509935313604,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+261,87483,DON JULIO BLANCO,3,1750.0,-12.502202666778373,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+262,85059,VOLCAN REPOSADO UPGRADE,6,750.0,-12.694727831694706,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+263,985222,ADICTIVO ANEJO BLUE LABEL CERAMIC,6,750.0,-12.995112756803621,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+264,88920,CLASE AZUL REPOSADO,6,375.0,-13.082313671341467,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+265,88484,CODIGO 1530 TEQUILA ANEJO,6,750.0,-14.28599904477477,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+266,985510,TIERRA SAGRADA PLATA TEQUILA,6,750.0,-14.626087396633864,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+267,985057,HA CLASE AZUL MEZCAL SAN LUIS POTOSI,3,750.0,-14.793881386092721,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+268,985511,TIERRA SAGRADA REPOSADO TEQUILA,6,750.0,-14.931256209131675,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+269,985512,TIERRA SAGRADA ANEJO TEQUILA,6,750.0,-15.236425021629543,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+270,87595,EL MAYOR BLANCO,12,375.0,-16.586487747660158,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+271,988522,LIBELULA TEQUILA,12,750.0,-16.620493554741472,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+272,88118,MILAGRO SILVER,6,1750.0,-16.77802559247624,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+273,85851,UNA FAMILIA TEQUILA ANEJO,6,750.0,-16.79852401249167,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+274,88596,SPARKLE DONKEY SILVER TEQUILA,6,750.0,-17.162783165094822,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+275,986140,TEQUILA TAPATIO ANEJO,12,750.0,-17.706951821085283,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+276,87710,EL TEQUILENO REPOSADO GRAN RESERVA,6,750.0,-17.81599165007134,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+277,90016,FLECHA AZUL BLANCO,6,750.0,-17.864804019297083,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+278,986141,TEQUILA TAPATIO BLANCO,12,750.0,-18.012120633583095,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+279,87708,BOSSCAL JOVEN MEZCAL,6,750.0,-18.07502730644211,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+280,89640,GRAN PATRON PIEDRA,4,750.0,-18.54844512790413,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+281,987930,HA CASA NOBLE MARQUES DE CASA NOBLE ANEJO TEQUILA,3,750.0,-18.858963673258188,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+282,88389,CAMPO BRAVO TEQUILA PLATA,6,1000.0,-19.29293664565921,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+283,987759,HA CLASE AZUL MEZCAL JOVEN GUERRERO,3,750.0,-19.394295175081027,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+284,90042,GRAN CENTENARIO CRISTALINO,6,750.0,-19.73749640589085,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+285,89173,DON JULIO ANEJO,3,1750.0,-20.49693606749952,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+286,87969,TEQUILA KOMOS ANEJO CRISTALINO,6,750.0,-20.53090553045365,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+287,85425,CASAMIGOS CRISTALINO,6,750.0,-20.7770710690084,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+288,85438,CAZCANES BLANCO TEQUILA NO. 7,6,750.0,-20.82664268438907,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+289,88551,HORNITOS BLANCO MINI,10,50.0,-21.0689767284656,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+290,88709,TEARS OF LLORONA,6,1000.0,-21.2371508992141,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+291,88206,DON FULANO ANEJO,6,750.0,-21.26522497878119,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+292,901230,TRES AGAVES REPOSADO,6,750.0,-21.72530595961979,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+293,89665,HUSSONGS PLATINUM ANEJO,6,750.0,-21.7610374650547,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+294,78542,TEQUILA TRAVESURAS SPICY MANGO,6,750.0,-22.284399850766988,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+295,88530,CASAMIGOS REPOSADO,3,1750.0,-22.51612314197297,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+296,988261,GRAN CAVA DE ORO  ANEJO,6,750.0,-22.613061683304352,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+297,88413,CAMPO BRAVO PLATA TEQUILA,12,750.0,-22.787876228541734,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+298,88191,SIEMPRE ANEJO,6,750.0,-22.930691517704986,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+299,985363,MANDALA REPOSADO CERAMIC,4,1000.0,-23.20755221674574,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+300,988740,HA CLASE AZUL ULTRA,6,750.0,-23.757150614490683,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+301,985007,MANDALA ANEJO CERAMIC,4,1000.0,-24.057707460427594,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+302,984956,MANDALA BLANCO CERAMIC,4,1000.0,-24.49154215139896,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+303,88458,SANTO FINO BLANCO TEQUILA,6,750.0,-24.63283564180682,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+304,985438,CAZCANES BLANCO TEQUILA NO. 7,6,750.0,-24.71263618081582,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+305,987029,ADICTIVO EXTRA ANEJO,6,750.0,-25.98106847535854,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+306,88367,CINCORO BLANCO TEQUILA,6,750.0,-26.365872478867118,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+307,85160,TEREMANA BLANCO TEQUILA MINI,5,50.0,-26.928522718453735,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+308,987296,GRAN CAVA DE ORO EXTRA AGED ANEJO BLACK,6,750.0,-26.991280027425205,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+309,988739,HA CLASE AZUL ANEJO,3,750.0,-27.42992315360857,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+310,87290,CASAMIGOS BLANCO,3,1750.0,-27.438022946669435,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+311,88802,CASAMIGOS ANEJO,6,1000.0,-27.510258908677542,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+312,88148,MONTEZUMA SILVER TEQUILA,6,1750.0,-27.991243563501314,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+313,87680,MIJENTA REPOSADO,6,750.0,-28.190062963092544,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+314,89650,GRAN PATRON BURDEOS,3,750.0,-28.843277518017317,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+315,88181,SIEMPRE PLATA,6,750.0,-28.922094921571386,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+316,88690,DULCE VIDA REPOSADO,12,750.0,-28.932480094804475,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+317,90152,MASTER DISTILLERS BLANCO TEQUILA,12,750.0,-29.288905417523836,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+318,89831,HORNITOS REPOSADO MINI,10,50.0,-29.881265341828396,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+319,990019,FLECHA AZUL REPOSADO,6,750.0,-30.04065679072147,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+320,85162,TEREMANA REPOSADO TEQUILA MINI,5,50.0,-30.153859897544123,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+321,90015,FLECHA AZUL ANEJO,6,750.0,-30.532893207000086,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+322,987312,CAZCANES BLANCO TEQUILA NO 9,6,750.0,-30.75475074332843,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+323,989885,TRES AGAVE TEQUILA ANEJO ORGANIC,6,750.0,-31.077315705951833,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+324,985539,GRAND MAYAN ULTRA ANEJO TEQUILA,6,750.0,-31.215056267730517,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+325,87879,CORRALEJO EXTRA ANEJO,6,750.0,-31.280830388664583,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+326,990042,GRAN CENTENARIO CRISTALINO,6,750.0,-31.753658903462508,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+327,984436,TEQUILA PASION REPOSADO,6,700.0,-32.00836877673652,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+328,984438,TEQUILA PASION BLANCO,6,700.0,-32.00836877673652,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+329,84654,DAMA FORTUNA TEQUILA,6,750.0,-32.05443870059872,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+330,985439,CAZCANES BLANCO TEQUILA NO.10 STILL STRENGTH,6,750.0,-32.11953539416049,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+331,988528,CANTERA NEGRA TEQUILA REPOSADO,6,750.0,-32.26178638212849,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+332,984774,HA CLASE AZUL BLANCO AHUMADO,3,750.0,-33.21505330211363,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+333,988280,PASOTE BLANCO TEQUILA,6,750.0,-33.867465002572885,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+334,90157,MASTER DISTILLERS REPOSADO TEQUILA,12,750.0,-33.905210349870686,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+335,988448,HUSSONGS ANEJO TEQUILA,6,750.0,-34.674334310720894,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+336,985514,CAZCANES ANEJO TEQUILA NO 7,6,750.0,-36.1610892011243,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+337,84656,SIETE LEGUAS 47 BLANCO TEQUILA,6,700.0,-36.2338139530612,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+338,85308,G4 BLANCO 108PRF,6,750.0,-36.56833166699016,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+339,985795,ADICTIVO ANEJO BLACK,6,750.0,-38.35480433119079,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+340,89768,SPARKLE DONKEY REPOSADO TEQUILA,6,750.0,-38.638147647392714,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+341,85047,DON JULIO 1942 MINI,6,50.0,-38.76906069994203,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+342,89578,MONTEZUMA GOLD TEQUILA,6,1750.0,-40.3178040316717,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+343,984437,TEQUILA PASION ANEJO,6,700.0,-40.9645218786099,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+344,984439,TEQUILA PASION ANEJO CRISTALINO,6,700.0,-40.9645218786099,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+345,987840,HA HERRADURA DIRECTO DE ALAMBIQUE,6,750.0,-41.0472134740906,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+346,90154,MASTER DISTILLERS ANEJO TEQUILA,12,750.0,-41.092743734546445,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+347,988979,MAESTRO DOBEL 50 CRISTALINO,3,750.0,-41.589467614405294,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+348,85229,MILAGRO CRISTALINO,6,750.0,-45.22909218481914,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+349,982315,HA CLASE AZUL SPIRIT OF CHAMPIONS TEQUILA,3,1000.0,-46.358621943104424,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+350,990468,HA CLASE AZUL DIA DE MUERTOS (DDM 26) EDICION LIMITADA TRASC,3,1000.0,-46.67174030324969,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+351,982713,1921 TEQUILA EXTRA ANEJO,6,750.0,-47.21827838444773,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+352,989964,HA TEQUILA OCHO EXTRA ANEJO,6,750.0,-48.07413013092378,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+353,988449,HUSSONGS SILVER,6,750.0,-48.27286445812746,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+354,902933,EL TESORO REPOSADO,6,750.0,-49.37182995550569,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+355,87774,CAMPO BRAVO REPOSADO TEQUILA,6,1000.0,-49.613744756248025,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+356,87172,CALIROSA ROSA BLANCO,6,750.0,-50.180066176375874,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+357,902421,EL TESORO ANEJO,6,750.0,-50.58859695610778,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+358,988769,HA DULCE VIDA EXTRA ANEJO,6,750.0,-50.70065681665346,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+359,902419,EL TESORO PLATINUM,6,750.0,-51.338553818164144,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+360,84705,ALIDA TEQUILA REPOSADO,6,750.0,-51.43454238248563,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+361,82498,ASTRAL REPOSADO MINI,6,50.0,-52.52953745109227,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+362,84704,ALIDA TEQUILA BLANCO,6,750.0,-54.618299275262245,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+363,988453,CAZCANES REPOSADO TEQUILA NO 7,6,750.0,-55.42961037409947,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+364,989342,HERRADURA REPOSADO MINI,5,50.0,-55.514599339374115,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+365,90019,FLECHA AZUL REPOSADO,6,750.0,-55.91954224310763,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+366,82496,ASTRAL BLANCO MINI,6,50.0,-56.25687131596618,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+367,88693,DON JULIO 1942,4,1750.0,-56.480519917208824,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+368,989315,GRAN CENTENARIO LEYENDA ANEJO,3,750.0,-56.90784160473453,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+369,87279,CASA DRAGONES BLANCO,6,750.0,-57.175876481263515,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+370,989330,HERRADURA SELECTION SUPREMA,3,750.0,-57.394649677262066,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+371,88361,CINCORO ANEJO TEQUILA,6,750.0,-58.47086067764877,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+372,84791,EL MEXICANO REPOSADO TEQUILA,6,750.0,-58.627749548688314,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+373,87944,SIEMPRE REPOSADO,6,750.0,-59.20207571717452,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+374,84789,EL MEXICANO BLANCO TEQUILA,6,750.0,-59.286615611620334,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+375,85575,CALIROSA REPOSADO TEQUILA,6,750.0,-59.45185961069086,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+376,87178,CALIROSA ANEJO,6,750.0,-60.33631948028648,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+377,87666,DON FULANO BLANCO FUERTE,6,750.0,-61.8436385343681,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+378,989593,MILAGRO SELECT BARREL ANEJO,6,750.0,-64.44242874468824,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+379,88831,CASAMIGOS ANEJO MINI,5,50.0,-67.10323244306187,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+380,85302,DON JULIO ALMA MIEL DISCO,6,750.0,-69.20359779686754,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+381,85408,DULCE VIDA CRISTALINO REPOSADO TEQUILA,6,750.0,-74.89043570721304,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+382,989290,KIRKLAND SIGNATURE TEQUILA ANEJO,12,1000.0,-75.4469680211833,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+383,84459,DON JULIO 70TH ANNIVERSARY MINI,1,50.0,-76.07114097518246,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+384,989529,HA FORTALEZA TEQUILA REPOSADO,6,750.0,-185.08892631577214,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+385,987679,HA FORTALEZA TEQUILA BLANCO,6,750.0,-204.18987668823632,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release

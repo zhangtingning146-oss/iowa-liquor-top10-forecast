@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,18006,BUFFALO TRACE BOURBON,12,750.0,8312.789432772364,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+2,19064,JIM BEAM,24,375.0,7438.304598846674,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+3,19066,JIM BEAM,12,750.0,5885.145819645568,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+4,19476,MAKERS MARK,12,750.0,5762.830041591609,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+5,17206,CEDAR RIDGE BOURBON,6,750.0,4982.438315853027,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+6,19061,JIM BEAM MINI,12,50.0,3556.5441288717902,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+7,22215,WOODFORD RESERVE,12,750.0,3325.800887513869,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+8,19067,JIM BEAM,12,1000.0,3122.1328005661403,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+9,17086,BULLEIT BOURBON,12,750.0,3112.6270416758616,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+10,19477,MAKERS MARK,12,1000.0,2916.205231139199,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release

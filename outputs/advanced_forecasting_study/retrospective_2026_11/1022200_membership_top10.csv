@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,88296,PATRON SILVER,12,750.0,4.010108656473491,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+2,89120,CAZADORES REPOSADO,24,375.0,3.3096973345531397,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+3,87402,JOSE CUERVO ESPECIAL SILVER,48,200.0,2.5680073623269677,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+4,89121,CAZADORES REPOSADO,12,750.0,1.810148517457398,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+5,89155,DON JULIO REPOSADO,12,375.0,1.722757968988909,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+6,89154,DON JULIO REPOSADO,6,750.0,1.4302927345637106,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+7,88294,PATRON SILVER,12,375.0,1.1208655940500953,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+8,87619,ESPOLON BLANCO,12,750.0,1.0677362042521141,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+9,88371,TEREMANA BLANCO TEQUILA,6,750.0,0.763805993233735,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+10,87485,DON JULIO BLANCO,6,750.0,0.538199480787663,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release

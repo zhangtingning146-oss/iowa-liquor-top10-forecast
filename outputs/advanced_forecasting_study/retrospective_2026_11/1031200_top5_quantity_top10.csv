@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,76501,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,12,750.0,6495.927227175912,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+2,39422,NEW AMSTERDAM PINK WHITNEY MINI,12,50.0,3772.4830593141205,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+3,39232,NEW AMSTERDAM PINK WHITNEY MINI CLEAR-SHRINK,12,50.0,2706.8424439031724,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+4,39492,NEW AMSTERDAM PINK WHITNEY,12,750.0,2465.327599396128,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+5,40053,DEEP EDDY LEMON,12,750.0,2047.0789203006277,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+6,76843,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,12,750.0,1639.4118693598962,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+7,77683,SMIRNOFF KISSED CARAMEL,12,750.0,1384.8960105923002,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+8,77740,SMIRNOFF RASPBERRY,12,750.0,1307.91737543742,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+9,77847,SMIRNOFF VANILLA,12,750.0,1227.7551393854521,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release
+10,41692,UV BLUE RASPBERRY,6,1750.0,1219.8877182387846,predicted_net_bottles,cat_ohe,top5_quantity,2026-11,retrospective_post_release

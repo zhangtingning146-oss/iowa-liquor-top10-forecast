@@ -1,0 +1,62 @@
+{
+  "official_source": "https://idh-be.iowa.gov/api/v1/datasets/1263/rows.csv",
+  "official_snapshot": {
+    "id": 1263,
+    "title": "Iowa Liquor Sales, 2026",
+    "description": "This dataset contains the spirits purchase information of Iowa Class E liquor licensees by product and date of purchase from January 1, 2026 to current. The dataset can be used to analyze total spirits sales in Iowa of individual products at the store level. Class E liquor license, for grocery stores, liquor stores, convenience stores, etc., allows commercial establishments to sell liquor for off-premises consumption in original unopened containers.",
+    "status": "Published",
+    "audience": "Public",
+    "silverTable": "iowa_data_hub_gold_prod.liquor_sales_combined",
+    "tableBaseName": "liquor_sales_2026",
+    "transformSql": "SELECT *\r\nFROM `iowa_data_hub_gold_prod.liquor_sales_combined`\r\nWHERE ordered_on >= '2026-01-01' and ordered_on <= '2026-12-31'\r\nORDER BY ordered_on, county_name, store_city, category_name, im_desc",
+    "goldTable": "iowa_data_hub_gold_prod.liquor_sales_2026",
+    "lastUpdated": "2026-12-05T18:24:01.310183-06:00",
+    "suppressionThreshold": null,
+    "metadata": {
+      "metadatafield15": "[CC BY](https://creativecommons.org/licenses/by/4.0/)"
+    },
+    "columnDataCoverageDate": "ordered_on",
+    "earliestDataCoverageDate": "2026-01-01T00:00:00-06:00",
+    "latestDataCoverageDate": "2026-11-30T00:00:00-06:00",
+    "columnUniqueIdentifier": "invoice_id",
+    "updateFrequency": "Monthly",
+    "numRows": 2243625,
+    "tags": [
+      "liquor licensees",
+      "liquor sales",
+      "sales",
+      "store sales"
+    ],
+    "organizationId": 141,
+    "sourceId": 2234,
+    "authorId": 9,
+    "termsOfUseId": null,
+    "categoryId": 9,
+    "updateConfigurationId": 711,
+    "createdAt": "2026-06-12T16:19:46.600380-05:00",
+    "modifiedAt": "2026-12-05T18:24:11.192305-06:00",
+    "lookerConfigurationId": 1233,
+    "connectorType": "derived_table",
+    "isMultiFile": true
+  },
+  "download_evidence": {
+    "archive_path": "data/processed/official_actuals/20261205_200159_973780/official_2026.zip",
+    "archive_size": 494914197,
+    "archive_sha256": "d01725bbfca65293ae7d3f3dcbd4e95e6f88c59e8fc924d104f85824be47055f",
+    "filesystem_archive_last_write_as_download_completion": "2026-12-06T10:02:56.226556+08:00",
+    "target_transactions": 12300,
+    "target_items": 291,
+    "target_stores": 1245,
+    "target_first_day": "2026-11-01",
+    "target_last_day": "2026-11-30",
+    "target_net_bottles": 106964,
+    "independently_recomputed_models": 4,
+    "frozen_files_verified": 6
+  },
+  "verified_db_rows": 2243625,
+  "november_rows": 213861,
+  "november_days": 30,
+  "new_forecast_manifest_sha256": "d2411c1542f544ff1cf119c8859dd37185adb493855e99f5ab38119a0ee33406",
+  "validator_sha256": "09f0fffe21be55db5483c00b88f6e922174018d3c4bf31098a943aa3e843ccd7",
+  "ranking_tiebreak": "net bottles descending, item ID ascending, consistent with current backtest"
+}

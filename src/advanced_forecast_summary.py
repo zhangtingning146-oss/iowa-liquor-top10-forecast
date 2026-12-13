@@ -59,9 +59,12 @@ def main():
         sections.append(f"{NAMES[code]} {task} 使用 {v.model}，命中 {round(v.precision*10)}/10，NDCG {v.ndcg:.4f}。")
     frozen=pd.read_csv(EVAL/"original_tequila_prospective_reference.csv").query("model=='frozen_ridge'").iloc[0]
     sections.append(f"原始11月28日龙舌兰冻结预测实际命中 {frozen.hits}/10，NDCG {frozen.ndcg:.4f}。六份既有文件的SHA-256已复核。")
+    if EVAL.exists():
+        agave_mean3=scores[(scores.code=="1022200")&(scores.task=="baseline")&(scores.model=="mean3")].iloc[0]
+        sections.append(f"龙舌兰同月过去三个月均值也命中 10/10，NDCG {agave_mean3.ndcg:.4f}。新版残差或排序研究的验证口径与原冻结版独立。")
     cases=read("successful_product_case_evidence")
     sections.append("五、可写入课程报告的采购量案例")
-    for c,g in cases.groupby("code"):
+    for c,g in cases[cases.direction.eq("final_top5_bottles")].groupby("code"):
         row=g.sort_values("saved_bottles",ascending=False).iloc[0]
         alternatives=choice[(choice.code.eq(c))&choice.task.eq("top5_quantity")].iloc[0]
         sections.append(f"{NAMES[c]} {row.month}，{row.item_name}（{row.item_no}）。真实净采购 {row.actual_qty:.0f} 瓶，"
@@ -70,6 +73,7 @@ def main():
              f"该组先验可见字段、完整预测与名次见案例明细。案例按误差减少量事后排序，用于解释历史表现。")
     sections+=["六、评价与局限",
        "Precision使用真实全榜，NDCG的固定线性增益为10至1。新排名指标使用完整目标榜单并对候选外赋统一末位。边界区间来自过去排名，对第10和第11名另做成对正确性记录。节点关联、区域份额、重叠门店与预测的关系为统计关联。",
+       "四个领先基准的排序方案，其NDCG逐月配对的双月区块95%区间均跨过零。直波本按NDCG及重点商品MAE选择了朴素模型。相关区间见 paired_monthly_uncertainty.csv。",
        "县人口采用2021年已发布的2020年普查。收入、就业、人口增长及地方政策未组建全年历史版本，因此没有历史回填。PyTorch实用CPU构建，GRU与时间混合器按SKU共享参数，未使用外部预训练数据。也未部署DeepAR、TFT及图神经网络。",
        "门店依赖、过去采购规模、活跃度与价格均可辅助解释。采购数据没有真实库存、缺货成本、利润和消费者实际需求，课程报告应将资金模拟压缩为经营情景。适合优先展示跨品类结果、边界排序、实际预测案例及原11月冻结验证。",
        "选型后再观察历史成绩仍有挑选效应，两月区块Bootstrap只用于描述逐月稳定性。若领先很少或区间覆盖零，建议保留朴素并行对照，等待未来独立月份。详细限制及复现见 reproducibility.md。"]

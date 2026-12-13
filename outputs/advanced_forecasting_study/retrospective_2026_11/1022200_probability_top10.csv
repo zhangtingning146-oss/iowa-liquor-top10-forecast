@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,p_top10,lo80,median,hi80,score,score_type,model,purpose,target_month,forecast_type
+1,89155,DON JULIO REPOSADO,12,375.0,0.89,1680.0024060402088,2623.9936583139893,3375.589506124172,0.89,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+2,88296,PATRON SILVER,12,750.0,0.8875,1426.474720137901,5490.687433584142,8563.90269282603,0.8875,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+3,87485,DON JULIO BLANCO,6,750.0,0.87,1580.3872802903809,2190.594914293426,2612.1264195093813,0.87,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+4,88294,PATRON SILVER,12,375.0,0.865,1589.6256572701056,2508.3422475186285,2974.0045886523326,0.865,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+5,87402,JOSE CUERVO ESPECIAL SILVER,48,200.0,0.8475,1305.486235679258,2959.166321475238,3533.728280122528,0.8475,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+6,89154,DON JULIO REPOSADO,6,750.0,0.8375,1426.6638281988517,2564.032546608692,3064.205659139534,0.8375,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+7,88371,TEREMANA BLANCO TEQUILA,6,750.0,0.7675,1393.9435099332507,2039.90394727066,2475.7883240512624,0.7675,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+8,89120,CAZADORES REPOSADO,24,375.0,0.7575,1138.8465660391269,2269.853768103645,4975.317427141091,0.7575,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+9,89121,CAZADORES REPOSADO,12,750.0,0.7225,1364.383891637052,1908.4243010245245,3411.8599031531953,0.7225,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+10,87619,ESPOLON BLANCO,12,750.0,0.7075,1370.687768138036,1898.30776954326,2599.6510384508383,0.7075,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release

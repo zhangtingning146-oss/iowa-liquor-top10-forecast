@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,88296,PATRON SILVER,12,750.0,7397.777272317313,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+2,87402,JOSE CUERVO ESPECIAL SILVER,48,200.0,3408.058152511909,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+3,89155,DON JULIO REPOSADO,12,375.0,2941.178964930635,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+4,89154,DON JULIO REPOSADO,6,750.0,2887.1912059774622,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+5,89120,CAZADORES REPOSADO,24,375.0,2715.917520946306,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+6,88294,PATRON SILVER,12,375.0,2644.6593912124968,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+7,87485,DON JULIO BLANCO,6,750.0,2570.3362409967276,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+8,87619,ESPOLON BLANCO,12,750.0,2387.7973647657013,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+9,88371,TEREMANA BLANCO TEQUILA,6,750.0,2385.1579595146745,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release
+10,89121,CAZADORES REPOSADO,12,750.0,2295.283145021179,predicted_net_bottles,ridge_12,top5_quantity,2026-11,retrospective_post_release

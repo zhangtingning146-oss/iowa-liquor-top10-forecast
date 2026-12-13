@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,p_top10,lo80,median,hi80,score,score_type,model,purpose,target_month,forecast_type
+1,38178,TITOS HANDMADE VODKA,6,1750.0,0.8825,8343.223313650016,44995.51944495468,50521.39865167699,0.8825,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+2,36904,MCCORMICK 80PRF VODKA PET,24,375.0,0.8725,4894.0199096497145,48852.22522017036,53219.325334623725,0.8725,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+3,38176,TITOS HANDMADE VODKA,12,750.0,0.8675,7157.655451015352,28544.166016674535,30728.279199048302,0.8675,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+4,38177,TITOS HANDMADE VODKA,12,1000.0,0.865,8813.52079855896,31576.597673455602,35558.40448473519,0.865,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+5,36304,HAWKEYE VODKA,24,375.0,0.8375,4788.378424146018,28840.249581964737,31976.28981978721,0.8375,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+6,38088,PLATINUM 7X VODKA,6,1750.0,0.82,6293.836370456689,19878.487897167386,24656.28689338618,0.82,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+7,38174,TITOS HANDMADE VODKA,12,375.0,0.82,6472.854468890893,21836.35924815367,22429.557451115434,0.82,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+8,36903,MCCORMICK 80PRF VODKA,48,200.0,0.805,7437.853801187088,19193.4319472291,22768.391214645304,0.805,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+9,38008,SMIRNOFF 80PRF PET,6,1750.0,0.73,6123.340432224033,15920.461768527692,23048.614298760884,0.73,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+10,36305,HAWKEYE VODKA PET,12,750.0,0.61,6638.846190227372,12287.108806337845,13705.324044284356,0.61,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release

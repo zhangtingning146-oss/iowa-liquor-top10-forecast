@@ -1,0 +1,6 @@
+variable,used,first_release,detail,url
+2020 decennial county population,True,2021-08-12,99 Iowa counties. Positive bottles weight joined county populations. Unknown coverage retained.,https://sos.iowa.gov/elections/pdf/2020census/counties.pdf
+annual population change,False,,Release vintages exist. No full dated series joined in this experiment.,https://www.census.gov/programs-surveys/popest/data/tables.html
+county unemployment,False,,LAUS linked geography is appropriate. Historical revised series is insufficient as point-in-time vintage.,https://www.bls.gov/lau/laufaq.htm
+county personal income and economic activity,False,,Annual release lag and revisions. No verified point-in-time panel assembled.,https://www.bea.gov/sites/default/files/methodologies/BEA-Local-Area-Personal-Income-and-Employment-Concepts-and-Methods.pdf
+local alcohol restrictions or events,False,,Local authorities can impose compatible restrictions. No dated county-wide panel showing impact on state wholesale purchases.,https://revenue.iowa.gov/resources/law-policy-information/alcohol-laws

@@ -1,0 +1,414 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,19064,JIM BEAM,24,375.0,3.6659271539808485,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+2,18006,BUFFALO TRACE BOURBON,12,750.0,3.272207551558979,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+3,19066,JIM BEAM,12,750.0,2.864139445838245,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+4,19476,MAKERS MARK,12,750.0,2.8000288545145096,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+5,17206,CEDAR RIDGE BOURBON,6,750.0,1.8573565777261078,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+6,19061,JIM BEAM MINI,12,50.0,1.3304395212570634,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+7,22215,WOODFORD RESERVE,12,750.0,0.5007757309314784,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+8,17086,BULLEIT BOURBON,12,750.0,-0.2444614986902935,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+9,19067,JIM BEAM,12,1000.0,-0.2483097203494956,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+10,19062,JIM BEAM,48,100.0,-0.2811803476130075,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+11,17958,EVAN WILLIAMS BLACK,6,1750.0,-0.6237289908321563,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+12,19477,MAKERS MARK,12,1000.0,-0.9734716305935034,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+13,18352,FOUR ROSES BOURBON,12,750.0,-1.2319355618741394,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+14,21493,SILK & GOLD BOURBON,12,750.0,-1.4376043692753775,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+15,19068,JIM BEAM,6,1750.0,-1.5970469958156532,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+16,17916,ELIJAH CRAIG,12,750.0,-2.064994529401579,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+17,27781,JIM BEAM APPLE,48,100.0,-2.2316215997500937,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+18,21598,TEN HIGH,6,1750.0,-2.6525717761534713,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+19,17956,EVAN WILLIAMS BLACK,12,750.0,-2.6598749729169446,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+20,19070,JIM BEAM PET,6,1750.0,-2.855577751783365,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+21,28279,JIM BEAM PEACH,12,750.0,-3.1211100120889075,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+22,19478,MAKERS MARK,6,1750.0,-3.471801671403847,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+23,27780,JIM BEAM APPLE MINI,12,50.0,-3.478681171248855,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+24,19063,JIM BEAM,48,200.0,-3.514977737109198,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+25,27783,JIM BEAM APPLE,12,750.0,-3.5342803680687513,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+26,22207,WOODFORD RESERVE STRAIGHT BOURBON,6,1750.0,-3.7561158352877224,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+27,21636,BP TEMPLETON BOURBON SINGLE BARREL,6,750.0,-3.8238158293198237,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+28,921164,HA BARDSTOWN BOURBON LOCHS OF JURA,6,750.0,-3.8238158293198237,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+29,918261,HA FIDDLER TOASTED BOURBON,6,750.0,-3.8595901340116843,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+30,18262,FIDDLER SOLOIST BOURBON,6,750.0,-3.994882381040125,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+31,16518,ANCIENT AGE BOURBON,6,1750.0,-4.001320748047601,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+32,23830,PIONEERING THE SPIRIT OF IOWA 1847 BOURBON WHISKEY,6,750.0,-4.021969929665664,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+33,19226,KNOB CREEK,6,750.0,-4.050694643420576,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+34,924754,MEMBERS MARK BOURBON WHISKEY,12,750.0,-4.099682379456213,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+35,17088,BULLEIT BOURBON,6,1750.0,-4.161745162797618,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+36,21596,TEN HIGH,12,750.0,-4.223890755006875,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+37,919503,MAKERS MARK PRIVATE SELECT THE LOST RECIPE SERIES,6,700.0,-4.239787489590752,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+38,20366,OLD FORESTER BOURBON 86PRF,12,750.0,-4.242089384212459,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+39,23561,WOODFORD RESERVE DOUBLE OAKED RYE,6,750.0,-4.3307814452338205,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+40,916873,BLANTONS GOLD EDITION SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,-4.349074608882177,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+41,918029,BUFFALO TRACE SP BOURBON BTB,12,1000.0,-4.359925845374224,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+42,21597,TEN HIGH,12,1000.0,-4.365637705751132,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+43,922047,WELLER FULL PROOF SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,-4.366902671802059,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+44,921529,STILL AUSTIN SINGLE BARREL BOURBON BTB,6,750.0,-4.374979984327283,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+45,921636,TEMPLETON BOURBON SINGLE BARREL,6,750.0,-4.374979984327283,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+46,922064,WILDCAT DISTILLING CO STRAIGHT BOURBON 2 YEARS,6,750.0,-4.374979984327283,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+47,21466,BENCHMARK TOP FLOOR,12,750.0,-4.37715031653563,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+48,919259,KIRKLAND SIGNATURE KENTUCKY STRAIGHT BOURBON WHISKEY,6,1750.0,-4.384581115259168,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+49,917681,EAGLE RARE SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,-4.407839266546872,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+50,921687,2XO AMERICAN OAK BARREL 100PRF,6,750.0,-4.407839266546872,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+51,922041,WELLER ANTIQUE 107 SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,-4.407839266546872,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+52,922049,WELLER RESERVE BOURBON SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,-4.407839266546872,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+53,22774,JIM BEAM PINEAPPLE,48,100.0,-4.426782676054908,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+54,917133,INDIANA FEVER BOURBON,6,750.0,-4.468581640349407,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+55,990004,CM UNRESTRICTED WHEATED STRAIGHT BOURBON,6,750.0,-4.468581640349407,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+56,18604,HIGH WEST BOURBON WHISKEY,6,750.0,-4.4702965964676356,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+57,21602,EH TAYLOR JR SMALL BATCH,6,750.0,-4.485994940152222,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+58,28276,JIM BEAM PEACH,48,100.0,-4.495729062192087,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+59,923655,TYCOGA F CANCER,6,750.0,-4.495729062192087,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+60,17911,ELIJAH CRAIG SMALL BATCH,12,1000.0,-4.526687165330622,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+61,18566,HENRY MCKENNA BOURBON,12,750.0,-4.526960698907188,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+62,18260,FIDDLER WHEATED BOURBON WHISKEY,6,750.0,-4.580068923122625,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+63,16676,BASIL HAYDEN 8YR,12,750.0,-4.602619522453381,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+64,22156,WILD TURKEY 101,12,750.0,-4.602619522453381,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+65,21236,1792 SMALL BATCH,6,750.0,-4.629760022431004,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+66,19096,JIM BEAM PET,12,750.0,-4.631812950757383,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+67,19009,JEFFERSONS BOURBON,6,750.0,-4.6351335591989,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+68,22071,WHISTLEPIG PIGGYBACK BOURBON,6,750.0,-4.6351335591989,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+69,27604,KNOB CREEK SMOKED MAPLE,6,750.0,-4.6351335591989,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+70,28043,JIM BEAM VANILLA,12,750.0,-4.6351335591989,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+71,918026,BUFFALO TRACE SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,-4.637677427037451,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+72,16562,ANGELS ENVY BOURBON PORT FINISHED,6,750.0,-4.6463824189641425,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+73,902447,MAKERS MARK WITH 2 ROCKS GLASSES 2026,3,1750.0,-4.651477355905863,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+74,17039,HEAVEN HILL BOTTLED-IN-BOND DOUBLE MASH,6,750.0,-4.666531494858923,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+75,904328,HA ROCK HILL FARMS BOURBON,6,750.0,-4.666531494858923,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+76,917659,DOUBLE BARREL BOURBON,12,750.0,-4.666531494858923,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+77,18348,FOUR ROSES SMALL BATCH,6,750.0,-4.74817753812172,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+78,16977,BARRELL BOURBON NEW YEAR 2027,6,750.0,-4.76335329365536,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+79,18257,FIDDLER COMBINE BOURBON WHISKEY,6,750.0,-4.767064109586782,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+80,18259,FIDDLER BIG GREEN EGG BOURBON,6,750.0,-4.767064109586782,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+81,903075,HA BLOOD OATH TRILOGY IV,1,750.0,-4.767064109586782,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+82,18858,LARCENY,6,1750.0,-4.777881178405995,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+83,21239,1792 SMALL BATCH BOURBON,3,1750.0,-4.777881178405995,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+84,919068,JIM BEAM US SOCCER FEDERATION TRAY PACK,6,1750.0,-4.779927184867318,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+85,919217,KIRKLAND SIGNATURE SMALL BATCH,12,1000.0,-4.779927184867318,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+86,18351,FOUR ROSES BOURBON,6,1750.0,-4.786338339692826,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+87,18341,FOUR ROSES SMALL BATCH,12,375.0,-4.8013924786458855,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+88,18371,FOUR ROSES SMALL BATCH SELECT,12,375.0,-4.8013924786458855,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+89,18376,FOUR ROSES SMALL BATCH SELECT,6,750.0,-4.8013924786458855,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+90,18650,HORSE SOLDIER STRAIGHT BOURBON WHISKEY,6,750.0,-4.8013924786458855,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+91,923886,HA HORSE SOLDIER 250TH AMERICA LIBERTY BOURBON,5,750.0,-4.8013924786458855,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+92,19486,MAKERS 46,6,750.0,-4.8019796697682775,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+93,60179,HANDY & SCHILLER TRIPLE OAKED OLD FASHIONED,12,750.0,-4.8019796697682775,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+94,16517,ANCIENT AGE BOURBON,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+95,16538,ANCIENT AGE 10 STAR BOURBON,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+96,16682,BASIL HAYDEN,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+97,17087,BULLEIT BOURBON,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+98,17127,CABIN STILL STR BOURBON,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+99,17549,CROW 86,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+100,17830,EARLY TIMES 36 MO KY STR BOURBON PET,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+101,17919,ELIJAH CRAIG SMALL BATCH,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+102,17957,EVAN WILLIAMS  BLACK,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+103,18048,EVAN WILLIAMS GREEN LABEL,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+104,18103,EVAN WILLIAMS 1783 SMALL BATCH,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+105,18198,EZRA BROOKS KSBW 90,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+106,18203,EZRA BROOKS 99PR BOURBON,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+107,18408,G & W BOURBON,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+108,18431,GREEN RIVER 1885 BOURBON,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+109,18982,JEFFERSONS BOURBON,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+110,19028,JIM BEAM BLACK,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+111,19227,KNOB CREEK,6,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+112,19228,KNOB CREEK,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+113,20247,OLD CROW,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+114,20248,OLD CROW,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+115,20368,OLD FORESTER BOURBON 86PRF,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+116,21211,REBEL KSBW 100PRF,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+117,22122,WILD TURKEY 81,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+118,22123,WILD TURKEY 81,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+119,22157,WILD TURKEY 101,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+120,22158,WILD TURKEY 101,6,1750.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+121,22217,WOODFORD RESERVE,6,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+122,24968,SAZERAC RYE 100PF,6,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+123,918407,G & W PRIVATE STOCK BOURBON,12,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+124,922233,WOODFORD RESERVE DOUBLE OAKED,6,1000.0,-4.807074606709997,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+125,102523,JIM BEAM FLAVORS BRICK PACK MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+126,102524,JIM BEAM WHITE BRICK PACK MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+127,15314,WHISTLEPIG 6YR PIGGYBACK BOURBON MINI,1,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+128,15539,BUSHMILLS 12YR SINGLE MALT IRISH WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+129,16087,EARLY TIMES BOTTLE IN BOND,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+130,16242,REDWOOD EMPIRE BOTTLED IN BOND GRIZZLY BEAST BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+131,16396,OLD FORESTER SIGNATURE 100PRF BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+132,16510,AMERICA FIRST,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+133,16516,ANCIENT AGE BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+134,16577,BAKERS HIGH RYE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+135,16580,BAKERS 7YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+136,16640,BARDSTOWN BOURBON ORIGIN SERIES HIGH WHEAT,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+137,16651,BARDSTOWN BOURBON ORIGIN SERIES KENTUCKY STRAIGHT BOURBON WH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+138,16659,BASIL HAYDEN SUBTLE SMOKE,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+139,16679,BASIL HAYDEN 10YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+140,16685,BASIL HAYDEN TOAST,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+141,16725,BARRELL BOURBON BATCH 037,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+142,16814,BIB & TUCKER SMALL BATCH BOURBON AGED 6YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+143,16832,BLADE & BOW,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+144,16850,BLANTONS BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+145,16917,BIRD DOG SELECT RESERVE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+146,16919,BIRD DOG SELECT RESERVE BOURBON MINI,6,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+147,16936,BARRELL BOURBON BATCH 38,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+148,17020,BOWMAN BROTHERS BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+149,17050,BROTHERS BOND STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+150,17058,BROWNE FAMILY SPIRITS STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+151,17085,BULLEIT BOURBON,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+152,17089,BULLEIT BOURBON MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+153,17090,BULLEIT BOURBON 10YR,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+154,17092,BULLEIT BOURBON BARREL STRENGTH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+155,17104,BLUE RUN REFLECTION 95 PROOF BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+156,17207,CEDAR RIDGE BARREL PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+157,17208,CEDAR RIDGE BOURBON MINI,6,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+158,17210,CENTURY FARMS SINGLE BARREL STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+159,17334,CHICKEN COCK KENTUCKY STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+160,17338,CHICKEN COCK SMALL BATCH KENTUCKY STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+161,17520,CLYDE MAYS STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+162,17527,COOPERS CRAFT RESERVE KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+163,17552,CROW 86,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+164,17659,DOUBLE BARREL BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+165,17664,DOC HOLLIDAY BOURBON 7 YEARS,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+166,17910,ELIJAH CRAIG TOASTED BARREL,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+167,17913,ELIJAH CRAIG TOASTED BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+168,17915,ELIJAH CRAIG SMALL BATCH,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+169,17917,ELIJAH CRAIG BARREL PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+170,17951,EVAN WILLIAMS BLACK MINI,8,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+171,18039,BARRELL FOUNDATION DOUBLE BARREL BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+172,18046,EVAN WILLIAMS GREEN LABEL,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+173,18095,EVAN WILLIAMS 1783 SMALL BATCH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+174,18116,EVAN WILLIAMS BLACK PET,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+175,18196,EZRA BROOKS SOUR MASH BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+176,18201,EZRA BROOKS 99PR BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+177,18267,FIRST WEST BY 15 STARS SMALL BATCH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+178,18269,FIRST WEST BY 15 STARS EXTRA AGED,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+179,18270,FIRST WEST BY 15 STARS TOASTED OAK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+180,18276,FIGHTING COCK BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+181,18390,GARRISON BROTHERS SMALL BATCH STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+182,18426,GENTLEMANS CUT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+183,18432,GREEN RIVER BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+184,18434,GREEN RIVER FULL PROOF BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+185,18439,FRIENDS OF DOC HOLLIDAY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+186,18512,HARD TRUTH SWEET MASH BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+187,18613,HIRSCH THE HORIZON BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+188,18636,HOLLADAY SOFT RED WHEAT RICKHOUSE PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+189,18637,BEN HOLLADAY RICKHOUSE PROOF BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+190,18859,LARCENY SMALL BATCH,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+191,18861,LARCENY BARREL PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+192,18926,JTS BROWN BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+193,18983,JEFFERSONS TROPICS,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+194,18997,JEFFERSONS RESERVE PRITCHARD HILL CASK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+195,19006,JEFFERSONS RESERVE,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+196,19017,JEFFERSONS OCEAN AGED AT SEA,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+197,19021,JIM BEAM BLACK MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+198,19026,JIM BEAM BLACK,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+199,19029,JIM BEAM BLACK,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+200,19045,JEFFERSONS RESERVE OLD RUM CASK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+201,19048,JIM BEAM DOUBLE OAK,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+202,19083,JEFFERSONS RESERVE 8YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+203,19097,JIM BEAM SUNSHINE BLEND,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+204,19110,JIM BEAM DEVILS CUT MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+205,19112,JIM BEAM DEVILS CUT,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+206,19139,CM JUDGE RICHARD SMALL BATCH STRAIGHT BOURBON WHISKY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+207,19224,KNOB CREEK,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+208,19239,KNOB CREEK 12YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+209,19471,MAKERS MARK MINI,10,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+210,19475,MAKERS MARK REPLICA,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+211,19481,MAKERS MARK CASK STRENGTH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+212,19494,MAKERS MARK 46 CASK STRENGTH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+213,19498,MAKERS MARK 101,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+214,19639,MASTER DISTILLERS SMALL BATCH BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+215,19880,MICHTERS US*1 SMALL BATCH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+216,20116,OLD GRAND DAD 114PRF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+217,20246,OLD CROW,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+218,20286,OLD CROW PET,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+219,20318,OLD EZRA 7YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+220,20369,OLD FORESTER 1870 WHISKY ROW SERIES,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+221,20372,OLD FORESTER 1897 WHISKY ROW SERIES,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+222,20374,OLD FORESTER 1910,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+223,20375,OLD FORESTER STATESMAN,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+224,20376,OLD FORESTER 1920,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+225,20495,OLD LOUISVILLE WHISKEY CO. STRAIGHT BOURBON SINGLE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+226,20497,THE KENTUCKY SERIES BY OLD LOUISVILLE WHISKEY CO.,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+227,21024,PEERLESS SMALL BATCH KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+228,21025,PEERLESS HIGH RYE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+229,21027,PEERLESS TOASTED KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+230,21065,PENELOPE BOURBON TOASTED BARREL FINISH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+231,21068,PENELOPE FOUR GRAIN STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+232,21074,PENELOPE WHEATED,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+233,21096,PENELOPE CLASSIC SERIES KENTUCKY STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+234,21139,PENELOPE BARREL STRENGTH 7YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+235,21181,RABBIT HOLE CAVEHILL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+236,21184,RABBIT HOLE DARERINGER SHERY BOURBON CASK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+237,21186,RABBIT HOLE HEIGOLD RYE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+238,21202,REBEL KSBW 100 PROOF,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+239,21210,REBEL KSBW SMALL BATCH RESERVE,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+240,21215,REBEL KSBW 100PRF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+241,21235,1792 SMALL BATCH BOURBON,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+242,21384,SAM HOUSTON SMALL BATCH RESERVE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+243,21432,STONESTREET FOUNDERS EDITION KENTUCKY STRAIGHT BOURBON WHISK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+244,21460,BENCHMARK BONDED,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+245,21462,BENCHMARK FULL PROOF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+246,21464,BENCHMARK SMALL BATCH,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+247,21474,BENCHMARK NO 8 BOURBON PET,24,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+248,21480,BENCHMARK OLD NO 8,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+249,21485,SIR WINSTON STRAIGHT,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+250,21503,SMOKE WAGON DESERT COLT STRAIGHT BOURBON WHISKEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+251,21509,SMOKE WAGON SMALL BATCH BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+252,21511,SMOKE WAGON UNCUT UNFILTERED STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+253,21526,STILL AUSTIN THE MUSICIAN STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+254,21595,TEN HIGH PET,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+255,21612,TEMPLETON BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+256,21629,TINCUP BOURBON WHISKEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+257,21681,2XO FRENCH OAK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+258,21806,VERY OLD BARTON 6YR 100PRF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+259,21836,VERY OLD BARTON BOURBON 90PF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+260,21876,VERY OLD BARTON BOURBON CRAFTED 86PRF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+261,21941,FANCY CREEK SMALL BATCH BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+262,21986,WELLER RESERVE 7YR BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+263,22102,WILD TURKEY LONGBRANCH DISCO,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+264,22120,WILD TURKEY 81,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+265,22121,WILD TURKEY 81,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+266,22151,WILD TURKEY 101 MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+267,22154,WILD TURKEY 101,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+268,22175,RUSSELLS RESERVE 10YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+269,22195,WIDOW JANE BABY JANE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+270,22209,WOODFORD RESERVE MINI,10,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+271,22214,WOODFORD RESERVE,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+272,22228,WOODFORD RESERVE DOUBLE OAKED,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+273,22244,YELLOWSTONE SELECT,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+274,22294,WHISTLEPIG 10YR BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+275,22311,DUCKS UNLIMITED CERAMIC EDITION,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+276,22319,YELLOWSTONE SMALL BATCH 6YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+277,22340,BP WOODFORD RESERVE DOUBLE OAKED BARREL PROOF PERSONAL SELEC,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+278,22349,WOODINVILLE STRAIGHT BOURBON 6 YO,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+279,22392,CHICKEN COCK DOUBLE OAK KENTUCKY WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+280,22404,BERNHEIM ORIGINAL WHEAT BARREL PROOF,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+281,22463,GREEN RIVER WHEATED BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+282,22470,REDWOOD EMPIRE PIPE DREAM BOURBON CASK STRENGTH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+283,22531,BULLEIT SINGLE MALT WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+284,22618,OLD 48 BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+285,22776,JIM BEAM PINEAPPLE MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+286,22777,JIM BEAM PINEAPPLE,24,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+287,22779,JIM BEAM PINEAPPLE,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+288,24560,TRUE AMERICAN BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+289,24693,TRAVELLER FULL PROOF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+290,25730,REDWOOD EMPIRE PIPE DREAM 101 BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+291,25995,OID EZRA 7YR RYE,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+292,26130,MONTANA WHISKEY CO BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+293,26511,RED STAG BLACK CHERRY,48,100.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+294,26678,REDWOOD EMPIRE PIPE DREAM BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+295,26814,STEEPLE RIDGE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+296,26970,WOODINVILLE STRAIGHT BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+297,27408,JIM BEAM HONEY MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+298,27409,JIM BEAM HONEY,24,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+299,27410,JIM BEAM HONEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+300,27479,CODY ROAD BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+301,27543,RED STAG BLACK CHERRY MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+302,27549,JIM BEAM RED STAG,24,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+303,27560,STRANAHANS COLORADO WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+304,27590,SMOOTH AMBLER OLD SCOUT STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+305,27666,BERNHEIM ORIGINAL WHEAT WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+306,27832,IDC STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+307,27928,JOSEPH MAGNUS STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+308,28026,SMOOTH AMBLER CONTRADICTION BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+309,28039,JIM BEAM VANILLA MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+310,28137,WIDOW JANE 10YR BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+311,28275,JIM BEAM PEACH MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+312,28278,JIM BEAM PEACH,24,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+313,60182,HANDY SCHILLER MANHATTAN,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+314,73082,GREEN RIVER HONEY FINISHED BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+315,73538,YELLOWSTONE SPECIAL FINISHES COLLECTION - RUM CASK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+316,73588,YELLOWSTONE SPECIAL FINISHES COLLECTION - TOASTED STAVES,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+317,76295,BUCKHORN BLACK CHERRY WHISKEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+318,76296,BUCKHORN BLACKCHERRY MINI,10,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+319,76297,BUCKHORN PEACH,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+320,76298,BUCKHORN PEACH MINI,10,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+321,76335,BIB & TUCKER GOLD ROAST BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+322,76549,ANGELS ENVY BOURBON,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+323,76755,RD ONE DOUBLE FINISHED WITH OAK AND MAPLE BARRELS,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+324,85995,PENELOPE ARCHITECT BOURBON  FRENCH OAK STAVE FINISH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+325,86353,WOODS THROUGH THE WOODS STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+326,86503,HOWLER HEAD KSB BANANA,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+327,86570,JOSEPH MAGNUS CIGAR BLEND BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+328,86623,ISAAC BOWMAN PORT FINISH BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+329,86834,REBEL ROOT BEER,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+330,86835,REBEL ROOT BEER MINI,12,50.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+331,86873,SOUTHERN COMFORT 80PRF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+332,916444,EH TAYLOR JR SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+333,916464,1792 BOTTLED IN BOND SAZERAC BARREL SELECT KENTUCKY STRAIGHT,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+334,916647,BARDSTOWN KENTUCKY STRAIGHT WHISKEY SINGLE BARREL BTB,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+335,916882,HA BOMBERGERS DECLARATION BOURBON,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+336,916914,BOONDOCKS 6YR KENTUCKY STRAIGHT BOURBON WHISKY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+337,916931,BARDSTOWN WHEATED SINGLE BARREL BTB,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+338,916990,COLONY ACRES BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+339,917037,HA OLD FITZGERALD 10 BIB SPRING 26 DECANTER,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+340,917210,CENTURY FARMS STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+341,917211,CENTURY FARMS BOURBON WHISKEY - VP,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+342,917259,HA CHARLES GOODNIGHT TEXAS STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+343,917527,COOPERS CRAFT RESERVE KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+344,917658,DOUBLE BARREL BOURBON,12,375.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+345,917673,HA DOUBLE EAGLE VERY RARE,1,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+346,918265,HA 15 STARS PRIVATE STOCK 8 AND 15YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+347,918384,SOOH FREY RANCH STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+348,918385,SOOH FREY RANCH FARM STRENGTH STRAIGHT BOURBON WHISKEY UNCUT,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+349,918537,HA HEAVEN HILL GRAIN TO GLASS 3RD ED. WHEATED BOURBON,6,700.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+350,918628,HA HIGH WEST CASK COLLECTION WHISKEY FINISHED IN CABERNET SA,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+351,918629,HA HIGH WEST CASK COLLECTION CHARDONNAY FINISH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+352,918680,HOLLADAY SOFT RED WHEAT ONE BARREL BUY THE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+353,918840,GREEN RIVER WHEATED BOURBON SINGLE BARREL BTB,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+354,919220,KNOB CREEK LONGHORN LABEL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+355,919441,HA LITTLE BOOK THE INFINITE,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+356,919564,MAKERS MARK PRIVATE SELECT BARREL BUY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+357,919922,NEW RIFF 8YR BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+358,919946,LOST LANTERN UNITED STATES OF BOURBON 1776 EDITION,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+359,919947,LOST LANTERN UNITED STATES OF BOURBON 100 PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+360,919948,LOST LANTERN UNITED STATES OF BOURBON CASK STRENGTH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+361,919981,HA OFC BOURBON 2004,1,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+362,920318,OLD EZRA 7YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+363,920379,HA OLD FORESTER BIRTHDAY BOURBON 2026,6,700.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+364,921013,HA PEG LEG PORKER 8YR TN STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+365,921049,HA PENELOPE ESTATE COLLECTION FOUNDERS RESERVE 2026,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+366,921079,PENELOPE ESTATE COLLECTION 10YR SINGLE BARREL SELECT 2026 BT,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+367,921083,PENELOPE PROJECT X 1964 COGNAC BTB,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+368,921251,1792 FULL PROOF KENTUCKY SAZERAC BARREL SELECT STRAIGHT BOUR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+369,921253,1792 SINGLE BARREL KENTUCKY STRAIGHT BOURBON SAZERAC BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+370,921269,RIEGER STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+371,921292,HA REMUS LOU GEHRIG RESERVE,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+372,921321,HA RUSSELLS RESERVE 13 YR,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+373,921443,HA 1792 12YR OLD BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+374,921485,SIR WINSTON STRAIGHT,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+375,921503,SMOKE WAGON DESERT COLT STRAIGHT BOURBON WHISKEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+376,921509,SMOKE WAGON SMALL BATCH BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+377,921511,SMOKE WAGON UNCUT UNFILTERED STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+378,921523,HA 4TH OF JULY SMOKE WAGON STRAIGHT BOURBON WHISKEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+379,921539,STAGG SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+380,921640,SOOH CM ARNDT HOURS,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+381,922036,HA WELLER ANTIQUE 107 BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+382,922042,HA WELLER CYPB,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+383,922044,HA WELLER FULL PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+384,922325,WHISKEY JYPSI TRIBUTE DOUBLE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+385,922340,WOODFORD RESERVE DOUBLE OAKED BARREL PROOF PERSONAL SELECTIO,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+386,922557,HA BIB & TUCKER 10 YEAR BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+387,922616,HA BERNHEIM ORIGINAL WHEAT 20TH ANNIVERSARY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+388,924369,HA PEERLESS 10 YEAR OLD RESERVE BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+389,924514,IOWA DISTILLING COMPANY BOURBON CUSTOM LABEL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+390,924839,PEOPLE FOR PETS BOURBON,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+391,924841,HA REDWOOD EMPIRE COL ARMSTRONG WHEATED BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+392,925485,HA WIDOW JANE THE VAULTS,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+393,925651,SIR WINSTON WHEATED BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+394,925753,HA HIGH WEST CASK COLLECTION SAUVIGNON BLANC FINISH,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+395,926464,SOOH STRANAHANS BLUE PEAK,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+396,926508,STRAIGHT CORN WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+397,926670,HEAVENS DOOR STRAIGHT BOURBON REVIVAL WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+398,926737,SIR WINSTON BOURBON CUSTOM LABEL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+399,926782,SOOH WOODY CREEK DISTILLERS COLORADO STRAIGHT BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+400,926804,HA REDEMPTION HIGH RYE 10YR BARREL PROOF,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+401,926913,SOOH OLD FORESTER RYE 100PRF,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+402,927650,SOOH WYOMING WHISKEY SMALL BATCH BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+403,927798,BLACK TIE BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+404,928391,HA MICHTERS BARREL STRENGTH SOUR MASH,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+405,972699,BLACKLAND PECAN BROWN SUGAR BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+406,976017,BLACKLAND TEXPRESSO WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+407,976288,DEXTER THREE WOOD STRAIGHT BOURBON WHISKEY,12,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+408,978191,ANGELS ENVY BUY THE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+409,985623,DRIFTLESS GLEN PORT FINISHED BOURBON BUY THE BARREL,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+410,986725,HA MICHTERS 10YR OLD SINGLE BARREL BOURBON,3,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+411,994850,TRAVERSE CITY WHISKEY CO. AMERICAN CHERRY EDITION,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+412,997100,KINGS COUNTY DISTILLERY STRAIGHT BOURBON WHISKEY,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+413,997101,KINGS COUNTY DISTILLERY PEATED BOURBON,6,750.0,-4.822128745663057,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release

@@ -1,0 +1,414 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,18006,BUFFALO TRACE BOURBON,12,750.0,8628.37403718855,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+2,19064,JIM BEAM,24,375.0,7419.1717442786585,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+3,19066,JIM BEAM,12,750.0,5849.235637452299,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+4,19476,MAKERS MARK,12,750.0,5767.945494385734,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+5,17206,CEDAR RIDGE BOURBON,6,750.0,5046.572441951362,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+6,19061,JIM BEAM MINI,12,50.0,3583.0875632957063,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+7,22215,WOODFORD RESERVE,12,750.0,3334.671020341136,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+8,17086,BULLEIT BOURBON,12,750.0,3168.379525588447,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+9,19067,JIM BEAM,12,1000.0,3131.651546662097,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+10,19477,MAKERS MARK,12,1000.0,2924.8210590574004,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+11,19062,JIM BEAM,48,100.0,2884.099989021775,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+12,18352,FOUR ROSES BOURBON,12,750.0,2786.2901799471974,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+13,19068,JIM BEAM,6,1750.0,2647.0290606867416,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+14,21598,TEN HIGH,6,1750.0,2483.9587489117334,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+15,17956,EVAN WILLIAMS BLACK,12,750.0,2463.4305234162243,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+16,17958,EVAN WILLIAMS BLACK,6,1750.0,2449.2466892775815,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+17,17916,ELIJAH CRAIG,12,750.0,2351.55820929599,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+18,27780,JIM BEAM APPLE MINI,12,50.0,2349.3537743645657,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+19,27781,JIM BEAM APPLE,48,100.0,2210.908941243449,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+20,19070,JIM BEAM PET,6,1750.0,1917.8101441607791,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+21,16676,BASIL HAYDEN 8YR,12,750.0,1733.3907959128742,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+22,19478,MAKERS MARK,6,1750.0,1643.2145322996885,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+23,19226,KNOB CREEK,6,750.0,1639.4921698615403,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+24,22156,WILD TURKEY 101,12,750.0,1612.4637411842093,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+25,19063,JIM BEAM,48,200.0,1549.8024903574976,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+26,21493,SILK & GOLD BOURBON,12,750.0,1546.469989404206,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+27,18348,FOUR ROSES SMALL BATCH,6,750.0,1505.647655392734,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+28,20366,OLD FORESTER BOURBON 86PRF,12,750.0,1475.4695037249917,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+29,16850,BLANTONS BOURBON,6,750.0,1444.5582310682187,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+30,20248,OLD CROW,6,1750.0,1425.0226395476425,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+31,16562,ANGELS ENVY BOURBON PORT FINISHED,6,750.0,1386.7719904670207,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+32,27783,JIM BEAM APPLE,12,750.0,1377.4121245538986,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+33,28279,JIM BEAM PEACH,12,750.0,1334.00118999464,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+34,21236,1792 SMALL BATCH,6,750.0,1159.3647877374722,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+35,27410,JIM BEAM HONEY,12,750.0,1050.4517625311082,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+36,21215,REBEL KSBW 100PRF,6,750.0,990.6057607510535,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+37,19486,MAKERS 46,6,750.0,986.5636540618483,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+38,20247,OLD CROW,12,1000.0,916.4865482086033,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+39,19096,JIM BEAM PET,12,750.0,889.6609938999694,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+40,21597,TEN HIGH,12,1000.0,879.9310447445301,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+41,17088,BULLEIT BOURBON,6,1750.0,864.4598172296202,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+42,22207,WOODFORD RESERVE STRAIGHT BOURBON,6,1750.0,823.4443170889297,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+43,16396,OLD FORESTER SIGNATURE 100PRF BOURBON,12,750.0,801.652832685925,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+44,28275,JIM BEAM PEACH MINI,12,50.0,781.2929579311409,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+45,28043,JIM BEAM VANILLA,12,750.0,777.6917221022641,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+46,17087,BULLEIT BOURBON,12,1000.0,716.7749320168771,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+47,17127,CABIN STILL STR BOURBON,12,1000.0,687.1650540627622,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+48,21596,TEN HIGH,12,750.0,633.2094519489794,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+49,22228,WOODFORD RESERVE DOUBLE OAKED,6,750.0,620.2128301949466,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+50,27408,JIM BEAM HONEY MINI,12,50.0,609.5665195468684,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+51,21464,BENCHMARK SMALL BATCH,12,750.0,596.1278890564907,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+52,19475,MAKERS MARK REPLICA,12,375.0,569.2607882554113,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+53,22157,WILD TURKEY 101,12,1000.0,568.4730927017631,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+54,28276,JIM BEAM PEACH,48,100.0,565.8299520943673,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+55,21466,BENCHMARK TOP FLOOR,12,750.0,516.5927389426431,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+56,23830,PIONEERING THE SPIRIT OF IOWA 1847 BOURBON WHISKEY,6,750.0,514.800010968659,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+57,22217,WOODFORD RESERVE,6,1000.0,514.1254748558293,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+58,21480,BENCHMARK OLD NO 8,12,750.0,492.19295081130474,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+59,22774,JIM BEAM PINEAPPLE,48,100.0,468.4595575358343,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+60,22779,JIM BEAM PINEAPPLE,12,750.0,467.2833590416982,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+61,22121,WILD TURKEY 81,12,750.0,465.2711270362076,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+62,16518,ANCIENT AGE BOURBON,6,1750.0,457.8333451163844,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+63,17207,CEDAR RIDGE BARREL PROOF,6,750.0,442.213127746997,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+64,16516,ANCIENT AGE BOURBON,12,750.0,424.5530838278555,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+65,22154,WILD TURKEY 101,12,375.0,393.7005294516451,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+66,21460,BENCHMARK BONDED,12,750.0,356.12666535118404,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+67,22175,RUSSELLS RESERVE 10YR,6,750.0,352.2924984175213,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+68,924754,MEMBERS MARK BOURBON WHISKEY,12,750.0,352.28877655331706,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+69,16832,BLADE & BOW,6,750.0,348.9996628953258,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+70,22158,WILD TURKEY 101,6,1750.0,346.05198412516233,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+71,18859,LARCENY SMALL BATCH,12,750.0,333.82010535160265,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+72,27604,KNOB CREEK SMOKED MAPLE,6,750.0,331.97431037071453,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+73,19481,MAKERS MARK CASK STRENGTH,6,750.0,331.2996229026926,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+74,17957,EVAN WILLIAMS  BLACK,12,1000.0,328.14789637601933,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+75,19880,MICHTERS US*1 SMALL BATCH,6,750.0,323.3264445158083,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+76,19498,MAKERS MARK 101,6,750.0,322.8930482523224,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+77,19009,JEFFERSONS BOURBON,6,750.0,320.0517273847594,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+78,16517,ANCIENT AGE BOURBON,12,1000.0,319.26044978664,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+79,21239,1792 SMALL BATCH BOURBON,3,1750.0,313.0129143627077,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+80,27543,RED STAG BLACK CHERRY MINI,12,50.0,312.7995079912704,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+81,919259,KIRKLAND SIGNATURE KENTUCKY STRAIGHT BOURBON WHISKEY,6,1750.0,311.91655399021,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+82,102524,JIM BEAM WHITE BRICK PACK MINI,12,50.0,307.55317800601375,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+83,19026,JIM BEAM BLACK,12,750.0,306.2131091630599,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+84,21595,TEN HIGH PET,12,750.0,301.9111488658302,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+85,916873,BLANTONS GOLD EDITION SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,298.1642985775808,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+86,28039,JIM BEAM VANILLA MINI,12,50.0,293.43704694340323,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+87,20368,OLD FORESTER BOURBON 86PRF,6,1750.0,289.21909692696477,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+88,27409,JIM BEAM HONEY,24,375.0,279.49035899501996,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+89,18351,FOUR ROSES BOURBON,6,1750.0,273.2693982959642,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+90,60179,HANDY & SCHILLER TRIPLE OAKED OLD FASHIONED,12,750.0,271.7777887597876,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+91,22776,JIM BEAM PINEAPPLE MINI,12,50.0,262.02714344477255,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+92,918026,BUFFALO TRACE SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,260.4414907884952,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+93,19021,JIM BEAM BLACK MINI,12,50.0,258.9380246495264,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+94,22214,WOODFORD RESERVE,12,375.0,254.46269581723533,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+95,21602,EH TAYLOR JR SMALL BATCH,6,750.0,254.3494550540471,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+96,20116,OLD GRAND DAD 114PRF,6,750.0,254.3028269518125,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+97,17911,ELIJAH CRAIG SMALL BATCH,12,1000.0,252.15930464548717,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+98,21462,BENCHMARK FULL PROOF,12,750.0,250.18469636636775,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+99,990004,CM UNRESTRICTED WHEATED STRAIGHT BOURBON,6,750.0,249.85274591813192,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+100,27479,CODY ROAD BOURBON,6,750.0,248.98253352157087,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+101,21806,VERY OLD BARTON 6YR 100PRF,12,750.0,242.16447840370003,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+102,22071,WHISTLEPIG PIGGYBACK BOURBON,6,750.0,237.7914114010151,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+103,19639,MASTER DISTILLERS SMALL BATCH BOURBON,12,750.0,231.52959394796667,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+104,102523,JIM BEAM FLAVORS BRICK PACK MINI,12,50.0,206.1125836737954,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+105,28278,JIM BEAM PEACH,24,375.0,195.81280670206576,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+106,19227,KNOB CREEK,6,1000.0,190.5447793572068,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+107,18095,EVAN WILLIAMS 1783 SMALL BATCH,6,750.0,182.36167929330617,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+108,17085,BULLEIT BOURBON,12,375.0,179.31589725828374,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+109,20246,OLD CROW,12,750.0,177.40765201240544,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+110,16685,BASIL HAYDEN TOAST,6,750.0,176.19306567529276,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+111,917681,EAGLE RARE SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,173.0253625383603,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+112,19112,JIM BEAM DEVILS CUT,12,750.0,162.37590981137186,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+113,19028,JIM BEAM BLACK,6,1750.0,162.34999152829243,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+114,18604,HIGH WEST BOURBON WHISKEY,6,750.0,161.46904341878076,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+115,27832,IDC STRAIGHT BOURBON,6,750.0,153.03509695120417,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+116,17089,BULLEIT BOURBON MINI,12,50.0,152.91026347418193,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+117,26511,RED STAG BLACK CHERRY,48,100.0,150.23185654438902,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+118,22244,YELLOWSTONE SELECT,6,750.0,146.75640054806362,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+119,17915,ELIJAH CRAIG SMALL BATCH,12,375.0,144.93951357750797,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+120,917133,INDIANA FEVER BOURBON,6,750.0,142.8660962010727,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+121,20376,OLD FORESTER 1920,6,750.0,142.00968885524196,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+122,18201,EZRA BROOKS 99PR BOURBON,6,750.0,140.25499181461942,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+123,21612,TEMPLETON BOURBON,6,750.0,136.72257500440125,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+124,21074,PENELOPE WHEATED,6,750.0,135.45020309558845,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+125,22463,GREEN RIVER WHEATED BOURBON,6,750.0,134.148355352191,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+126,18376,FOUR ROSES SMALL BATCH SELECT,6,750.0,131.70368120539968,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+127,22102,WILD TURKEY LONGBRANCH DISCO,6,750.0,128.8175559811923,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+128,21235,1792 SMALL BATCH BOURBON,12,375.0,128.47709111520345,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+129,19471,MAKERS MARK MINI,10,50.0,126.83828063718066,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+130,17913,ELIJAH CRAIG TOASTED BARREL,6,750.0,126.71483324110093,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+131,19017,JEFFERSONS OCEAN AGED AT SEA,6,750.0,124.49692166630587,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+132,21068,PENELOPE FOUR GRAIN STRAIGHT BOURBON,6,750.0,124.41518171178163,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+133,19228,KNOB CREEK,6,1750.0,124.09513891763552,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+134,21211,REBEL KSBW 100PRF,6,1750.0,122.17942289336847,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+135,18103,EVAN WILLIAMS 1783 SMALL BATCH,6,1750.0,121.53061742277355,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+136,19006,JEFFERSONS RESERVE,6,750.0,120.19987629619371,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+137,922047,WELLER FULL PROOF SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,118.87286384642753,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+138,17830,EARLY TIMES 36 MO KY STR BOURBON PET,6,1750.0,116.64803020097054,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+139,20374,OLD FORESTER 1910,6,750.0,114.93672761832431,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+140,22151,WILD TURKEY 101 MINI,12,50.0,114.39257465443902,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+141,18116,EVAN WILLIAMS BLACK PET,12,750.0,112.91397026411866,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+142,20286,OLD CROW PET,12,750.0,111.55642230848254,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+143,17919,ELIJAH CRAIG SMALL BATCH,6,1750.0,110.09263076665216,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+144,18566,HENRY MCKENNA BOURBON,12,750.0,107.00109008269489,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+145,921251,1792 FULL PROOF KENTUCKY SAZERAC BARREL SELECT STRAIGHT BOUR,6,750.0,105.44581506744328,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+146,919068,JIM BEAM US SOCCER FEDERATION TRAY PACK,6,1750.0,102.43979356684963,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+147,18858,LARCENY,6,1750.0,100.51991661106337,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+148,919217,KIRKLAND SIGNATURE SMALL BATCH,12,1000.0,99.19425913059213,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+149,922041,WELLER ANTIQUE 107 SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,98.77180036195375,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+150,17917,ELIJAH CRAIG BARREL PROOF,6,750.0,97.90208862662105,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+151,922042,HA WELLER CYPB,6,750.0,96.97205971044163,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+152,27549,JIM BEAM RED STAG,24,375.0,96.51620286528325,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+153,17039,HEAVEN HILL BOTTLED-IN-BOND DOUBLE MASH,6,750.0,96.49608597146604,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+154,16814,BIB & TUCKER SMALL BATCH BOURBON AGED 6YR,6,750.0,95.16619614267331,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+155,22777,JIM BEAM PINEAPPLE,24,375.0,92.0193796486398,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+156,16087,EARLY TIMES BOTTLE IN BOND,12,750.0,90.77774045897783,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+157,19048,JIM BEAM DOUBLE OAK,12,750.0,86.92095477094625,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+158,24968,SAZERAC RYE 100PF,6,1000.0,85.5091523694818,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+159,22294,WHISTLEPIG 10YR BOURBON,6,750.0,84.39502400148709,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+160,24693,TRAVELLER FULL PROOF,12,750.0,83.92632030927362,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+161,17090,BULLEIT BOURBON 10YR,12,750.0,83.07124369225821,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+162,921539,STAGG SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,80.60543541030945,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+163,19239,KNOB CREEK 12YR,6,750.0,79.09438102676776,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+164,86873,SOUTHERN COMFORT 80PRF,12,750.0,78.50025816962741,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+165,17951,EVAN WILLIAMS BLACK MINI,8,50.0,78.09599601320042,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+166,21186,RABBIT HOLE HEIGOLD RYE BOURBON,6,750.0,77.75317028205716,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+167,20375,OLD FORESTER STATESMAN,6,750.0,77.74871686627198,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+168,18650,HORSE SOLDIER STRAIGHT BOURBON WHISKEY,6,750.0,77.06327712420948,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+169,19494,MAKERS MARK 46 CASK STRENGTH,6,750.0,76.47600335557466,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+170,917527,COOPERS CRAFT RESERVE KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,76.30273585360017,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+171,902447,MAKERS MARK WITH 2 ROCKS GLASSES 2026,3,1750.0,75.5813142206919,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+172,20369,OLD FORESTER 1870 WHISKY ROW SERIES,6,750.0,74.41542554289971,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+173,26814,STEEPLE RIDGE BOURBON,6,750.0,74.09907284307984,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+174,21986,WELLER RESERVE 7YR BOURBON,12,750.0,73.5685144627257,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+175,16580,BAKERS 7YR,6,750.0,72.0646009292931,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+176,18276,FIGHTING COCK BOURBON,12,750.0,71.85908303661859,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+177,21065,PENELOPE BOURBON TOASTED BARREL FINISH,6,750.0,70.80989913259273,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+178,21181,RABBIT HOLE CAVEHILL,6,750.0,67.38348078690277,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+179,16679,BASIL HAYDEN 10YR,6,750.0,65.4649552187522,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+180,926913,SOOH OLD FORESTER RYE 100PRF,12,750.0,64.14789415432818,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+181,21876,VERY OLD BARTON BOURBON CRAFTED 86PRF,12,750.0,64.09393636323442,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+182,22209,WOODFORD RESERVE MINI,10,50.0,63.847972156328815,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+183,17208,CEDAR RIDGE BOURBON MINI,6,50.0,63.552343392241724,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+184,16640,BARDSTOWN BOURBON ORIGIN SERIES HIGH WHEAT,6,750.0,63.477099368794335,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+185,16538,ANCIENT AGE 10 STAR BOURBON,6,1750.0,61.62213990708264,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+186,86503,HOWLER HEAD KSB BANANA,12,750.0,61.34011460151683,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+187,26130,MONTANA WHISKEY CO BOURBON,12,750.0,60.997509987819214,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+188,20372,OLD FORESTER 1897 WHISKY ROW SERIES,6,750.0,60.786726506738574,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+189,21184,RABBIT HOLE DARERINGER SHERY BOURBON CASK,6,750.0,60.090530278282245,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+190,18408,G & W BOURBON,6,1750.0,59.012184819921885,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+191,16510,AMERICA FIRST,6,750.0,57.53904745314229,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+192,85995,PENELOPE ARCHITECT BOURBON  FRENCH OAK STAVE FINISH,6,750.0,57.22304965685569,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+193,76335,BIB & TUCKER GOLD ROAST BOURBON,6,750.0,56.99208323365389,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+194,16651,BARDSTOWN BOURBON ORIGIN SERIES KENTUCKY STRAIGHT BOURBON WH,6,750.0,56.95205973122134,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+195,76549,ANGELS ENVY BOURBON,12,375.0,56.06788291352936,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+196,17210,CENTURY FARMS SINGLE BARREL STRAIGHT BOURBON WHISKEY,6,750.0,55.59598784752569,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+197,920379,HA OLD FORESTER BIRTHDAY BOURBON 2026,6,700.0,55.26770758928076,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+198,978191,ANGELS ENVY BUY THE BARREL,6,750.0,55.078810839790826,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+199,86834,REBEL ROOT BEER,6,750.0,53.240077240291924,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+200,921687,2XO AMERICAN OAK BARREL 100PRF,6,750.0,52.91198213666599,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+201,922036,HA WELLER ANTIQUE 107 BOURBON,12,750.0,52.771635013999315,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+202,21526,STILL AUSTIN THE MUSICIAN STRAIGHT BOURBON,6,750.0,51.267347298790604,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+203,18196,EZRA BROOKS SOUR MASH BOURBON,12,750.0,51.10450727982269,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+204,18341,FOUR ROSES SMALL BATCH,12,375.0,51.06625055450077,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+205,73082,GREEN RIVER HONEY FINISHED BOURBON,6,750.0,50.685050868844876,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+206,919564,MAKERS MARK PRIVATE SELECT BARREL BUY,6,750.0,49.74821304247406,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+207,919503,MAKERS MARK PRIVATE SELECT THE LOST RECIPE SERIES,6,700.0,49.488341451542105,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+208,17020,BOWMAN BROTHERS BOURBON,6,750.0,49.11647143692237,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+209,922044,HA WELLER FULL PROOF,6,750.0,48.39782592461936,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+210,921503,SMOKE WAGON DESERT COLT STRAIGHT BOURBON WHISKEY,12,750.0,48.09404867348803,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+211,921079,PENELOPE ESTATE COLLECTION 10YR SINGLE BARREL SELECT 2026 BT,3,750.0,46.96442117312417,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+212,17549,CROW 86,6,1750.0,44.578202149779294,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+213,18203,EZRA BROOKS 99PR BOURBON,6,1750.0,44.04895118129647,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+214,16682,BASIL HAYDEN,6,1750.0,43.494440136742234,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+215,18434,GREEN RIVER FULL PROOF BOURBON,6,750.0,43.43433710714203,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+216,21836,VERY OLD BARTON BOURBON 90PF,12,750.0,43.23454988143157,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+217,922340,WOODFORD RESERVE DOUBLE OAKED BARREL PROOF PERSONAL SELECTIO,6,750.0,43.16070840773536,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+218,15539,BUSHMILLS 12YR SINGLE MALT IRISH WHISKEY,6,750.0,43.08238501515339,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+219,19097,JIM BEAM SUNSHINE BLEND,12,750.0,42.4961352410931,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+220,21681,2XO FRENCH OAK,6,750.0,41.82680747141759,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+221,21096,PENELOPE CLASSIC SERIES KENTUCKY STRAIGHT BOURBON,6,750.0,40.774382860346186,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+222,18432,GREEN RIVER BOURBON,6,750.0,40.14593529492019,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+223,919220,KNOB CREEK LONGHORN LABEL,6,750.0,39.64945118722141,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+224,22319,YELLOWSTONE SMALL BATCH 6YR,6,750.0,39.51387900998312,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+225,19224,KNOB CREEK,12,375.0,39.34904831092775,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+226,22123,WILD TURKEY 81,6,1750.0,39.28286290735768,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+227,904328,HA ROCK HILL FARMS BOURBON,6,750.0,39.20289299140784,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+228,921509,SMOKE WAGON SMALL BATCH BOURBON WHISKEY,6,750.0,38.926328779892124,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+229,86623,ISAAC BOWMAN PORT FINISH BOURBON,6,750.0,38.577568986459575,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+230,18046,EVAN WILLIAMS GREEN LABEL,12,750.0,38.38862433730833,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+231,921443,HA 1792 12YR OLD BOURBON,6,750.0,37.4850697323659,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+232,21139,PENELOPE BARREL STRENGTH 7YR,6,750.0,37.12092160288909,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+233,18257,FIDDLER COMBINE BOURBON WHISKEY,6,750.0,36.7234914739618,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+234,18260,FIDDLER WHEATED BOURBON WHISKEY,6,750.0,36.036153398245936,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+235,17050,BROTHERS BOND STRAIGHT BOURBON WHISKEY,6,750.0,35.92770792974163,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+236,21941,FANCY CREEK SMALL BATCH BOURBON,6,750.0,35.16510861658482,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+237,18439,FRIENDS OF DOC HOLLIDAY,6,750.0,34.41827368166003,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+238,21629,TINCUP BOURBON WHISKEY,12,750.0,34.381717160515464,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+239,922049,WELLER RESERVE BOURBON SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,34.00230157795965,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+240,16917,BIRD DOG SELECT RESERVE BOURBON,6,750.0,32.42243592092177,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+241,916931,BARDSTOWN WHEATED SINGLE BARREL BTB,6,750.0,31.49221425862163,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+242,917659,DOUBLE BARREL BOURBON,12,750.0,31.49221425862163,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+243,18198,EZRA BROOKS KSBW 90,6,1750.0,31.274330223963023,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+244,18861,LARCENY BARREL PROOF,6,750.0,30.921557891927783,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+245,17552,CROW 86,12,750.0,30.399745740593627,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+246,21027,PEERLESS TOASTED KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,29.547496619473275,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+247,21384,SAM HOUSTON SMALL BATCH RESERVE BOURBON,6,750.0,29.140302696804834,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+248,21210,REBEL KSBW SMALL BATCH RESERVE,6,750.0,28.47523479702219,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+249,24560,TRUE AMERICAN BOURBON,12,750.0,28.457112797062212,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+250,918680,HOLLADAY SOFT RED WHEAT ONE BARREL BUY THE BARREL,6,750.0,28.0272397321418,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+251,17664,DOC HOLLIDAY BOURBON 7 YEARS,6,750.0,27.60670541074975,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+252,925651,SIR WINSTON WHEATED BOURBON,6,750.0,27.5589100542167,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+253,924514,IOWA DISTILLING COMPANY BOURBON CUSTOM LABEL,6,750.0,26.768382119828384,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+254,921511,SMOKE WAGON UNCUT UNFILTERED STRAIGHT BOURBON WHISKEY,6,750.0,26.75617891143373,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+255,27560,STRANAHANS COLORADO WHISKEY,6,750.0,26.346015033127678,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+256,18431,GREEN RIVER 1885 BOURBON,12,1000.0,26.327554267438074,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+257,921640,SOOH CM ARNDT HOURS,6,750.0,25.785100992283756,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+258,18259,FIDDLER BIG GREEN EGG BOURBON,6,750.0,24.744170725771053,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+259,28137,WIDOW JANE 10YR BOURBON WHISKEY,6,750.0,24.050716393735087,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+260,22349,WOODINVILLE STRAIGHT BOURBON 6 YO,6,750.0,24.042663217386163,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+261,19029,JIM BEAM BLACK,12,375.0,23.732177288491414,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+262,22120,WILD TURKEY 81,12,375.0,23.50661783891125,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+263,19045,JEFFERSONS RESERVE OLD RUM CASK,6,750.0,23.44415995429727,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+264,20495,OLD LOUISVILLE WHISKEY CO. STRAIGHT BOURBON SINGLE BARREL,6,750.0,23.01409373445875,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+265,916990,COLONY ACRES BOURBON,6,750.0,22.773574841785553,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+266,921485,SIR WINSTON STRAIGHT,6,750.0,22.749988095555,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+267,73588,YELLOWSTONE SPECIAL FINISHES COLLECTION - TOASTED STAVES,6,750.0,22.661675886319998,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+268,26678,REDWOOD EMPIRE PIPE DREAM BOURBON,6,750.0,22.436943518193715,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+269,922233,WOODFORD RESERVE DOUBLE OAKED,6,1000.0,22.04454998103514,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+270,16659,BASIL HAYDEN SUBTLE SMOKE,6,750.0,21.916665675435915,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+271,76295,BUCKHORN BLACK CHERRY WHISKEY,12,750.0,21.090414604473164,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+272,920318,OLD EZRA 7YR,6,750.0,20.99480950574775,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+273,18390,GARRISON BROTHERS SMALL BATCH STRAIGHT BOURBON,6,750.0,20.91673200556726,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+274,18982,JEFFERSONS BOURBON,6,1750.0,20.79472216085114,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+275,17092,BULLEIT BOURBON BARREL STRENGTH,6,750.0,20.655434184875208,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+276,923655,TYCOGA F CANCER,6,750.0,20.11243915178284,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+277,22122,WILD TURKEY 81,12,1000.0,19.30279775201256,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+278,86570,JOSEPH MAGNUS CIGAR BLEND BOURBON,6,750.0,18.880281213932726,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+279,918029,BUFFALO TRACE SP BOURBON BTB,12,1000.0,18.852701505349373,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+280,19139,CM JUDGE RICHARD SMALL BATCH STRAIGHT BOURBON WHISKY,6,750.0,18.473928526116,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+281,916444,EH TAYLOR JR SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,18.370458317529284,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+282,916647,BARDSTOWN KENTUCKY STRAIGHT WHISKEY SINGLE BARREL BTB,6,750.0,18.370458317529284,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+283,921529,STILL AUSTIN SINGLE BARREL BOURBON BTB,6,750.0,18.263554583307208,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+284,921164,HA BARDSTOWN BOURBON LOCHS OF JURA,6,750.0,18.165363429633512,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+285,916882,HA BOMBERGERS DECLARATION BOURBON,3,750.0,17.920190838490885,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+286,18637,BEN HOLLADAY RICKHOUSE PROOF BOURBON WHISKEY,6,750.0,17.768875324522693,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+287,22195,WIDOW JANE BABY JANE BOURBON,6,750.0,17.258926200428675,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+288,917211,CENTURY FARMS BOURBON WHISKEY - VP,12,750.0,17.14961276195437,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+289,21024,PEERLESS SMALL BATCH KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,17.133166267392845,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+290,18997,JEFFERSONS RESERVE PRITCHARD HILL CASK,6,750.0,17.019802678616074,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+291,918537,HA HEAVEN HILL GRAIN TO GLASS 3RD ED. WHEATED BOURBON,6,700.0,16.701268692638273,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+292,18512,HARD TRUTH SWEET MASH BOURBON,6,750.0,16.413998973002897,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+293,27666,BERNHEIM ORIGINAL WHEAT WHISKEY,6,750.0,16.406897401797288,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+294,918840,GREEN RIVER WHEATED BOURBON SINGLE BARREL BTB,6,750.0,16.27097736695451,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+295,922557,HA BIB & TUCKER 10 YEAR BOURBON,6,750.0,16.25998991624953,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+296,927798,BLACK TIE BOURBON,6,750.0,15.645591383670226,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+297,18636,HOLLADAY SOFT RED WHEAT RICKHOUSE PROOF,6,750.0,15.545773705525683,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+298,21636,BP TEMPLETON BOURBON SINGLE BARREL,6,750.0,15.416011126770062,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+299,76297,BUCKHORN PEACH,12,750.0,15.22489560413904,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+300,27590,SMOOTH AMBLER OLD SCOUT STRAIGHT BOURBON,6,750.0,14.9895533649365,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+301,17334,CHICKEN COCK KENTUCKY STRAIGHT BOURBON,6,750.0,14.964390781062432,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+302,25730,REDWOOD EMPIRE PIPE DREAM 101 BOURBON,6,750.0,14.848843935104535,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+303,919922,NEW RIFF 8YR BOURBON,6,750.0,14.845572171234023,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+304,22531,BULLEIT SINGLE MALT WHISKEY,6,750.0,14.66947907686988,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+305,18262,FIDDLER SOLOIST BOURBON,6,750.0,14.434099590033115,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+306,918384,SOOH FREY RANCH STRAIGHT BOURBON WHISKEY,6,750.0,13.868261394047838,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+307,86835,REBEL ROOT BEER MINI,12,50.0,13.804343443117661,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+308,18983,JEFFERSONS TROPICS,6,750.0,13.172194052637419,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+309,22404,BERNHEIM ORIGINAL WHEAT BARREL PROOF,3,750.0,13.165621839588177,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+310,916464,1792 BOTTLED IN BOND SAZERAC BARREL SELECT KENTUCKY STRAIGHT,6,750.0,12.98987564982977,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+311,921253,1792 SINGLE BARREL KENTUCKY STRAIGHT BOURBON SAZERAC BARREL,6,750.0,12.618736345548921,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+312,21202,REBEL KSBW 100 PROOF,12,375.0,12.54729427670489,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+313,76755,RD ONE DOUBLE FINISHED WITH OAK AND MAPLE BARRELS,6,750.0,12.498377982554514,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+314,16936,BARRELL BOURBON BATCH 38,6,750.0,12.358743615107187,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+315,17520,CLYDE MAYS STRAIGHT BOURBON,6,750.0,12.315778843436625,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+316,26970,WOODINVILLE STRAIGHT BOURBON,12,750.0,12.11721675097931,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+317,19083,JEFFERSONS RESERVE 8YR,6,750.0,11.870009061390519,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+318,73538,YELLOWSTONE SPECIAL FINISHES COLLECTION - RUM CASK,6,750.0,11.627741221360708,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+319,16242,REDWOOD EMPIRE BOTTLED IN BOND GRIZZLY BEAST BOURBON,6,750.0,11.534749119156954,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+320,22470,REDWOOD EMPIRE PIPE DREAM BOURBON CASK STRENGTH,6,750.0,11.527206284587253,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+321,924841,HA REDWOOD EMPIRE COL ARMSTRONG WHEATED BOURBON,6,750.0,11.241737144231069,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+322,16577,BAKERS HIGH RYE BOURBON,6,750.0,11.185163472519099,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+323,986725,HA MICHTERS 10YR OLD SINGLE BARREL BOURBON,3,750.0,11.10579161304614,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+324,22618,OLD 48 BOURBON,12,750.0,11.084422061838744,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+325,926737,SIR WINSTON BOURBON CUSTOM LABEL,6,750.0,11.042658760564546,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+326,926464,SOOH STRANAHANS BLUE PEAK,6,750.0,10.96564563833961,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+327,23561,WOODFORD RESERVE DOUBLE OAKED RYE,6,750.0,10.801026904106411,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+328,922616,HA BERNHEIM ORIGINAL WHEAT 20TH ANNIVERSARY,6,750.0,10.580720973929827,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+329,17058,BROWNE FAMILY SPIRITS STRAIGHT BOURBON WHISKEY,6,750.0,10.547228328306181,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+330,918385,SOOH FREY RANCH FARM STRENGTH STRAIGHT BOURBON WHISKEY UNCUT,6,750.0,10.388076603401508,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+331,20497,THE KENTUCKY SERIES BY OLD LOUISVILLE WHISKEY CO.,6,750.0,9.75475482614395,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+332,18371,FOUR ROSES SMALL BATCH SELECT,12,375.0,9.521350585208895,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+333,921523,HA 4TH OF JULY SMOKE WAGON STRAIGHT BOURBON WHISKEY,12,750.0,9.352124438135641,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+334,27928,JOSEPH MAGNUS STRAIGHT BOURBON,6,750.0,9.317944814579647,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+335,921083,PENELOPE PROJECT X 1964 COGNAC BTB,6,750.0,9.278482607021264,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+336,925485,HA WIDOW JANE THE VAULTS,6,750.0,9.032391537474366,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+337,17104,BLUE RUN REFLECTION 95 PROOF BOURBON,6,750.0,8.860091794485314,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+338,21432,STONESTREET FOUNDERS EDITION KENTUCKY STRAIGHT BOURBON WHISK,6,750.0,8.70806308228251,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+339,919441,HA LITTLE BOOK THE INFINITE,6,750.0,8.461601239854266,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+340,21503,SMOKE WAGON DESERT COLT STRAIGHT BOURBON WHISKEY,12,750.0,8.194728715696733,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+341,918628,HA HIGH WEST CASK COLLECTION WHISKEY FINISHED IN CABERNET SA,6,750.0,8.081348456501006,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+342,17910,ELIJAH CRAIG TOASTED BARREL,12,375.0,8.0508441021996,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+343,918629,HA HIGH WEST CASK COLLECTION CHARDONNAY FINISH,6,750.0,7.873053564655407,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+344,925753,HA HIGH WEST CASK COLLECTION SAUVIGNON BLANC FINISH,6,750.0,7.873053564655407,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+345,22340,BP WOODFORD RESERVE DOUBLE OAKED BARREL PROOF PERSONAL SELEC,6,750.0,7.785575191714791,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+346,921013,HA PEG LEG PORKER 8YR TN STRAIGHT BOURBON WHISKEY,6,750.0,7.446374480685407,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+347,28026,SMOOTH AMBLER CONTRADICTION BOURBON,6,750.0,7.401834778881736,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+348,21474,BENCHMARK NO 8 BOURBON PET,24,375.0,7.340752641663241,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+349,919947,LOST LANTERN UNITED STATES OF BOURBON 100 PROOF,6,750.0,7.071357344338643,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+350,22392,CHICKEN COCK DOUBLE OAK KENTUCKY WHISKEY,6,750.0,6.96497854048629,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+351,18926,JTS BROWN BOURBON,12,750.0,6.94589488208716,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+352,18270,FIRST WEST BY 15 STARS TOASTED OAK,6,750.0,6.9337526483775935,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+353,917037,HA OLD FITZGERALD 10 BIB SPRING 26 DECANTER,3,750.0,6.823313089368019,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+354,17338,CHICKEN COCK SMALL BATCH KENTUCKY STRAIGHT BOURBON,6,750.0,6.78648204390254,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+355,926508,STRAIGHT CORN WHISKEY,6,750.0,6.453328582612808,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+356,918265,HA 15 STARS PRIVATE STOCK 8 AND 15YR,6,750.0,6.082194997530044,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+357,18039,BARRELL FOUNDATION DOUBLE BARREL BOURBON,6,750.0,6.02049104512785,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+358,60182,HANDY SCHILLER MANHATTAN,6,750.0,6.018952322512201,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+359,17659,DOUBLE BARREL BOURBON,12,750.0,5.977965834522985,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+360,17527,COOPERS CRAFT RESERVE KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,5.9230121441525725,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+361,918261,HA FIDDLER TOASTED BOURBON,6,750.0,5.891469220421679,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+362,921636,TEMPLETON BOURBON SINGLE BARREL,6,750.0,5.891469220421679,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+363,922064,WILDCAT DISTILLING CO STRAIGHT BOURBON 2 YEARS,6,750.0,5.891469220421679,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+364,21509,SMOKE WAGON SMALL BATCH BOURBON WHISKEY,6,750.0,5.602148218273699,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+365,19110,JIM BEAM DEVILS CUT MINI,12,50.0,5.5613325696333185,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+366,86353,WOODS THROUGH THE WOODS STRAIGHT BOURBON,6,750.0,5.485559486622774,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+367,917658,DOUBLE BARREL BOURBON,12,375.0,5.248702376436937,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+368,928391,HA MICHTERS BARREL STRENGTH SOUR MASH,3,750.0,5.207372296139989,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+369,18048,EVAN WILLIAMS GREEN LABEL,6,1750.0,5.1526621166357875,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+370,16919,BIRD DOG SELECT RESERVE BOURBON MINI,6,50.0,5.093910536170795,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+371,921292,HA REMUS LOU GEHRIG RESERVE,3,750.0,4.959712956529606,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+372,21485,SIR WINSTON STRAIGHT,6,750.0,4.936383561943543,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+373,18267,FIRST WEST BY 15 STARS SMALL BATCH,6,750.0,4.917852129582703,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+374,919948,LOST LANTERN UNITED STATES OF BOURBON CASK STRENGTH,6,750.0,4.854866934940118,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+375,18269,FIRST WEST BY 15 STARS EXTRA AGED,6,750.0,4.734075139599012,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+376,22311,DUCKS UNLIMITED CERAMIC EDITION,6,750.0,4.623049132056469,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+377,927650,SOOH WYOMING WHISKEY SMALL BATCH BOURBON,6,750.0,4.609008124062267,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+378,21511,SMOKE WAGON UNCUT UNFILTERED STRAIGHT BOURBON WHISKEY,6,750.0,4.285297511723422,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+379,926782,SOOH WOODY CREEK DISTILLERS COLORADO STRAIGHT BOURBON,6,750.0,4.1702819957012265,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+380,921049,HA PENELOPE ESTATE COLLECTION FOUNDERS RESERVE 2026,3,750.0,4.161495177722363,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+381,18613,HIRSCH THE HORIZON BOURBON,6,750.0,3.8240103927812195,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+382,921321,HA RUSSELLS RESERVE 13 YR,6,750.0,3.7493080532207923,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+383,16725,BARRELL BOURBON BATCH 037,6,750.0,3.602402051953832,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+384,20318,OLD EZRA 7YR,6,750.0,3.5034859185078706,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+385,918407,G & W PRIVATE STOCK BOURBON,12,1000.0,3.405129669769439,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+386,972699,BLACKLAND PECAN BROWN SUGAR BOURBON,6,750.0,3.3666297967801704,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+387,994850,TRAVERSE CITY WHISKEY CO. AMERICAN CHERRY EDITION,6,750.0,3.333186216154885,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+388,25995,OID EZRA 7YR RYE,6,750.0,3.1865059143592114,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+389,18426,GENTLEMANS CUT BOURBON WHISKEY,6,750.0,3.020365568930578,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+390,903075,HA BLOOD OATH TRILOGY IV,1,750.0,2.9457346102108395,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+391,926804,HA REDEMPTION HIGH RYE 10YR BARREL PROOF,6,750.0,2.936520592270012,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+392,21025,PEERLESS HIGH RYE BOURBON,6,750.0,2.479916690686925,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+393,917259,HA CHARLES GOODNIGHT TEXAS STRAIGHT BOURBON,6,750.0,2.3380311095339104,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+394,997100,KINGS COUNTY DISTILLERY STRAIGHT BOURBON WHISKEY,6,750.0,2.135983795209639,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+395,924839,PEOPLE FOR PETS BOURBON,12,750.0,2.0094274547670965,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+396,16977,BARRELL BOURBON NEW YEAR 2027,6,750.0,1.963823073473893,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+397,924369,HA PEERLESS 10 YEAR OLD RESERVE BOURBON WHISKEY,6,750.0,1.855696521404253,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+398,997101,KINGS COUNTY DISTILLERY PEATED BOURBON,6,750.0,1.6683775733028576,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+399,976017,BLACKLAND TEXPRESSO WHISKEY,6,750.0,1.0497404752873876,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+400,919946,LOST LANTERN UNITED STATES OF BOURBON 1776 EDITION,6,750.0,0.9924764595504758,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+401,917210,CENTURY FARMS STRAIGHT BOURBON WHISKEY,6,750.0,0.9622621023467719,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+402,976288,DEXTER THREE WOOD STRAIGHT BOURBON WHISKEY,12,750.0,0.8331795673823984,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+403,15314,WHISTLEPIG 6YR PIGGYBACK BOURBON MINI,1,50.0,0.7201300089718565,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+404,922325,WHISKEY JYPSI TRIBUTE DOUBLE BARREL,6,750.0,0.679024902513046,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+405,926670,HEAVENS DOOR STRAIGHT BOURBON REVIVAL WHISKEY,6,750.0,0.6021594358316243,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+406,921269,RIEGER STRAIGHT BOURBON WHISKEY,6,750.0,0.5891469220421679,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+407,923886,HA HORSE SOLDIER 250TH AMERICA LIBERTY BOURBON,5,750.0,0.5510792173921785,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+408,917673,HA DOUBLE EAGLE VERY RARE,1,750.0,0.44086337391374286,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+409,985623,DRIFTLESS GLEN PORT FINISHED BOURBON BUY THE BARREL,6,750.0,0.37113930428085057,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+410,76298,BUCKHORN PEACH MINI,10,50.0,0.35820734023208844,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+411,916914,BOONDOCKS 6YR KENTUCKY STRAIGHT BOURBON WHISKY,6,750.0,0.3306475304353071,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+412,919981,HA OFC BOURBON 2004,1,750.0,0.2777265224607995,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release
+413,76296,BUCKHORN BLACKCHERRY MINI,10,50.0,0.26001618655839376,predicted_net_bottles,season_1,ranking,2026-11,retrospective_post_release

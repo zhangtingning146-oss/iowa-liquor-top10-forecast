@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,p_top10,lo80,median,hi80,score,score_type,model,purpose,target_month,forecast_type
+1,39492,NEW AMSTERDAM PINK WHITNEY,12,750.0,0.94,1372.9432440361188,2716.211213035794,3210.184820470836,0.94,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+2,40053,DEEP EDDY LEMON,12,750.0,0.94,1258.4739969519258,2012.0106941571921,2251.8968995371565,0.94,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+3,39422,NEW AMSTERDAM PINK WHITNEY MINI,12,50.0,0.9325,1610.6906315913582,4625.736415721895,5135.54221949194,0.9325,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+4,39232,NEW AMSTERDAM PINK WHITNEY MINI CLEAR-SHRINK,12,50.0,0.9225,1171.1974146121195,3140.0409693814277,3540.411488078378,0.9225,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+5,76843,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,12,750.0,0.9125,1078.1957707955942,1627.83844067885,2356.1386647051363,0.9125,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+6,76501,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,12,750.0,0.91,1211.9230370410917,4749.782263293408,6649.261559647718,0.91,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+7,41692,UV BLUE RASPBERRY,6,1750.0,0.8375,996.1842243951575,1330.769216196007,1516.8670298605782,0.8375,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+8,77683,SMIRNOFF KISSED CARAMEL,12,750.0,0.645,411.761561446867,1339.0512377487544,2559.438224104698,0.645,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+9,39382,NEW AMSTERDAM PINK WHITNEY,24,375.0,0.64,825.9756050584767,1149.9465868834286,1437.482408937777,0.64,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+10,77847,SMIRNOFF VANILLA,12,750.0,0.565,211.0820813725838,1141.759972257142,1974.4618125124257,0.565,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release

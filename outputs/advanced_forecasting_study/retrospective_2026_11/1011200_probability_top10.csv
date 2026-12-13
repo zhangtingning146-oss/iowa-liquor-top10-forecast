@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,p_top10,lo80,median,hi80,score,score_type,model,purpose,target_month,forecast_type
+1,19476,MAKERS MARK,12,750.0,0.8475,1934.9964196242354,5641.304770448422,6387.358209830238,0.8475,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+2,18006,BUFFALO TRACE BOURBON,12,750.0,0.8425,1740.160395527672,5665.3065212718075,9699.484030902862,0.8425,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+3,19066,JIM BEAM,12,750.0,0.84,1477.3087563134745,5550.025483927366,6987.721941480376,0.84,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+4,19064,JIM BEAM,24,375.0,0.8325,1515.3236652672724,6721.0315459834055,7850.721982413652,0.8325,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+5,17206,CEDAR RIDGE BOURBON,6,750.0,0.7675,1415.269201030888,4236.087142041503,6827.854530364993,0.7675,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+6,19061,JIM BEAM MINI,12,50.0,0.7325,1593.807810364232,3611.2014680258035,3985.0691124805553,0.7325,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+7,22215,WOODFORD RESERVE,12,750.0,0.69,1716.573921096891,3229.867219181052,4096.025425289203,0.69,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+8,19067,JIM BEAM,12,1000.0,0.615,1754.6028454531533,2880.1532054052127,3159.6363589944167,0.615,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+9,19062,JIM BEAM,48,100.0,0.5325,1667.4656423690888,2746.9990183686627,3183.5024313524646,0.5325,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+10,18352,FOUR ROSES BOURBON,12,750.0,0.4675,1664.093911079987,2611.080497267346,3171.6448719952728,0.4675,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release

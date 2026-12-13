@@ -1,0 +1,236 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,39422,NEW AMSTERDAM PINK WHITNEY MINI,12,50.0,3.6517474154395986,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+2,76501,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,12,750.0,3.6517474154395986,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+3,39232,NEW AMSTERDAM PINK WHITNEY MINI CLEAR-SHRINK,12,50.0,3.34006371080319,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+4,39492,NEW AMSTERDAM PINK WHITNEY,12,750.0,2.986293103843161,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+5,40053,DEEP EDDY LEMON,12,750.0,2.1608042817263753,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+6,77683,SMIRNOFF KISSED CARAMEL,12,750.0,1.619722471279491,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+7,76843,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,12,750.0,1.4716564369353045,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+8,41692,UV BLUE RASPBERRY,6,1750.0,1.2663512186087185,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+9,39382,NEW AMSTERDAM PINK WHITNEY,24,375.0,0.691959243403474,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+10,77740,SMIRNOFF RASPBERRY,12,750.0,0.29522253832179846,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+11,77847,SMIRNOFF VANILLA,12,750.0,0.2379846974885545,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+12,41694,UV BLUE RASPBERRY,12,1000.0,-0.0006038121274382965,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+13,77632,SMIRNOFF BLUEBERRY,12,750.0,-0.47670831189238616,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+14,77858,SMIRNOFF WHIPPED CREAM,12,750.0,-0.48646466464125604,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+15,77956,"SMIRNOFF RED, WHITE & BERRY",12,750.0,-0.7969385800880283,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+16,57555,BLUE OX DILLD UP,12,750.0,-1.7460015069469164,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+17,77842,SMIRNOFF STRAWBERRY,12,750.0,-2.331777695117537,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+18,77741,SMIRNOFF RASPBERRY,12,1000.0,-3.0504699099170436,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+19,77637,SMIRNOFF CHERRY,12,750.0,-3.2603449159450433,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+20,76830,SMIRNOFF BLUE RASPBERRY LEMONADE,12,750.0,-3.2977785225545944,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+21,65922,NEW AMSTERDAM PINK WHITNEY PET,12,750.0,-3.4178357128454535,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+22,39381,NEW AMSTERDAM PINK WHITNEY,24,200.0,-3.4426398531451605,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+23,40594,NEW AMSTERDAM PEACH,12,750.0,-3.4513416982968597,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+24,41693,UV BLUE RASPBERRY,12,750.0,-3.5930025444890976,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+25,77848,SMIRNOFF VANILLA,12,1000.0,-3.6113136082733965,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+26,41604,UV GRAPE,12,750.0,-3.6743640304950853,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+27,39678,NEW AMSTERDAM VANILLA,12,750.0,-3.6826005820566428,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+28,40500,MCCORMICK APPLE VODKA USE CODE 71492,48,200.0,-3.749568903249149,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+29,40593,NEW AMSTERDAM PEACH,24,375.0,-3.760329630881288,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+30,39824,WESTERN SON BLUEBERRY VODKA,6,750.0,-3.7946258644704227,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+31,71566,360 MADAGASCAR VANILLA VODKA DSS,12,750.0,-3.7995253415065107,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+32,71554,360 HUCKLEBERRY VODKA DSS,12,750.0,-3.8337621097541237,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+33,71573,360 SORRENTO LEMON VODKA DSS,12,750.0,-3.8337621097541237,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+34,948013,SKYY INFUSIONS RASPBERRY - USE CODE 940813,12,750.0,-3.8337621097541237,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+35,972124,SKYY INFUSIONS SPICY MANGO,12,750.0,-3.8337621097541237,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+36,940528,MCCORMICK PEACH FLAVORED VODKA,48,200.0,-3.8404427307353584,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+37,71549,360 BING CHERRY VODKA DSS,12,750.0,-3.8473295061905053,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+38,77994,"SMIRNOFF RED, WHITE & BERRY",6,1750.0,-3.8539429230802775,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+39,78034,SMIRNOFF RASPBERRY,12,375.0,-3.8539429230802775,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+40,77955,"SMIRNOFF RED, WHITE & BERRY MINI",12,50.0,-3.8940057190878408,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+41,41691,UV BLUE RASPBERRY MINI,12,50.0,-3.9059521540665787,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+42,76491,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,24,375.0,-3.9059521540665787,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+43,77709,SMIRNOFF PEACH,12,750.0,-3.917604594563939,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+44,40193,NEW AMSTERDAM PINEAPPLE,12,750.0,-3.9310386009929754,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+45,40327,DEEP EDDY RUBY RED GRAPEFRUIT,12,750.0,-3.9310386009929754,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+46,40331,DEEP EDDY SWEET TEA,12,750.0,-3.9310386009929754,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+47,78133,SMIRNOFF PINK LEMONADE,12,750.0,-3.9310386009929754,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+48,40359,BURNETTS STRAWBERRY BANANA,12,750.0,-3.9767342113546227,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+49,77674,SMIRNOFF GREEN APPLE,12,750.0,-3.9820179822756643,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+50,78071,SMIRNOFF ZERO SUGAR INFUSION CUCUMBER & LIME,12,750.0,-3.9820179822756643,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+51,77698,SMIRNOFF ORANGE,12,750.0,-3.9941436149430083,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+52,78129,SMIRNOFF PINK LEMONADE,6,1750.0,-3.9941436149430083,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+53,41704,UV RED CHERRY,12,750.0,-3.9941641974373785,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+54,940190,NEW AMSTERDAM PINEAPPLE,48,100.0,-3.997189642736613,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+55,940591,NEW AMSTERDAM PEACH,48,100.0,-3.997189642736613,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+56,77988,SMIRNOFF SPICY TAMARIND,12,750.0,-4.00180007578665,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+57,78073,SMIRNOFF ZERO SUGAR INFUSION STRAWBERRY & ROSE,12,750.0,-4.00180007578665,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+58,33365,SVEDKA RASPBERRY VODKA MINI,12,50.0,-4.0089583195957035,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+59,76831,SMIRNOFF BLUE RASPBERRY MINI,12,50.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+60,77647,SMIRNOFF CITRUS,12,750.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+61,77648,SMIRNOFF CITRUS,12,1000.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+62,77681,SMIRNOFF KISSED CARAMEL MINI,12,50.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+63,77699,SMIRNOFF ORANGE,12,1000.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+64,77843,SMIRNOFF STRAWBERRY,12,1000.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+65,77852,SMIRNOFF WATERMELON,12,750.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+66,77900,SMIRNOFF SOURS BERRY LEMON,12,750.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+67,78128,SMIRNOFF PINK LEMONADE MINI,12,50.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+68,935543,KETEL ONE ORANJE,12,750.0,-4.019230061869405,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+69,36618,NEW AMSTERDAM RASPBERRY,12,750.0,-4.025450238498911,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+70,76500,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA MINI,1,50.0,-4.0503862753346604,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+71,40152,DEEP EDDY CRANBERRY,12,750.0,-4.057367067969018,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+72,40598,NEW AMSTERDAM RED BERRY PET,24,375.0,-4.0685391528442825,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+73,40592,NEW AMSTERDAM PEACH,24,200.0,-4.076195613687923,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+74,41413,BURNETTS PINEAPPLE,12,750.0,-4.082121652220131,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+75,41703,UV RED CHERRY MINI,12,50.0,-4.082121652220131,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+76,33937,PEARL CUCUMBER,12,1000.0,-4.0883212463552665,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+77,36576,SVEDKA BLUE RASPBERRY,12,750.0,-4.0883212463552665,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+78,39322,DEEP EDDY LIME FLAVORED VODKA,12,750.0,-4.0883212463552665,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+79,41681,UV RED CHERRY,6,1750.0,-4.0883212463552665,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+80,39725,NEW AMSTERDAM LEMON,12,750.0,-4.093625599770679,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+81,102748,SVEDKA PEACH VODKA MINI,12,50.0,-4.095977707198909,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+82,102452,NEW AMSTERDAM PINK WHITNEY BUCKET MINI,1,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+83,102749,SVEDKA BANANA VODKA MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+84,102750,SVEDKA CITRON VODKA MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+85,102751,SVEDKA BLACKBERRY VODKA MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+86,33353,SVEDKA BANANA VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+87,33359,SVEDKA BLACKBERRY VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+88,33376,SVEDKA STRAWBERRY VODKA MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+89,33403,DIRTY DILL BLOODY MARY,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+90,33404,DIRTY DILL BLOODY MARY MINI,1,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+91,33405,DIRTY DILL SPICY PICKLE,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+92,33406,DIRTY DILL SPICY PICKLE MINI,1,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+93,33567,SVEDKA PEACH,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+94,33658,SVEDKA MANGO PINEAPPLE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+95,33660,SVEDKA MANGO PINEAPPLE,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+96,33663,SVEDKA STRAWBERRY LEMONADE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+97,33665,SVEDKA STRAWBERRY LEMONADE,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+98,34031,ABSOLUT CITRON MINI,10,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+99,34702,PEARL POMEGRANATE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+100,34812,SVEDKA RASPBERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+101,34823,SVEDKA CLEMENTINE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+102,34839,SVEDKA CITRON,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+103,34958,THREE OLIVES VANILLA VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+104,35179,PEARL BLUEBERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+105,35244,SVEDKA CLEMENTINE,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+106,35527,BAKON,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+107,35699,PEARL CUCUMBER,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+108,35961,PEARL RASPBERRY VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+109,36034,PEARL PEACH,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+110,36578,SVEDKA BLUE RASPBERRY,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+111,36606,DEEP EDDY ORANGE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+112,36617,NEW AMSTERDAM RASPBERRY PET,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+113,37302,SVEDKA CHERRY LIMEADE VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+114,37780,CM DRAGON FANDANGO VODKA PINEAPPLE AND PAPAYA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+115,37781,CM DRAGON FANDANGO VODKA  BERRY,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+116,37782,CM DRAGON FANDANGO VODKA MANGO AND PASSION FRUIT,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+117,38162,DEEP EDDY PINEAPPLE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+118,38375,SWELL PICKLE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+119,38458,DIRTY DILL DILL PICKLE,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+120,38459,DIRTY DILL DILL PICKLE MINI,1,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+121,38544,DEEP EDDY ESPRESSO VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+122,38547,DEEP EDDY ESPRESSO VODKA MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+123,39202,WESTERN SON STRAWBERRY,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+124,39225,NEW AMSTERDAM TANGERINE MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+125,39228,NEW AMSTERDAM TANGERINE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+126,39283,NEW AMSTERDAM PASSION FRUIT FLAVORED VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+127,39300,REVELTON HONEY VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+128,39320,DEEP EDDY LIME MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+129,39374,BLUE ICE AMERICAN HUCKLEBERRY VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+130,39419,NEW AMSTERDAM WATERMELON PET,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+131,39420,NEW AMSTERDAM WATERMELON,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+132,39423,NEW AMSTERDAM PINK WHITNEY,12,1000.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+133,39424,NEW AMSTERDAM PINK WHITNEY,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+134,39500,WESTERN SON RASPBERRY MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+135,39502,WESTERN SON RASPBERRY,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+136,39577,NORTH FORTY RASPBERRY VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+137,39611,NORTH FORTY VANILLA VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+138,39650,WESTERN SON LIME MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+139,39675,NEW AMSTERDAM VANILLA MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+140,39679,NEW AMSTERDAM VANILLA,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+141,39680,DEEP EDDY RUBY RED GRAPEFRUIT MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+142,39694,PRAIRIE ORGANIC CUCUMBER VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+143,39699,NORTH FORTY PEACH VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+144,39704,WESTERN SON PRICKLY PEAR MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+145,39705,WESTERN SON BLUEBERRY MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+146,39706,WESTERN SON WATERMELON MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+147,39707,WESTERN SON WATERMELON,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+148,39752,CALIBER CITRUS VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+149,39753,CALIBER CITRUS VODKA,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+150,39770,UV CAKE MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+151,39826,WESTERN SON CUCUMBER,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+152,39842,WESTERN SON PRICKLY PEAR,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+153,39865,UV BLUE RASPBERRY,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+154,39916,NEW AMSTERDAM APPLE,24,200.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+155,39917,NEW AMSTERDAM APPLE PET,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+156,39918,NEW AMSTERDAM APPLE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+157,39922,DEEP EDDY PEACH,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+158,40047,NEW AMSTERDAM GRAPEFRUIT MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+159,40048,NEW AMSTERDAM GRAPEFRUIT,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+160,40055,DEEP EDDY LEMON,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+161,40070,NEW AMSTERDAM MANGO,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+162,40071,NEW AMSTERDAM MANGO,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+163,40126,BURNETTS MANGO PINEAPPLE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+164,40189,NEW AMSTERDAM PINEAPPLE MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+165,40191,NEW AMSTERDAM PINEAPPLE,24,200.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+166,40192,NEW AMSTERDAM PINEAPPLE,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+167,40289,NEW AMSTERDAM COCONUT,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+168,40313,NEW AMSTERDAM PEACH,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+169,40329,DEEP EDDY RUBY RED GRAPEFRUIT,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+170,40528,MCCORMICK PEACH VODKA,48,200.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+171,40590,NEW AMSTERDAM PEACH MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+172,40597,NEW AMSTERDAM RED BERRY PET,24,200.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+173,40599,NEW AMSTERDAM RED BERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+174,40656,360 HUCKLEBERRY USE CODE 71554,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+175,40804,SKYY INFUSIONS CITRUS,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+176,40813,SKYY INFUSIONS RASPBERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+177,41019,360 DOUBLE CHOCOLATE USE CODE 71551,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+178,41209,FIREFLY SWEET TEA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+179,41299,BURNETTS CHERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+180,41316,BURNETTS RASPBERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+181,41320,BURNETTS WATERMELON,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+182,41326,BURNETTS CITRUS,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+183,41360,UV PINK LEMONADE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+184,41467,360 SORRENTO LEMON FLAVORED VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+185,41625,UV GRAPE,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+186,41688,UV BLUE RASPBERRY PET,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+187,41696,UV GREEN APPLE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+188,41705,UV RED CHERRY,12,1000.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+189,41707,PHILLIPS LIME VODKA,12,1000.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+190,41940,360 MADAGASCAR VANILLA USE CODE 71566,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+191,41941,360 BING CHERRY FLAVORED VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+192,41943,360 GEORGIA PEACH USE CODE 71563,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+193,41989,UV CAKE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+194,42009,UV CAKE,6,1750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+195,42079,UV CAKE,12,1000.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+196,57549,BLUE OX DILLD UP MINI,1,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+197,59345,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA BOX MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+198,62909,MIDNIGHT BEAN MARTINI,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+199,66889,SKYY INFUSIONS VANILLA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+200,71551,360 DOUBLE CHOCOLATE VODKA DSS,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+201,71563,360 GEORGIA PEACH VODKA DSS,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+202,72124,SKYY INFUSIONS SPICY MANGO,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+203,75197,KINKY ALOHA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+204,75198,KINKY BLUE,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+205,75210,KINKY PINK,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+206,75221,KINKY GREEN,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+207,75230,KINKY RED,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+208,75264,KINKY FRUIT PUNCH,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+209,76492,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,24,375.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+210,76669,PEARL VANILLA BEAN,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+211,76842,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA MINI,1,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+212,78378,KILLR VODKA PINK LEMONADE MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+213,78379,KILLR VODKA BANANA CREAM MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+214,78417,KILLR VODKA WHIPPED CREAM MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+215,904759,BURNETTS STRAWBERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+216,904761,SOOH BURNETTS MANGO,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+217,904803,VEEV ACAI,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+218,933900,PEARL GRAPE,12,1000.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+219,937780,DRAGON FANDANGO VODKA PINEAPPLE AND PAPAYA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+220,937782,DRAGON FANDANGO VODKA MANGO AND PASSION FRUIT,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+221,937791,REVELTON HONEY VODKA MINI PET,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+222,938802,SKYY INFUSIONS ESPRESSO,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+223,939301,REVELTON HONEY VODKA MINI,6,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+224,940067,SOOH NEW AMSTERDAM MANGO MINI,12,50.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+225,940082,SOOH ST GEORGE GREEN CHILE VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+226,940083,SOOH ST GEORGE CALIFORNIA CITRUS VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+227,940339,SOOH CROP MEYER LEMON VODKA,6,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+228,940465,SKYY INFUSIONS WILD STRAWBERRY VODKA,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+229,940800,SKYY INFUSIONS CHERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+230,940831,SKYY INFUSIONS BLOOD ORANGE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+231,941060,BURNETTS PINK LEMONADE,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+232,941294,SOOH BURNETTS PEACH,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+233,941467,360 SORRENTO LEMON,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+234,941702,SOOH UV ORANGE,12,1000.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release
+235,941941,360 BING CHERRY,12,750.0,-4.113407693281664,relative_rank_score,rank_edge,membership,2026-11,retrospective_post_release

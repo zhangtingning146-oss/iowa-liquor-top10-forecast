@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,19064,JIM BEAM,24,375.0,3.6659271539808485,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+2,18006,BUFFALO TRACE BOURBON,12,750.0,3.272207551558979,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+3,19066,JIM BEAM,12,750.0,2.864139445838245,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+4,19476,MAKERS MARK,12,750.0,2.8000288545145096,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+5,17206,CEDAR RIDGE BOURBON,6,750.0,1.8573565777261078,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+6,19061,JIM BEAM MINI,12,50.0,1.3304395212570634,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+7,22215,WOODFORD RESERVE,12,750.0,0.5007757309314784,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+8,17086,BULLEIT BOURBON,12,750.0,-0.2444614986902935,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+9,19067,JIM BEAM,12,1000.0,-0.2483097203494956,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+10,19062,JIM BEAM,48,100.0,-0.2811803476130075,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release

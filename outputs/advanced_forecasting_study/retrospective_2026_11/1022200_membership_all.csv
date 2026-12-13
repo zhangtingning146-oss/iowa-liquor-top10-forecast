@@ -1,0 +1,386 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,88296,PATRON SILVER,12,750.0,4.010108656473491,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+2,89120,CAZADORES REPOSADO,24,375.0,3.3096973345531397,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+3,87402,JOSE CUERVO ESPECIAL SILVER,48,200.0,2.5680073623269677,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+4,89121,CAZADORES REPOSADO,12,750.0,1.810148517457398,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+5,89155,DON JULIO REPOSADO,12,375.0,1.722757968988909,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+6,89154,DON JULIO REPOSADO,6,750.0,1.4302927345637106,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+7,88294,PATRON SILVER,12,375.0,1.1208655940500953,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+8,87619,ESPOLON BLANCO,12,750.0,1.0677362042521141,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+9,88371,TEREMANA BLANCO TEQUILA,6,750.0,0.763805993233735,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+10,87485,DON JULIO BLANCO,6,750.0,0.538199480787663,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+11,87280,CASAMIGOS BLANCO,6,750.0,-0.5135578797349389,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+12,88459,ESPOLON REPOSADO,12,375.0,-0.5749076374694655,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+13,988063,MEMBERS MARK SILVER TEQUILA,6,1750.0,-0.7409224898590655,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+14,88186,OLMECA ALTOS PLATA,6,750.0,-0.9456674764201609,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+15,87103,ASTRAL BLANCO TEQUILA,6,750.0,-1.0483749979231383,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+16,87380,CORAZON DE AGAVE BLANCO,6,750.0,-1.125394929919792,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+17,89286,ESPOLON REPOSADO,12,750.0,-1.2421803698834224,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+18,85788,LALO TEQUILA BLANCO,6,750.0,-1.452877485384227,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+19,88548,HORNITOS PLATA,12,750.0,-2.000357412449912,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+20,87647,EXOTICO BLANCO,12,1000.0,-2.1963055654415116,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+21,88372,TEREMANA REPOSADO TEQUILA,6,750.0,-2.3014743446098964,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+22,89468,LUNAZUL REPOSADO,12,750.0,-2.507544338707476,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+23,87510,1800 SILVER,12,750.0,-2.5770347910640172,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+24,88354,TEREMANA BLANCO TEQUILA,12,375.0,-2.9538435537585115,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+25,985534,KIRKLAND SIGNATURE REPOSADO TEQUILA,12,1000.0,-2.957128366562424,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+26,87306,CAZADORES BLANCO,12,750.0,-3.0525728116204403,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+27,985532,KIRKLAND SIGNATURE BLANCO TEQUILA,6,1750.0,-3.123792047350426,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+28,87484,DON JULIO BLANCO,12,375.0,-3.1635157355156944,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+29,88018,LUNAZUL BLANCO,12,750.0,-3.1656032921957404,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+30,88369,TEREMANA REPOSADO TEQUILA,12,375.0,-3.1770591334579663,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+31,64933,1800 COCONUT,12,750.0,-3.213572265622011,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+32,89204,1800 TEQUILA REPOSADO,12,375.0,-3.2598992383217227,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+33,89177,CASAMIGOS REPOSADO,6,750.0,-3.466278021806012,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+34,89200,DON JULIO 70TH ANNIVERSARY,6,750.0,-3.77159745377946,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+35,88036,MARGARITAVILLE SILVER TEQUILA,12,750.0,-3.9132974258741435,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+36,87615,ESPOLON BLANCO,12,375.0,-4.1129769357114805,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+37,985098,KIRKLAND SIGNATURE CRISTALINO,12,1000.0,-4.152033877981774,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+38,984679,HA TEQUILA OCHO REPOSADO BARREL PROOF,6,750.0,-4.182610934957156,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+39,87304,CAZADORES BLANCO,24,375.0,-4.243820999877451,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+40,87509,1800 SILVER,12,375.0,-4.293077509100652,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+41,987360,HA CLASE AZUL PLATA,6,750.0,-4.301258776581984,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+42,987779,HA CLASE AZUL GOLD TEQUILA,3,750.0,-4.319440478824383,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+43,87401,JOSE CUERVO ESPECIAL SILVER MINI,12,50.0,-4.360028340070703,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+44,989290,KIRKLAND SIGNATURE TEQUILA ANEJO,12,1000.0,-4.422315644515297,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+45,88731,LUNAZUL REPOSADO,12,375.0,-4.438301118648669,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+46,984700,MEMBERS MARK TEQUILA ANEJO,12,1000.0,-4.465888602061213,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+47,88285,PATRON SILVER 100ML,12,100.0,-4.489596512000564,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+48,89836,HORNITOS REPOSADO,12,750.0,-4.541756757637554,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+49,89626,PATRON REPOSADO,12,750.0,-4.611178977100451,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+50,87586,EL JIMADOR SILVER,12,750.0,-4.627811108547743,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+51,87643,FAMILIA CAMARENA SILVER,12,750.0,-4.6376849119873,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+52,89175,DON JULIO ANEJO,6,750.0,-4.643085162680746,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+53,87282,CASAMIGOS BLANCO,12,375.0,-4.675661905139981,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+54,87646,EXOTICO BLANCO,12,750.0,-4.675661905139981,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+55,89174,DON JULIO ANEJO,12,375.0,-4.675661905139981,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+56,89445,EXOTICO REPOSADO,12,1000.0,-4.675661905139981,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+57,89496,MARGARITAVILLE GOLD TEQUILA,12,750.0,-4.675661905139981,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+58,984953,MEMBERS MARK TEQUILA REPOSADO,12,750.0,-4.684920408908434,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+59,87369,CODIGO 1530 TEQUILA BLANCO,6,750.0,-4.707276528853159,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+60,88355,TEREMANA BLANCO TEQUILA,6,1000.0,-4.707276528853159,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+61,89584,MILAGRO REPOSADO,12,375.0,-4.710804843889312,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+62,989235,CORAZON REPOSADO BUY THE BARREL,6,750.0,-4.721571630641192,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+63,88290,PATRON SILVER,12,200.0,-4.72236680123107,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+64,87416,JOSE CUERVO TRADICIONAL BLANCO,12,750.0,-4.724170397453305,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+65,87507,1800 SILVER,24,200.0,-4.730944634092324,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+66,84946,MILAGRO REPOSADO,24,200.0,-4.732114604171384,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+67,89242,CORRALEJO REPOSADO,6,750.0,-4.753669597926252,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+68,88095,MI CAMPO BLANCO,12,750.0,-4.774223420592493,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+69,89610,OLMECA ALTOS REPOSADO,6,750.0,-4.78680725568835,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+70,89838,HORNITOS REPOSADO,6,1750.0,-4.787947903930389,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+71,87482,DON JULIO BLANCO MINI,6,50.0,-4.795429639836531,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+72,90138,ESPOLON REPOSADO,12,200.0,-4.801779374166981,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+73,88533,MI CAMPO REPOSADO,12,750.0,-4.8060640565309045,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+74,85733,PATRON EL CIELO,6,700.0,-4.8346540896899945,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+75,89501,MARGARITAVILLE GOLD TEQUILA,48,100.0,-4.8346540896899945,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+76,964931,1800 COCONUT,24,200.0,-4.8346540896899945,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+77,984436,TEQUILA PASION REPOSADO,6,700.0,-4.8346540896899945,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+78,984438,TEQUILA PASION BLANCO,6,700.0,-4.8346540896899945,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+79,990001,PATRON REPOSADO BARREL SELECT TOP GOLF,12,750.0,-4.8346540896899945,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+80,88841,HORNITOS BLACK BARREL,12,750.0,-4.835831385920356,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+81,89578,MONTEZUMA GOLD TEQUILA,6,1750.0,-4.835831385920356,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+82,987407,JOSE CUERVO ESPECIAL SILVER FLASK,48,100.0,-4.835831385920356,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+83,990000,PATRON REPOSADO BARREL SELECT LONGHORN,12,750.0,-4.835831385920356,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+84,988687,PATRON REPOSADO BARREL SELECT,12,750.0,-4.836119605811058,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+85,88116,MILAGRO SILVER,6,750.0,-4.836252730746801,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+86,84520,PATRON SILVER MINI,6,50.0,-4.849881485276102,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+87,85174,GRAN CORAMINO REPOSADO TEQUILA,6,750.0,-4.850084200983392,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+88,88024,LUNAZUL BLANCO,12,375.0,-4.850084200983392,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+89,86239,LA GRITONA REPOSADO TEQUILA,12,750.0,-4.850647770963636,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+90,100104,HERRADURA ULTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+91,64955,DULCE VIDA PINEAPPLE JALAPENO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+92,67032,TANTEO JALAPENO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+93,67174,TANTEO HABANERO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+94,69888,MARGARITAVILLE SILVER TEQUILA,48,100.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+95,78401,HORNITOS PINEAPPLE,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+96,78541,TEQUILA TRAVESURAS WATERMELON & SPEARMINT,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+97,78542,TEQUILA TRAVESURAS SPICY MANGO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+98,82495,ASTRAL BLANCO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+99,82496,ASTRAL BLANCO MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+100,82497,ASTRAL REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+101,82498,ASTRAL REPOSADO MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+102,84459,DON JULIO 70TH ANNIVERSARY MINI,1,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+103,84502,DOS HOMBRES BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+104,84518,PATRON ANEJO MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+105,84519,PATRON REPOSADO MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+106,84627,DON JULIO 70TH ANNIVERSARY,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+107,84654,DAMA FORTUNA TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+108,84656,SIETE LEGUAS 47 BLANCO TEQUILA,6,700.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+109,84662,HORNITOS ANEJO RESERVE,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+110,84666,ESPOLON ANEJO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+111,84704,ALIDA TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+112,84705,ALIDA TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+113,84789,EL MEXICANO BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+114,84791,EL MEXICANO REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+115,84826,TEREMANA ANEJO TEQUILA,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+116,84934,MI CAMPO BLANCO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+117,84935,MI CAMPO REPOSADO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+118,84948,MILAGRO SILVER,24,200.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+119,85046,DON JULIO 1942,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+120,85047,DON JULIO 1942 MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+121,85059,VOLCAN REPOSADO UPGRADE,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+122,85088,PATRON CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+123,85160,TEREMANA BLANCO TEQUILA MINI,5,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+124,85162,TEREMANA REPOSADO TEQUILA MINI,5,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+125,85219,PANTALONES TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+126,85220,PANTALONES TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+127,85229,MILAGRO CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+128,85289,DON JULIO BLANCO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+129,85302,DON JULIO ALMA MIEL DISCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+130,85308,G4 BLANCO 108PRF,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+131,85319,LALO TEQUILA BLANCO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+132,85408,DULCE VIDA CRISTALINO REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+133,85425,CASAMIGOS CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+134,85438,CAZCANES BLANCO TEQUILA NO. 7,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+135,85461,EL TEQUILENO REPOSADO TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+136,85524,EL TEQUILENO BLANCO TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+137,85545,PATRON EL ALTO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+138,85575,CALIROSA REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+139,85578,CASA AZUL ORGANIC TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+140,85583,CASA AZUL ORGANIC TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+141,85849,UNA FAMILIA TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+142,85850,UNA FAMILIA TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+143,85851,UNA FAMILIA TEQUILA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+144,85960,EL TEQUILENO PLATINUM,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+145,86069,G4 BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+146,86135,G4 REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+147,86139,TEREMANA ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+148,87025,ADICTIVO PLATA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+149,87027,ADICTIVO REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+150,87033,ADICTIVO ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+151,87142,ASTRAL ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+152,87143,ASTRAL REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+153,87150,AVION SILVER,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+154,87152,AVION SILVER,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+155,87172,CALIROSA ROSA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+156,87178,CALIROSA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+157,87181,818 REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+158,87194,818 BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+159,87250,CABO WABO BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+160,87266,CASA NOBLE CRYSTAL,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+161,87270,CASA NOBLE REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+162,87279,CASA DRAGONES BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+163,87281,CASAMIGOS BLANCO MINI,5,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+164,87283,CASAMIGOS BLANCO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+165,87290,CASAMIGOS BLANCO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+166,87309,CAZADORES BLANCO MINI,10,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+167,87370,CODIGO 1530 TEQUILA ROSA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+168,87385,CORRALEJO SILVER,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+169,87483,DON JULIO BLANCO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+170,87499,DULCE VIDA BLANCO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+171,87508,1800 SILVER MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+172,87511,1800 SILVER,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+173,87513,1800 SILVER,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+174,87563,DELEON PLATINUM,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+175,87595,EL MAYOR BLANCO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+176,87596,EL MAYOR BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+177,87612,MIJENTA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+178,87622,ESPOLON BLANCO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+179,87623,ESPOLON BLANCO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+180,87665,DON FULANO BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+181,87666,DON FULANO BLANCO FUERTE,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+182,87680,MIJENTA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+183,87708,BOSSCAL JOVEN MEZCAL,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+184,87710,EL TEQUILENO REPOSADO GRAN RESERVA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+185,87724,GRAN CORAMINO ANEJO,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+186,87725,GRAN CORAMINO REPOSADO CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+187,87745,TEREMANA REPOSADO TEQUILA,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+188,87747,TEREMANA BLANCO TEQUILA,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+189,87774,CAMPO BRAVO REPOSADO TEQUILA,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+190,87782,GHOST TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+191,87832,JOSE CUERVO TRADICIONAL CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+192,87849,HERRADURA SLIVER,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+193,87879,CORRALEJO EXTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+194,87904,GRAN CENTENARIO REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+195,87944,SIEMPRE REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+196,87969,TEQUILA KOMOS ANEJO CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+197,88102,MONTE ALBAN SILVER,12,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+198,88114,MILAGRO SILVER,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+199,88118,MILAGRO SILVER,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+200,88148,MONTEZUMA SILVER TEQUILA,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+201,88172,SANTO TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+202,88181,SIEMPRE PLATA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+203,88188,OLMECA ALTOS PLATA,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+204,88189,OLMECA ALTOS PLATA,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+205,88191,SIEMPRE ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+206,88205,HORNITOS CRISTALINO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+207,88206,DON FULANO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+208,88207,DON FULANO REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+209,88241,PATRON REPOSADO 100ML,12,100.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+210,88255,OLMECA ALTOS REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+211,88263,GRAN CAVA DE ORO EXTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+212,88267,MILAGRO ANEJO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+213,88298,PATRON SILVER,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+214,88303,PARTIDA BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+215,88310,PELIGROSO SILVER TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+216,88361,CINCORO ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+217,88363,CINCORO REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+218,88367,CINCORO BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+219,88375,TEREMANA REPOSADO TEQUILA,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+220,88389,CAMPO BRAVO TEQUILA PLATA,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+221,88413,CAMPO BRAVO PLATA TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+222,88427,DELEON REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+223,88458,SANTO FINO BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+224,88470,EL MAYOR CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+225,88484,CODIGO 1530 TEQUILA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+226,88530,CASAMIGOS REPOSADO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+227,88540,HORNITOS LIME SHOT,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+228,88543,SAUZA CIEN ANOS PLATA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+229,88546,HORNITOS PLATA,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+230,88547,HORNITOS PLATA,12,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+231,88549,HORNITOS PLATA,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+232,88551,HORNITOS BLANCO MINI,10,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+233,88566,TRES GENERACIONES PLATA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+234,88570,TRES GENERACIONES REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+235,88596,SPARKLE DONKEY SILVER TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+236,88598,VOLCAN BLANCO UPGRADE,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+237,88606,CAZADORES REPOSADO MINI,10,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+238,88633,TEQUILA OCHO PLATA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+239,88652,CODIGO 1530 TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+240,88690,DULCE VIDA REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+241,88693,DON JULIO 1942,4,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+242,88709,TEARS OF LLORONA,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+243,88741,CLASE AZUL REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+244,88802,CASAMIGOS ANEJO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+245,88803,CASAMIGOS REPOSADO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+246,88819,OLMECA ALTOS ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+247,88824,EL MAYOR REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+248,88829,CASAMIGOS REPOSADO MINI,5,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+249,88830,CASAMIGOS REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+250,88831,CASAMIGOS ANEJO MINI,5,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+251,88833,CASAMIGOS ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+252,88920,CLASE AZUL REPOSADO,6,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+253,88922,1800 CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+254,88980,ESPOLON REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+255,89030,AVION REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+256,89099,CAZADORES ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+257,89136,CABO WABO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+258,89139,CABO WABO REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+259,89153,DON JULIO REPOSADO MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+260,89158,DON JULIO REPOSADO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+261,89164,DON JULIO 1942,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+262,89172,DON JULIO ANEJO MINI,6,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+263,89173,DON JULIO ANEJO,3,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+264,89178,EL MAYOR ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+265,89182,EL MAYOR REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+266,89203,1800 TEQUILA REPOSADO,24,200.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+267,89206,1800 REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+268,89207,1800 REPOSADO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+269,89208,1800 REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+270,89215,JOSE CUERVO TRADICIONAL REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+271,89230,1800 ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+272,89233,CORRALEJO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+273,89234,CORAZON ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+274,89235,CORAZON DE AGAVE REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+275,89249,CORRALEJO REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+276,89256,GRAN CENTENARIO REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+277,89268,EL JIMADOR REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+278,89274,EL JIMADOR ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+279,89278,EL JIMADOR REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+280,89292,GRAN CENTENARIO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+281,89319,ESPOLON REPOSADO,6,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+282,89329,HERRADURA ANJEO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+283,89339,HERRADURA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+284,89343,HUSSONGS REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+285,89443,EXOTICO REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+286,89475,LUNAZUL TEQUILA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+287,89488,MAESTRO DOBEL DIAMANTE TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+288,89502,MARGARITAVILLE GOLD TEQUILA MINI,10,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+289,89515,CASA MAESTRI REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+290,89519,ESPOLON ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+291,89533,FAMILIA CAMARENA REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+292,89535,FAMILIA CAMARENA REPOSADO,12,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+293,89580,MILAGRO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+294,89583,MILAGRO REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+295,89585,MILAGRO REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+296,89617,SAUZA CIEN ANOS REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+297,89621,OLMECA ALTOS REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+298,89624,PATRON REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+299,89627,PATRON REPOSADO 200ML,12,200.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+300,89640,GRAN PATRON PIEDRA,4,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+301,89642,PATRON ANEJO 200ML,12,200.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+302,89644,PATRON ANEJO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+303,89646,PATRON ANEJO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+304,89650,GRAN PATRON BURDEOS,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+305,89665,HUSSONGS PLATINUM ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+306,89674,PELIGROSO REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+307,89692,PARTIDA REPOSADA TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+308,89768,SPARKLE DONKEY REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+309,89781,SAUZA GOLD MINI,12,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+310,89831,HORNITOS REPOSADO MINI,10,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+311,89834,HORNITOS REPOSADO,12,375.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+312,89837,HORNITOS GOLD,12,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+313,89841,HORNITOS ANEJO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+314,89846,TRES GENERACIONES ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+315,89961,TEQUILA OCHO REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+316,90015,FLECHA AZUL ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+317,90016,FLECHA AZUL BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+318,90019,FLECHA AZUL REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+319,90042,GRAN CENTENARIO CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+320,90049,SIETE LEGUAS ANEJO TEQUILA,6,700.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+321,90062,SIETE LEGUAS BLANCO TEQUILA,6,700.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+322,90071,SIETE LEGUAS REPOSADO TEQUILA,6,700.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+323,901230,TRES AGAVES REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+324,90139,ESPOLON BLANCO,12,200.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+325,90152,MASTER DISTILLERS BLANCO TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+326,90154,MASTER DISTILLERS ANEJO TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+327,90157,MASTER DISTILLERS REPOSADO TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+328,902419,EL TESORO PLATINUM,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+329,902421,EL TESORO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+330,902933,EL TESORO REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+331,982315,HA CLASE AZUL SPIRIT OF CHAMPIONS TEQUILA,3,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+332,982701,MEMBERS MARK REPOSADO TEQUILA,12,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+333,982713,1921 TEQUILA EXTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+334,984437,TEQUILA PASION ANEJO,6,700.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+335,984439,TEQUILA PASION ANEJO CRISTALINO,6,700.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+336,984774,HA CLASE AZUL BLANCO AHUMADO,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+337,984956,MANDALA BLANCO CERAMIC,4,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+338,985007,MANDALA ANEJO CERAMIC,4,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+339,985057,HA CLASE AZUL MEZCAL SAN LUIS POTOSI,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+340,985222,ADICTIVO ANEJO BLUE LABEL CERAMIC,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+341,985363,MANDALA REPOSADO CERAMIC,4,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+342,985438,CAZCANES BLANCO TEQUILA NO. 7,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+343,985439,CAZCANES BLANCO TEQUILA NO.10 STILL STRENGTH,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+344,985510,TIERRA SAGRADA PLATA TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+345,985511,TIERRA SAGRADA REPOSADO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+346,985512,TIERRA SAGRADA ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+347,985514,CAZCANES ANEJO TEQUILA NO 7,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+348,985539,GRAND MAYAN ULTRA ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+349,985795,ADICTIVO ANEJO BLACK,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+350,986140,TEQUILA TAPATIO ANEJO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+351,986141,TEQUILA TAPATIO BLANCO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+352,986143,TEQUILA TAPATIO REPOSADO,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+353,987029,ADICTIVO EXTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+354,987296,GRAN CAVA DE ORO EXTRA AGED ANEJO BLACK,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+355,987312,CAZCANES BLANCO TEQUILA NO 9,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+356,987416,JOSE CUERVO TRADICIONAL SILVER,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+357,987506,GRAN CENTENARIO PLATA TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+358,987679,HA FORTALEZA TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+359,987759,HA CLASE AZUL MEZCAL JOVEN GUERRERO,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+360,987840,HA HERRADURA DIRECTO DE ALAMBIQUE,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+361,987930,HA CASA NOBLE MARQUES DE CASA NOBLE ANEJO TEQUILA,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+362,988261,GRAN CAVA DE ORO  ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+363,988280,PASOTE BLANCO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+364,988448,HUSSONGS ANEJO TEQUILA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+365,988449,HUSSONGS SILVER,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+366,988453,CAZCANES REPOSADO TEQUILA NO 7,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+367,988522,LIBELULA TEQUILA,12,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+368,988528,CANTERA NEGRA TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+369,988739,HA CLASE AZUL ANEJO,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+370,988740,HA CLASE AZUL ULTRA,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+371,988769,HA DULCE VIDA EXTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+372,988780,TRES AGAVE TEQUILA BLANCO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+373,988979,MAESTRO DOBEL 50 CRISTALINO,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+374,989123,CAZADORES REPOSADO,6,1750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+375,989315,GRAN CENTENARIO LEYENDA ANEJO,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+376,989330,HERRADURA SELECTION SUPREMA,3,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+377,989342,HERRADURA REPOSADO MINI,5,50.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+378,989529,HA FORTALEZA TEQUILA REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+379,989593,MILAGRO SELECT BARREL ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+380,989885,TRES AGAVE TEQUILA ANEJO ORGANIC,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+381,989960,TEQUILA OCHO ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+382,989964,HA TEQUILA OCHO EXTRA ANEJO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+383,990019,FLECHA AZUL REPOSADO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+384,990042,GRAN CENTENARIO CRISTALINO,6,750.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release
+385,990468,HA CLASE AZUL DIA DE MUERTOS (DDM 26) EDICION LIMITADA TRASC,3,1000.0,-4.868829473206035,relative_rank_score,rank_hard,membership,2026-11,retrospective_post_release

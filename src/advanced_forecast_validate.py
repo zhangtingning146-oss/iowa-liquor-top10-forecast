@@ -47,7 +47,7 @@ def run():
         details=[]
         metrics=[]
         for code in CODES:
-            actual=con.execute("""SELECT item_no,mode(im_desc ORDER BY im_desc) name,
+            actual=con.execute("""SELECT item_no,mode(im_desc ORDER BY im_desc) AS actual_name,
                 sum(bottles) net_bottles,sum(dollars) dollars,
                 count(distinct store_no) FILTER(WHERE bottles>0) stores,
                 median(dollars/bottles) FILTER(WHERE bottles>0 AND dollars>0) paid_price
@@ -96,7 +96,7 @@ def run():
        "official_snapshot":original["snapshot"],"download_evidence":provenance,
        "verified_db_rows":annual,"november_rows":lines,"november_days":days,
        "new_forecast_manifest_sha256":digest(RETRO/"manifest.json"),
-       "ranking_tiebreak":"net bottles descending, item ID ascending, consistent with current backtest"},
+       "validator_sha256":digest(__file__), "ranking_tiebreak":"net bottles descending, item ID ascending, consistent with current backtest"},
        ensure_ascii=False,indent=2),encoding="utf-8")
 
 

@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,p_top10,lo80,median,hi80,score,score_type,model,purpose,target_month,forecast_type
+1,11776,BLACK VELVET,12,750.0,0.92,5399.906885724019,7857.665269134164,9276.824691520209,0.92,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+2,10805,CROWN ROYAL REGAL APPLE,24,375.0,0.9125,5307.285393181799,7523.231177981517,8736.000083531335,0.9125,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+3,11774,BLACK VELVET,24,375.0,0.9075,5565.087258464178,18698.490533300963,21098.10652411529,0.9075,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+4,11773,BLACK VELVET,48,200.0,0.895,5331.127084254659,7380.341206965943,8692.822114929319,0.895,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+5,11788,BLACK VELVET,6,1750.0,0.8875,4173.949349447274,22366.531129318435,48130.92314699432,0.8875,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+6,10807,CROWN ROYAL REGAL APPLE,12,750.0,0.87,4903.110938195628,7478.821201895269,9651.890299771198,0.87,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+7,11777,BLACK VELVET,12,1000.0,0.7975,5003.567203872991,6118.7918061451755,6666.032608792708,0.7975,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+8,10802,CROWN ROYAL PEACH,12,750.0,0.675,4238.518036480522,5765.216570390678,7846.497309754968,0.675,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+9,11296,CROWN ROYAL,12,750.0,0.515,3904.9220190451315,5183.769375042848,8510.701131998438,0.515,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release
+10,11297,CROWN ROYAL,12,1000.0,0.49,3120.585544005603,5262.905924401362,7030.715589618899,0.49,top10_probability,lgb_quantile,probability,2026-11,retrospective_post_release

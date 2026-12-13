@@ -1,0 +1,11 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,36904,MCCORMICK 80PRF VODKA PET,24,375.0,49785.53333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+2,38178,TITOS HANDMADE VODKA,6,1750.0,41682.86666666667,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+3,38177,TITOS HANDMADE VODKA,12,1000.0,32843.83333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+4,38176,TITOS HANDMADE VODKA,12,750.0,31380.7,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+5,36304,HAWKEYE VODKA,24,375.0,29882.13333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+6,38008,SMIRNOFF 80PRF PET,6,1750.0,26328.533333333336,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+7,38174,TITOS HANDMADE VODKA,12,375.0,20139.3,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+8,38088,PLATINUM 7X VODKA,6,1750.0,18976.6,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+9,36903,MCCORMICK 80PRF VODKA,48,200.0,17259.033333333333,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release
+10,35317,BARTON VODKA,12,1000.0,14081.800000000001,predicted_net_bottles,season_mean3_9,top5_quantity,2026-11,retrospective_post_release

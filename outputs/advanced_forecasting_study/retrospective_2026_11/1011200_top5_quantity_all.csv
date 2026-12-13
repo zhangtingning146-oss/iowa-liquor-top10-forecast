@@ -1,0 +1,414 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,18006,BUFFALO TRACE BOURBON,12,750.0,8312.789432772364,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+2,19064,JIM BEAM,24,375.0,7438.304598846674,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+3,19066,JIM BEAM,12,750.0,5885.145819645568,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+4,19476,MAKERS MARK,12,750.0,5762.830041591609,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+5,17206,CEDAR RIDGE BOURBON,6,750.0,4982.438315853027,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+6,19061,JIM BEAM MINI,12,50.0,3556.5441288717902,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+7,22215,WOODFORD RESERVE,12,750.0,3325.800887513869,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+8,19067,JIM BEAM,12,1000.0,3122.1328005661403,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+9,17086,BULLEIT BOURBON,12,750.0,3112.6270416758616,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+10,19477,MAKERS MARK,12,1000.0,2916.205231139199,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+11,19062,JIM BEAM,48,100.0,2858.7511010660505,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+12,18352,FOUR ROSES BOURBON,12,750.0,2782.7429960413806,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+13,19068,JIM BEAM,6,1750.0,2661.0025598921457,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+14,17956,EVAN WILLIAMS BLACK,12,750.0,2481.1698294044904,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+15,21598,TEN HIGH,6,1750.0,2469.820963965017,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+16,17958,EVAN WILLIAMS BLACK,6,1750.0,2417.902094151899,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+17,17916,ELIJAH CRAIG,12,750.0,2359.2668180726864,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+18,27780,JIM BEAM APPLE MINI,12,50.0,2333.785355224583,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+19,27781,JIM BEAM APPLE,48,100.0,2186.1767682969553,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+20,19070,JIM BEAM PET,6,1750.0,1930.6335510449055,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+21,16676,BASIL HAYDEN 8YR,12,750.0,1764.5258489669548,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+22,19478,MAKERS MARK,6,1750.0,1642.1879888232297,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+23,19226,KNOB CREEK,6,750.0,1632.564355730692,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+24,22156,WILD TURKEY 101,12,750.0,1626.4538824540273,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+25,21493,SILK & GOLD BOURBON,12,750.0,1534.3250158663334,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+26,19063,JIM BEAM,48,200.0,1520.1988917304752,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+27,18348,FOUR ROSES SMALL BATCH,6,750.0,1518.019725721144,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+28,20366,OLD FORESTER BOURBON 86PRF,12,750.0,1483.8114221556978,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+29,16850,BLANTONS BOURBON,6,750.0,1443.1404936107267,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+30,20248,OLD CROW,6,1750.0,1427.044972702931,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+31,16562,ANGELS ENVY BOURBON PORT FINISHED,6,750.0,1408.5815668187252,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+32,27783,JIM BEAM APPLE,12,750.0,1383.8510077417864,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+33,28279,JIM BEAM PEACH,12,750.0,1330.6851752731093,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+34,21236,1792 SMALL BATCH,6,750.0,1167.4510879118816,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+35,27410,JIM BEAM HONEY,12,750.0,1054.7916572590777,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+36,19486,MAKERS 46,6,750.0,1006.1804657747937,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+37,21215,REBEL KSBW 100PRF,6,750.0,981.9570409422568,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+38,20247,OLD CROW,12,1000.0,935.4658277265403,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+39,21597,TEN HIGH,12,1000.0,890.5311970964646,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+40,19096,JIM BEAM PET,12,750.0,883.2519782055913,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+41,17088,BULLEIT BOURBON,6,1750.0,843.6598259628712,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+42,16396,OLD FORESTER SIGNATURE 100PRF BOURBON,12,750.0,805.0497533711107,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+43,22207,WOODFORD RESERVE STRAIGHT BOURBON,6,1750.0,798.3982213148976,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+44,28043,JIM BEAM VANILLA,12,750.0,781.6452855394236,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+45,28275,JIM BEAM PEACH MINI,12,50.0,778.9013459084358,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+46,17087,BULLEIT BOURBON,12,1000.0,713.7622669525576,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+47,17127,CABIN STILL STR BOURBON,12,1000.0,694.1696724920255,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+48,21596,TEN HIGH,12,750.0,627.2222695541569,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+49,22228,WOODFORD RESERVE DOUBLE OAKED,6,750.0,619.9704437509308,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+50,27408,JIM BEAM HONEY MINI,12,50.0,610.7212142321762,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+51,21464,BENCHMARK SMALL BATCH,12,750.0,598.0712863729177,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+52,22157,WILD TURKEY 101,12,1000.0,570.7809208814286,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+53,19475,MAKERS MARK REPLICA,12,375.0,565.5593080987084,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+54,28276,JIM BEAM PEACH,48,100.0,559.3586919661402,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+55,21466,BENCHMARK TOP FLOOR,12,750.0,514.8608165287995,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+56,22217,WOODFORD RESERVE,6,1000.0,507.9942526828452,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+57,21480,BENCHMARK OLD NO 8,12,750.0,482.6271251109859,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+58,22121,WILD TURKEY 81,12,750.0,476.83542685820805,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+59,22779,JIM BEAM PINEAPPLE,12,750.0,471.67960919243626,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+60,22774,JIM BEAM PINEAPPLE,48,100.0,457.8229461195258,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+61,16518,ANCIENT AGE BOURBON,6,1750.0,455.88471249374135,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+62,23830,PIONEERING THE SPIRIT OF IOWA 1847 BOURBON WHISKEY,6,750.0,454.1481175190271,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+63,17207,CEDAR RIDGE BARREL PROOF,6,750.0,435.9106896727592,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+64,16516,ANCIENT AGE BOURBON,12,750.0,427.79308791319363,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+65,22154,WILD TURKEY 101,12,375.0,391.852734448117,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+66,16832,BLADE & BOW,6,750.0,360.87845513265427,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+67,22175,RUSSELLS RESERVE 10YR,6,750.0,360.3146230283495,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+68,21460,BENCHMARK BONDED,12,750.0,355.83491280852695,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+69,924754,MEMBERS MARK BOURBON WHISKEY,12,750.0,347.4546690307673,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+70,22158,WILD TURKEY 101,6,1750.0,343.2447507199751,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+71,19481,MAKERS MARK CASK STRENGTH,6,750.0,339.22582361974867,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+72,18859,LARCENY SMALL BATCH,12,750.0,337.95360804133736,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+73,19498,MAKERS MARK 101,6,750.0,335.2510221496927,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+74,17957,EVAN WILLIAMS  BLACK,12,1000.0,328.43315482213137,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+75,27604,KNOB CREEK SMOKED MAPLE,6,750.0,327.8898889209482,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+76,19880,MICHTERS US*1 SMALL BATCH,6,750.0,322.6582871823057,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+77,16517,ANCIENT AGE BOURBON,12,1000.0,321.69537430873834,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+78,916873,BLANTONS GOLD EDITION SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,319.73898539704766,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+79,19009,JEFFERSONS BOURBON,6,750.0,317.3514280655003,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+80,19026,JIM BEAM BLACK,12,750.0,310.742808275559,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+81,27543,RED STAG BLACK CHERRY MINI,12,50.0,307.8739915330144,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+82,21595,TEN HIGH PET,12,750.0,307.7164017005365,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+83,102524,JIM BEAM WHITE BRICK PACK MINI,12,50.0,296.00442903226906,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+84,28039,JIM BEAM VANILLA MINI,12,50.0,292.16736201505745,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+85,20368,OLD FORESTER BOURBON 86PRF,6,1750.0,288.0967331725003,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+86,21239,1792 SMALL BATCH BOURBON,3,1750.0,284.8939208235094,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+87,919259,KIRKLAND SIGNATURE KENTUCKY STRAIGHT BOURBON WHISKEY,6,1750.0,283.8627729395964,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+88,27409,JIM BEAM HONEY,24,375.0,276.9783155470709,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+89,18351,FOUR ROSES BOURBON,6,1750.0,270.17322667183925,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+90,60179,HANDY & SCHILLER TRIPLE OAKED OLD FASHIONED,12,750.0,263.52408897464437,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+91,22776,JIM BEAM PINEAPPLE MINI,12,50.0,259.0975040879046,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+92,22214,WOODFORD RESERVE,12,375.0,257.33635900857945,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+93,19021,JIM BEAM BLACK MINI,12,50.0,256.794632478041,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+94,918026,BUFFALO TRACE SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,255.72352390226595,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+95,20116,OLD GRAND DAD 114PRF,6,750.0,253.3868684620704,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+96,21462,BENCHMARK FULL PROOF,12,750.0,250.10486021824647,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+97,27479,CODY ROAD BOURBON,6,750.0,249.19739881706556,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+98,17911,ELIJAH CRAIG SMALL BATCH,12,1000.0,249.13444653060884,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+99,21602,EH TAYLOR JR SMALL BATCH,6,750.0,246.45778070121713,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+100,21806,VERY OLD BARTON 6YR 100PRF,12,750.0,244.98627741821937,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+101,990004,CM UNRESTRICTED WHEATED STRAIGHT BOURBON,6,750.0,244.65642548261164,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+102,19639,MASTER DISTILLERS SMALL BATCH BOURBON,12,750.0,231.96968859181385,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+103,22071,WHISTLEPIG PIGGYBACK BOURBON,6,750.0,231.5250454483545,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+104,102523,JIM BEAM FLAVORS BRICK PACK MINI,12,50.0,208.32650756867733,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+105,28278,JIM BEAM PEACH,24,375.0,194.08282856993603,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+106,19227,KNOB CREEK,6,1000.0,190.5116052516787,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+107,18095,EVAN WILLIAMS 1783 SMALL BATCH,6,750.0,184.9248418886848,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+108,17085,BULLEIT BOURBON,12,375.0,181.6304660679273,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+109,16685,BASIL HAYDEN TOAST,6,750.0,176.41928342618326,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+110,20246,OLD CROW,12,750.0,176.16298365348865,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+111,19112,JIM BEAM DEVILS CUT,12,750.0,163.0488710340585,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+112,19028,JIM BEAM BLACK,6,1750.0,162.2300179011152,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+113,917681,EAGLE RARE SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,158.96560555459956,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+114,17089,BULLEIT BOURBON MINI,12,50.0,157.43527957541917,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+115,18604,HIGH WEST BOURBON WHISKEY,6,750.0,157.1925489199421,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+116,26511,RED STAG BLACK CHERRY,48,100.0,155.05229591807452,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+117,27832,IDC STRAIGHT BOURBON,6,750.0,150.57366528851009,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+118,22244,YELLOWSTONE SELECT,6,750.0,148.46553214196675,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+119,17915,ELIJAH CRAIG SMALL BATCH,12,375.0,147.0116680474091,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+120,18201,EZRA BROOKS 99PR BOURBON,6,750.0,143.1189780467563,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+121,20376,OLD FORESTER 1920,6,750.0,142.10156653908135,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+122,22463,GREEN RIVER WHEATED BOURBON,6,750.0,140.52351804586053,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+123,21074,PENELOPE WHEATED,6,750.0,138.0119733651432,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+124,22102,WILD TURKEY LONGBRANCH DISCO,6,750.0,137.60159353530625,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+125,21612,TEMPLETON BOURBON,6,750.0,135.1483281009337,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+126,18376,FOUR ROSES SMALL BATCH SELECT,6,750.0,133.19173870914253,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+127,917133,INDIANA FEVER BOURBON,6,750.0,129.73639969126765,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+128,17913,ELIJAH CRAIG TOASTED BARREL,6,750.0,129.06686570634795,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+129,19471,MAKERS MARK MINI,10,50.0,128.4319158986525,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+130,19017,JEFFERSONS OCEAN AGED AT SEA,6,750.0,127.71720041897213,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+131,19228,KNOB CREEK,6,1750.0,126.90255214457692,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+132,21068,PENELOPE FOUR GRAIN STRAIGHT BOURBON,6,750.0,124.73428393998822,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+133,19006,JEFFERSONS RESERVE,6,750.0,123.59343128923537,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+134,21211,REBEL KSBW 100PRF,6,1750.0,122.63068362225181,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+135,21235,1792 SMALL BATCH BOURBON,12,375.0,122.1925742422184,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+136,18103,EVAN WILLIAMS 1783 SMALL BATCH,6,1750.0,121.94988210523506,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+137,922047,WELLER FULL PROOF SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,121.78727720382369,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+138,17830,EARLY TIMES 36 MO KY STR BOURBON PET,6,1750.0,116.75612488423029,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+139,20374,OLD FORESTER 1910,6,750.0,114.91520435026234,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+140,22151,WILD TURKEY 101 MINI,12,50.0,114.74738954413091,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+141,18116,EVAN WILLIAMS BLACK PET,12,750.0,113.61340494603175,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+142,20286,OLD CROW PET,12,750.0,113.58667513209522,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+143,921251,1792 FULL PROOF KENTUCKY SAZERAC BARREL SELECT STRAIGHT BOUR,6,750.0,112.66077670075202,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+144,17919,ELIJAH CRAIG SMALL BATCH,6,1750.0,109.24788278776589,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+145,18566,HENRY MCKENNA BOURBON,12,750.0,105.18598546605844,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+146,18858,LARCENY,6,1750.0,104.42656825589279,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+147,922042,HA WELLER CYPB,6,750.0,103.95209218984851,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+148,919068,JIM BEAM US SOCCER FEDERATION TRAY PACK,6,1750.0,102.06169790168076,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+149,17917,ELIJAH CRAIG BARREL PROOF,6,750.0,98.68885835350582,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+150,16814,BIB & TUCKER SMALL BATCH BOURBON AGED 6YR,6,750.0,97.56135528785322,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+151,919217,KIRKLAND SIGNATURE SMALL BATCH,12,1000.0,96.86919568345974,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+152,922041,WELLER ANTIQUE 107 SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,96.46820776071868,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+153,27549,JIM BEAM RED STAG,24,375.0,94.28525473279562,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+154,22777,JIM BEAM PINEAPPLE,24,375.0,93.07114749575615,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+155,19048,JIM BEAM DOUBLE OAK,12,750.0,88.70961279478391,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+156,16087,EARLY TIMES BOTTLE IN BOND,12,750.0,87.31032664763413,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+157,22294,WHISTLEPIG 10YR BOURBON,6,750.0,85.81157047551525,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+158,921539,STAGG SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,84.93788466996908,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+159,17090,BULLEIT BOURBON 10YR,12,750.0,84.69438642672682,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+160,17039,HEAVEN HILL BOTTLED-IN-BOND DOUBLE MASH,6,750.0,83.31601169270012,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+161,24968,SAZERAC RYE 100PF,6,1000.0,82.15132343662374,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+162,917527,COOPERS CRAFT RESERVE KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,78.80918900492934,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+163,24693,TRAVELLER FULL PROOF,12,750.0,78.3730391198292,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+164,20375,OLD FORESTER STATESMAN,6,750.0,78.00045769711346,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+165,17951,EVAN WILLIAMS BLACK MINI,8,50.0,77.89839947883969,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+166,19239,KNOB CREEK 12YR,6,750.0,77.80269881698791,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+167,19494,MAKERS MARK 46 CASK STRENGTH,6,750.0,76.87258021731522,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+168,86873,SOUTHERN COMFORT 80PRF,12,750.0,76.44102738365913,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+169,18650,HORSE SOLDIER STRAIGHT BOURBON WHISKEY,6,750.0,75.96793146335695,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+170,26814,STEEPLE RIDGE BOURBON,6,750.0,75.18325221458569,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+171,20369,OLD FORESTER 1870 WHISKY ROW SERIES,6,750.0,75.11209233309336,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+172,21186,RABBIT HOLE HEIGOLD RYE BOURBON,6,750.0,74.62608714813396,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+173,18276,FIGHTING COCK BOURBON,12,750.0,73.411767455979,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+174,16580,BAKERS 7YR,6,750.0,71.13144436841013,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+175,21065,PENELOPE BOURBON TOASTED BARREL FINISH,6,750.0,70.87416055564283,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+176,21986,WELLER RESERVE 7YR BOURBON,12,750.0,69.08720561630034,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+177,16679,BASIL HAYDEN 10YR,6,750.0,66.69850717583446,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+178,21876,VERY OLD BARTON BOURBON CRAFTED 86PRF,12,750.0,65.93112617599803,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+179,902447,MAKERS MARK WITH 2 ROCKS GLASSES 2026,3,1750.0,65.7569905496266,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+180,21181,RABBIT HOLE CAVEHILL,6,750.0,65.06951261521903,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+181,26130,MONTANA WHISKEY CO BOURBON,12,750.0,64.22447664985484,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+182,22209,WOODFORD RESERVE MINI,10,50.0,63.5428208432647,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+183,17208,CEDAR RIDGE BOURBON MINI,6,50.0,62.41645088362756,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+184,20372,OLD FORESTER 1897 WHISKY ROW SERIES,6,750.0,61.08886887871964,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+185,16640,BARDSTOWN BOURBON ORIGIN SERIES HIGH WHEAT,6,750.0,60.42003209324678,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+186,926913,SOOH OLD FORESTER RYE 100PRF,12,750.0,60.287557349398455,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+187,18408,G & W BOURBON,6,1750.0,60.17834428065023,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+188,86503,HOWLER HEAD KSB BANANA,12,750.0,59.99162934812238,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+189,16538,ANCIENT AGE 10 STAR BOURBON,6,1750.0,59.629003157360586,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+190,76335,BIB & TUCKER GOLD ROAST BOURBON,6,750.0,59.585989017266265,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+191,21184,RABBIT HOLE DARERINGER SHERY BOURBON CASK,6,750.0,59.05814905929907,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+192,76549,ANGELS ENVY BOURBON,12,375.0,58.55162700612869,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+193,85995,PENELOPE ARCHITECT BOURBON  FRENCH OAK STAVE FINISH,6,750.0,58.541767633276365,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+194,16651,BARDSTOWN BOURBON ORIGIN SERIES KENTUCKY STRAIGHT BOURBON WH,6,750.0,57.85682417691147,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+195,920379,HA OLD FORESTER BIRTHDAY BOURBON 2026,6,700.0,57.22179105922163,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+196,16510,AMERICA FIRST,6,750.0,55.25910065928475,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+197,17210,CENTURY FARMS SINGLE BARREL STRAIGHT BOURBON WHISKEY,6,750.0,54.76439721991258,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+198,919564,MAKERS MARK PRIVATE SELECT BARREL BUY,6,750.0,52.053472471756905,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+199,18341,FOUR ROSES SMALL BATCH,12,375.0,52.035796384894255,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+200,921503,SMOKE WAGON DESERT COLT STRAIGHT BOURBON WHISKEY,12,750.0,51.70431402678182,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+201,86834,REBEL ROOT BEER,6,750.0,51.560036193499485,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+202,17020,BOWMAN BROTHERS BOURBON,6,750.0,49.616830024914954,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+203,978191,ANGELS ENVY BUY THE BARREL,6,750.0,48.971241872850534,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+204,21526,STILL AUSTIN THE MUSICIAN STRAIGHT BOURBON,6,750.0,48.80866018246192,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+205,922036,HA WELLER ANTIQUE 107 BOURBON,12,750.0,47.55554232640727,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+206,921687,2XO AMERICAN OAK BARREL 100PRF,6,750.0,47.464590345377424,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+207,18196,EZRA BROOKS SOUR MASH BOURBON,12,750.0,47.27724599844768,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+208,73082,GREEN RIVER HONEY FINISHED BOURBON,6,750.0,46.87454431101356,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+209,922044,HA WELLER FULL PROOF,6,750.0,46.533519021077396,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+210,21836,VERY OLD BARTON BOURBON 90PF,12,750.0,45.14271181332243,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+211,18203,EZRA BROOKS 99PR BOURBON,6,1750.0,44.65104307565305,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+212,17549,CROW 86,6,1750.0,44.6192124205651,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+213,18434,GREEN RIVER FULL PROOF BOURBON,6,750.0,43.944655479992356,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+214,16682,BASIL HAYDEN,6,1750.0,43.83678942987659,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+215,921079,PENELOPE ESTATE COLLECTION 10YR SINGLE BARREL SELECT 2026 BT,3,750.0,42.61461208574697,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+216,15539,BUSHMILLS 12YR SINGLE MALT IRISH WHISKEY,6,750.0,42.43197661004354,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+217,921509,SMOKE WAGON SMALL BATCH BOURBON WHISKEY,6,750.0,42.034167402811974,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+218,922340,WOODFORD RESERVE DOUBLE OAKED BARREL PROOF PERSONAL SELECTIO,6,750.0,41.87936179166881,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+219,19097,JIM BEAM SUNSHINE BLEND,12,750.0,41.83795936119737,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+220,919503,MAKERS MARK PRIVATE SELECT THE LOST RECIPE SERIES,6,700.0,41.82996222484571,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+221,21681,2XO FRENCH OAK,6,750.0,41.80234038818447,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+222,18432,GREEN RIVER BOURBON,6,750.0,41.259815815386666,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+223,22319,YELLOWSTONE SMALL BATCH 6YR,6,750.0,40.300686955442636,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+224,22123,WILD TURKEY 81,6,1750.0,39.98433631506466,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+225,919220,KNOB CREEK LONGHORN LABEL,6,750.0,39.6343111005522,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+226,19224,KNOB CREEK,12,375.0,39.59461263747953,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+227,86623,ISAAC BOWMAN PORT FINISH BOURBON,6,750.0,38.83659044739997,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+228,18046,EVAN WILLIAMS GREEN LABEL,12,750.0,37.7888941623394,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+229,17050,BROTHERS BOND STRAIGHT BOURBON WHISKEY,6,750.0,37.580970782220156,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+230,21941,FANCY CREEK SMALL BATCH BOURBON,6,750.0,37.35806539537199,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+231,21096,PENELOPE CLASSIC SERIES KENTUCKY STRAIGHT BOURBON,6,750.0,37.092299932249176,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+232,21139,PENELOPE BARREL STRENGTH 7YR,6,750.0,35.91291065559569,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+233,21629,TINCUP BOURBON WHISKEY,12,750.0,35.80836068949909,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+234,921443,HA 1792 12YR OLD BOURBON,6,750.0,35.564324339791874,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+235,904328,HA ROCK HILL FARMS BOURBON,6,750.0,34.55117610860835,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+236,17552,CROW 86,12,750.0,31.954325407275384,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+237,16917,BIRD DOG SELECT RESERVE BOURBON,6,750.0,31.608815565559446,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+238,18861,LARCENY BARREL PROOF,6,750.0,31.606208191027985,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+239,18257,FIDDLER COMBINE BOURBON WHISKEY,6,750.0,31.040487841452965,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+240,18198,EZRA BROOKS KSBW 90,6,1750.0,30.540547524433727,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+241,18260,FIDDLER WHEATED BOURBON WHISKEY,6,750.0,30.459516143885665,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+242,18439,FRIENDS OF DOC HOLLIDAY,6,750.0,30.30943100224618,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+243,922049,WELLER RESERVE BOURBON SAZERAC BARREL SELECT BUY THE BARREL,12,750.0,29.9561060428791,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+244,921511,SMOKE WAGON UNCUT UNFILTERED STRAIGHT BOURBON WHISKEY,6,750.0,28.957565508322855,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+245,21384,SAM HOUSTON SMALL BATCH RESERVE BOURBON,6,750.0,28.69442219114977,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+246,925651,SIR WINSTON WHEATED BOURBON,6,750.0,28.560072615787583,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+247,24560,TRUE AMERICAN BOURBON,12,750.0,28.559389798015378,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+248,21210,REBEL KSBW SMALL BATCH RESERVE,6,750.0,28.447634415445737,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+249,21027,PEERLESS TOASTED KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,28.06822863012758,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+250,17664,DOC HOLLIDAY BOURBON 7 YEARS,6,750.0,27.401257113668596,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+251,916931,BARDSTOWN WHEATED SINGLE BARREL BTB,6,750.0,27.39874606234441,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+252,917659,DOUBLE BARREL BOURBON,12,750.0,27.39874606234441,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+253,18431,GREEN RIVER 1885 BOURBON,12,1000.0,26.368280201729565,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+254,921640,SOOH CM ARNDT HOURS,6,750.0,26.0121160390391,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+255,27560,STRANAHANS COLORADO WHISKEY,6,750.0,26.011543932220732,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+256,918680,HOLLADAY SOFT RED WHEAT ONE BARREL BUY THE BARREL,6,750.0,25.07381874710592,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+257,28137,WIDOW JANE 10YR BOURBON WHISKEY,6,750.0,24.619938121188284,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+258,19029,JIM BEAM BLACK,12,375.0,24.595298716666353,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+259,16659,BASIL HAYDEN SUBTLE SMOKE,6,750.0,23.772594975327504,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+260,19045,JEFFERSONS RESERVE OLD RUM CASK,6,750.0,23.5561963501434,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+261,73588,YELLOWSTONE SPECIAL FINISHES COLLECTION - TOASTED STAVES,6,750.0,23.29343794522927,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+262,924514,IOWA DISTILLING COMPANY BOURBON CUSTOM LABEL,6,750.0,23.288934152992752,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+263,921485,SIR WINSTON STRAIGHT,6,750.0,23.239426818875273,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+264,26678,REDWOOD EMPIRE PIPE DREAM BOURBON,6,750.0,23.028532900306267,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+265,22120,WILD TURKEY 81,12,375.0,22.962686069906976,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+266,20495,OLD LOUISVILLE WHISKEY CO. STRAIGHT BOURBON SINGLE BARREL,6,750.0,22.639854678514784,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+267,22349,WOODINVILLE STRAIGHT BOURBON 6 YO,6,750.0,22.33593830882994,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+268,18390,GARRISON BROTHERS SMALL BATCH STRAIGHT BOURBON,6,750.0,22.270497424525022,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+269,76295,BUCKHORN BLACK CHERRY WHISKEY,12,750.0,21.054961193750746,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+270,916990,COLONY ACRES BOURBON,6,750.0,20.99155113771471,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+271,18259,FIDDLER BIG GREEN EGG BOURBON,6,750.0,20.914981112422854,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+272,18982,JEFFERSONS BOURBON,6,1750.0,20.85727307501417,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+273,17092,BULLEIT BOURBON BARREL STRENGTH,6,750.0,20.29748871838647,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+274,923655,TYCOGA F CANCER,6,750.0,19.74403690575739,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+275,922233,WOODFORD RESERVE DOUBLE OAKED,6,1000.0,19.17912224364109,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+276,86570,JOSEPH MAGNUS CIGAR BLEND BOURBON,6,750.0,18.868889195885988,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+277,19139,CM JUDGE RICHARD SMALL BATCH STRAIGHT BOURBON WHISKY,6,750.0,18.716309921819885,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+278,22122,WILD TURKEY 81,12,1000.0,18.70681717878915,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+279,920318,OLD EZRA 7YR,6,750.0,18.26583070822961,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+280,22195,WIDOW JANE BABY JANE BOURBON,6,750.0,17.971764558230916,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+281,18637,BEN HOLLADAY RICKHOUSE PROOF BOURBON WHISKEY,6,750.0,17.59901263092555,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+282,18997,JEFFERSONS RESERVE PRITCHARD HILL CASK,6,750.0,17.24534639713949,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+283,21024,PEERLESS SMALL BATCH KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,17.077487711597907,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+284,18512,HARD TRUTH SWEET MASH BOURBON,6,750.0,16.603266991428857,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+285,27666,BERNHEIM ORIGINAL WHEAT WHISKEY,6,750.0,16.310214951517278,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+286,916882,HA BOMBERGERS DECLARATION BOURBON,3,750.0,16.17535581743993,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+287,916444,EH TAYLOR JR SAZERAC BARREL SELECT BUY THE BARREL,6,750.0,15.982601869700908,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+288,916647,BARDSTOWN KENTUCKY STRAIGHT WHISKEY SINGLE BARREL BTB,6,750.0,15.982601869700908,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+289,918029,BUFFALO TRACE SP BOURBON BTB,12,1000.0,15.935223704703127,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+290,918537,HA HEAVEN HILL GRAIN TO GLASS 3RD ED. WHEATED BOURBON,6,700.0,15.84549104248153,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+291,922557,HA BIB & TUCKER 10 YEAR BOURBON,6,750.0,15.844556417548887,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+292,917211,CENTURY FARMS BOURBON WHISKEY - VP,12,750.0,15.807661984803456,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+293,921529,STILL AUSTIN SINGLE BARREL BOURBON BTB,6,750.0,15.437247963931155,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+294,921164,HA BARDSTOWN BOURBON LOCHS OF JURA,6,750.0,15.354252007135825,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+295,25730,REDWOOD EMPIRE PIPE DREAM 101 BOURBON,6,750.0,15.136895884819092,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+296,27590,SMOOTH AMBLER OLD SCOUT STRAIGHT BOURBON,6,750.0,15.022256280895062,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+297,18636,HOLLADAY SOFT RED WHEAT RICKHOUSE PROOF,6,750.0,14.97862848427769,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+298,927798,BLACK TIE BOURBON,6,750.0,14.961978594572404,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+299,76297,BUCKHORN PEACH,12,750.0,14.869029416334504,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+300,22531,BULLEIT SINGLE MALT WHISKEY,6,750.0,14.207655945895052,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+301,918840,GREEN RIVER WHEATED BOURBON SINGLE BARREL BTB,6,750.0,14.156018798877946,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+302,918384,SOOH FREY RANCH STRAIGHT BOURBON WHISKEY,6,750.0,14.138144672617935,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+303,919922,NEW RIFF 8YR BOURBON,6,750.0,14.08488092665025,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+304,17334,CHICKEN COCK KENTUCKY STRAIGHT BOURBON,6,750.0,14.060329446295919,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+305,18983,JEFFERSONS TROPICS,6,750.0,13.964053967007066,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+306,22404,BERNHEIM ORIGINAL WHEAT BARREL PROOF,3,750.0,13.885025286787213,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+307,86835,REBEL ROOT BEER MINI,12,50.0,13.464565835403473,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+308,76755,RD ONE DOUBLE FINISHED WITH OAK AND MAPLE BARRELS,6,750.0,13.37960016319492,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+309,21636,BP TEMPLETON BOURBON SINGLE BARREL,6,750.0,13.030365216866619,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+310,17520,CLYDE MAYS STRAIGHT BOURBON,6,750.0,12.92695249053491,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+311,26970,WOODINVILLE STRAIGHT BOURBON,12,750.0,12.85390333007802,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+312,916464,1792 BOTTLED IN BOND SAZERAC BARREL SELECT KENTUCKY STRAIGHT,6,750.0,12.324270810818966,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+313,18262,FIDDLER SOLOIST BOURBON,6,750.0,12.200405648913332,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+314,73538,YELLOWSTONE SPECIAL FINISHES COLLECTION - RUM CASK,6,750.0,12.127832810695827,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+315,986725,HA MICHTERS 10YR OLD SINGLE BARREL BOURBON,3,750.0,12.042088001393877,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+316,921253,1792 SINGLE BARREL KENTUCKY STRAIGHT BOURBON SAZERAC BARREL,6,750.0,11.972148787652712,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+317,21202,REBEL KSBW 100 PROOF,12,375.0,11.898960625121124,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+318,22618,OLD 48 BOURBON,12,750.0,11.87091524415075,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+319,16242,REDWOOD EMPIRE BOTTLED IN BOND GRIZZLY BEAST BOURBON,6,750.0,11.532285737159734,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+320,16577,BAKERS HIGH RYE BOURBON,6,750.0,11.490520526187279,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+321,16936,BARRELL BOURBON BATCH 38,6,750.0,11.339315593617066,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+322,22470,REDWOOD EMPIRE PIPE DREAM BOURBON CASK STRENGTH,6,750.0,11.310037622313235,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+323,926464,SOOH STRANAHANS BLUE PEAK,6,750.0,11.18426049199511,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+324,926737,SIR WINSTON BOURBON CUSTOM LABEL,6,750.0,11.088143075240122,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+325,17058,BROWNE FAMILY SPIRITS STRAIGHT BOURBON WHISKEY,6,750.0,10.489521918518438,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+326,19083,JEFFERSONS RESERVE 8YR,6,750.0,10.350945524466516,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+327,922616,HA BERNHEIM ORIGINAL WHEAT 20TH ANNIVERSARY,6,750.0,10.332714206235709,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+328,918385,SOOH FREY RANCH FARM STRENGTH STRAIGHT BOURBON WHISKEY UNCUT,6,750.0,9.996608164539502,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+329,924841,HA REDWOOD EMPIRE COL ARMSTRONG WHEATED BOURBON,6,750.0,9.844074876687483,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+330,20497,THE KENTUCKY SERIES BY OLD LOUISVILLE WHISKEY CO.,6,750.0,9.799904795557234,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+331,27928,JOSEPH MAGNUS STRAIGHT BOURBON,6,750.0,9.57277726236959,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+332,18371,FOUR ROSES SMALL BATCH SELECT,12,375.0,9.383001733699713,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+333,23561,WOODFORD RESERVE DOUBLE OAKED RYE,6,750.0,9.129555247486167,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+334,925485,HA WIDOW JANE THE VAULTS,6,750.0,8.900471951306548,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+335,921083,PENELOPE PROJECT X 1964 COGNAC BTB,6,750.0,8.803050579156404,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+336,21432,STONESTREET FOUNDERS EDITION KENTUCKY STRAIGHT BOURBON WHISK,6,750.0,8.759809277337665,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+337,921523,HA 4TH OF JULY SMOKE WAGON STRAIGHT BOURBON WHISKEY,12,750.0,8.3749203059693,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+338,17104,BLUE RUN REFLECTION 95 PROOF BOURBON,6,750.0,8.372741191047933,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+339,919441,HA LITTLE BOOK THE INFINITE,6,750.0,7.649278793775757,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+340,17910,ELIJAH CRAIG TOASTED BARREL,12,375.0,7.564429275037903,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+341,21474,BENCHMARK NO 8 BOURBON PET,24,375.0,7.517283299077578,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+342,28026,SMOOTH AMBLER CONTRADICTION BOURBON,6,750.0,7.347881659421707,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+343,22392,CHICKEN COCK DOUBLE OAK KENTUCKY WHISKEY,6,750.0,7.198007448018002,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+344,18270,FIRST WEST BY 15 STARS TOASTED OAK,6,750.0,7.1534777462046915,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+345,21503,SMOKE WAGON DESERT COLT STRAIGHT BOURBON WHISKEY,12,750.0,7.128766863205706,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+346,918628,HA HIGH WEST CASK COLLECTION WHISKEY FINISHED IN CABERNET SA,6,750.0,7.078009399438973,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+347,926508,STRAIGHT CORN WHISKEY,6,750.0,6.928636245029966,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+348,918629,HA HIGH WEST CASK COLLECTION CHARDONNAY FINISH,6,750.0,6.849686515586103,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+349,925753,HA HIGH WEST CASK COLLECTION SAUVIGNON BLANC FINISH,6,750.0,6.849686515586103,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+350,22340,BP WOODFORD RESERVE DOUBLE OAKED BARREL PROOF PERSONAL SELEC,6,750.0,6.773578887635146,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+351,17338,CHICKEN COCK SMALL BATCH KENTUCKY STRAIGHT BOURBON,6,750.0,6.497098125207324,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+352,921013,HA PEG LEG PORKER 8YR TN STRAIGHT BOURBON WHISKEY,6,750.0,6.476036704675692,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+353,18926,JTS BROWN BOURBON,12,750.0,6.454811935051015,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+354,18039,BARRELL FOUNDATION DOUBLE BARREL BOURBON,6,750.0,6.431326503791262,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+355,919947,LOST LANTERN UNITED STATES OF BOURBON 100 PROOF,6,750.0,6.3190899818842485,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+356,60182,HANDY SCHILLER MANHATTAN,6,750.0,6.171686569455632,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+357,17659,DOUBLE BARREL BOURBON,12,750.0,6.011304408269575,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+358,917037,HA OLD FITZGERALD 10 BIB SPRING 26 DECANTER,3,750.0,5.936394980174623,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+359,918265,HA 15 STARS PRIVATE STOCK 8 AND 15YR,6,750.0,5.643021028127696,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+360,17527,COOPERS CRAFT RESERVE KENTUCKY STRAIGHT BOURBON WHISKEY,6,750.0,5.304116193780556,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+361,19110,JIM BEAM DEVILS CUT MINI,12,50.0,5.288314310758153,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+362,86353,WOODS THROUGH THE WOODS STRAIGHT BOURBON,6,750.0,5.145479201784605,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+363,918261,HA FIDDLER TOASTED BOURBON,6,750.0,4.9797574077197275,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+364,921636,TEMPLETON BOURBON SINGLE BARREL,6,750.0,4.9797574077197275,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+365,922064,WILDCAT DISTILLING CO STRAIGHT BOURBON 2 YEARS,6,750.0,4.9797574077197275,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+366,16919,BIRD DOG SELECT RESERVE BOURBON MINI,6,50.0,4.89751550606428,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+367,21509,SMOKE WAGON SMALL BATCH BOURBON WHISKEY,6,750.0,4.887803599375719,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+368,927650,SOOH WYOMING WHISKEY SMALL BATCH BOURBON,6,750.0,4.878917169183198,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+369,18267,FIRST WEST BY 15 STARS SMALL BATCH,6,750.0,4.864101038151411,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+370,921292,HA REMUS LOU GEHRIG RESERVE,3,750.0,4.843459784172987,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+371,18048,EVAN WILLIAMS GREEN LABEL,6,1750.0,4.827236964861082,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+372,928391,HA MICHTERS BARREL STRENGTH SOUR MASH,3,750.0,4.799897363806717,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+373,18269,FIRST WEST BY 15 STARS EXTRA AGED,6,750.0,4.769445789081623,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+374,917658,DOUBLE BARREL BOURBON,12,375.0,4.566457677057403,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+375,919948,LOST LANTERN UNITED STATES OF BOURBON CASK STRENGTH,6,750.0,4.304589630865432,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+376,21485,SIR WINSTON STRAIGHT,6,750.0,4.282064673290616,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+377,22311,DUCKS UNLIMITED CERAMIC EDITION,6,750.0,4.210591277074085,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+378,926782,SOOH WOODY CREEK DISTILLERS COLORADO STRAIGHT BOURBON,6,750.0,4.105048754663055,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+379,18613,HIRSCH THE HORIZON BOURBON,6,750.0,3.9541992711893466,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+380,16725,BARRELL BOURBON BATCH 037,6,750.0,3.7676492234458663,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+381,21511,SMOKE WAGON UNCUT UNFILTERED STRAIGHT BOURBON WHISKEY,6,750.0,3.7439023663387303,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+382,20318,OLD EZRA 7YR,6,750.0,3.700207678410187,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+383,921049,HA PENELOPE ESTATE COLLECTION FOUNDERS RESERVE 2026,3,750.0,3.569498163524865,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+384,921321,HA RUSSELLS RESERVE 13 YR,6,750.0,3.4559261019408365,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+385,25995,OID EZRA 7YR RYE,6,750.0,3.433841789758827,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+386,918407,G & W PRIVATE STOCK BOURBON,12,1000.0,3.2971247270470982,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+387,926804,HA REDEMPTION HIGH RYE 10YR BARREL PROOF,6,750.0,3.2122827797888465,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+388,994850,TRAVERSE CITY WHISKEY CO. AMERICAN CHERRY EDITION,6,750.0,3.1939319703070645,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+389,18426,GENTLEMANS CUT BOURBON WHISKEY,6,750.0,3.1745323672417873,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+390,972699,BLACKLAND PECAN BROWN SUGAR BOURBON,6,750.0,2.987472884861214,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+391,903075,HA BLOOD OATH TRILOGY IV,1,750.0,2.4898787038598638,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+392,21025,PEERLESS HIGH RYE BOURBON,6,750.0,2.3753791803429363,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+393,917259,HA CHARLES GOODNIGHT TEXAS STRAIGHT BOURBON,6,750.0,2.093730076492325,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+394,997100,KINGS COUNTY DISTILLERY STRAIGHT BOURBON WHISKEY,6,750.0,1.941206697454005,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+395,924839,PEOPLE FOR PETS BOURBON,12,750.0,1.865133860370765,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+396,924369,HA PEERLESS 10 YEAR OLD RESERVE BOURBON WHISKEY,6,750.0,1.7606101158312812,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+397,16977,BARRELL BOURBON NEW YEAR 2027,6,750.0,1.6599191359065757,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+398,997101,KINGS COUNTY DISTILLERY PEATED BOURBON,6,750.0,1.52246068215554,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+399,976017,BLACKLAND TEXPRESSO WHISKEY,6,750.0,0.9132915354114804,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+400,919946,LOST LANTERN UNITED STATES OF BOURBON 1776 EDITION,6,750.0,0.8753917830042052,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+401,917210,CENTURY FARMS STRAIGHT BOURBON WHISKEY,6,750.0,0.8371839074605237,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+402,976288,DEXTER THREE WOOD STRAIGHT BOURBON WHISKEY,12,750.0,0.7679835782090748,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+403,922325,WHISKEY JYPSI TRIBUTE DOUBLE BARREL,6,750.0,0.6555149871003104,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+404,15314,WHISTLEPIG 6YR PIGGYBACK BOURBON MINI,1,50.0,0.6521734589706412,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+405,926670,HEAVENS DOOR STRAIGHT BOURBON REVIVAL WHISKEY,6,750.0,0.5933647967537699,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+406,923886,HA HORSE SOLDIER 250TH AMERICA LIBERTY BOURBON,5,750.0,0.5381621982414431,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+407,921269,RIEGER STRAIGHT BOURBON WHISKEY,6,750.0,0.4979757407719727,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+408,917673,HA DOUBLE EAGLE VERY RARE,1,750.0,0.43052975859315445,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+409,76298,BUCKHORN PEACH MINI,10,50.0,0.36674374142102223,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+410,985623,DRIFTLESS GLEN PORT FINISHED BOURBON BUY THE BARREL,6,750.0,0.35212202316625624,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+411,916914,BOONDOCKS 6YR KENTUCKY STRAIGHT BOURBON WHISKY,6,750.0,0.3228973189448659,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+412,76296,BUCKHORN BLACKCHERRY MINI,10,50.0,0.26804435908355884,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release
+413,919981,HA OFC BOURBON 2004,1,750.0,0.2559945260696916,predicted_net_bottles,ewm_h8,top5_quantity,2026-11,retrospective_post_release

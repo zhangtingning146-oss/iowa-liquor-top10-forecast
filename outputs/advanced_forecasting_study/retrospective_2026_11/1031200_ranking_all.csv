@@ -1,0 +1,236 @@
+predicted_rank,item_no,item_name,pack,bottle_volume_ml,score,score_type,model,purpose,target_month,forecast_type
+1,76501,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,12,750.0,6450.623925561433,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+2,39422,NEW AMSTERDAM PINK WHITNEY MINI,12,50.0,4122.176118393144,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+3,39232,NEW AMSTERDAM PINK WHITNEY MINI CLEAR-SHRINK,12,50.0,3211.119150094459,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+4,39492,NEW AMSTERDAM PINK WHITNEY,12,750.0,2772.7364766581295,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+5,77683,SMIRNOFF KISSED CARAMEL,12,750.0,2256.516994903146,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+6,40053,DEEP EDDY LEMON,12,750.0,2214.5309491163257,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+7,76843,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,12,750.0,1770.033004582979,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+8,41692,UV BLUE RASPBERRY,6,1750.0,1523.4044623407774,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+9,77847,SMIRNOFF VANILLA,12,750.0,1310.1817001470417,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+10,77740,SMIRNOFF RASPBERRY,12,750.0,1220.759826220238,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+11,39382,NEW AMSTERDAM PINK WHITNEY,24,375.0,1207.196330037701,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+12,77858,SMIRNOFF WHIPPED CREAM,12,750.0,1172.7434808031144,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+13,77632,SMIRNOFF BLUEBERRY,12,750.0,1115.1951524962935,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+14,77842,SMIRNOFF STRAWBERRY,12,750.0,1058.3619028720464,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+15,41694,UV BLUE RASPBERRY,12,1000.0,1049.449367700794,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+16,77956,"SMIRNOFF RED, WHITE & BERRY",12,750.0,1021.1416697042355,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+17,40594,NEW AMSTERDAM PEACH,12,750.0,890.3854402191739,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+18,65922,NEW AMSTERDAM PINK WHITNEY PET,12,750.0,889.7525546935168,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+19,57555,BLUE OX DILLD UP,12,750.0,735.8963022302863,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+20,77848,SMIRNOFF VANILLA,12,1000.0,693.3648360955331,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+21,77741,SMIRNOFF RASPBERRY,12,1000.0,690.3425033426226,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+22,41604,UV GRAPE,12,750.0,687.6674486447399,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+23,41691,UV BLUE RASPBERRY MINI,12,50.0,686.3905589584816,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+24,41693,UV BLUE RASPBERRY,12,750.0,654.0461092341743,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+25,40593,NEW AMSTERDAM PEACH,24,375.0,630.8070820788878,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+26,77955,"SMIRNOFF RED, WHITE & BERRY MINI",12,50.0,628.8459338473956,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+27,40193,NEW AMSTERDAM PINEAPPLE,12,750.0,623.6384051368743,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+28,39381,NEW AMSTERDAM PINK WHITNEY,24,200.0,615.9824376377151,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+29,40331,DEEP EDDY SWEET TEA,12,750.0,603.6293014977118,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+30,77637,SMIRNOFF CHERRY,12,750.0,592.7269054477853,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+31,76491,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA,24,375.0,588.198624965293,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+32,40327,DEEP EDDY RUBY RED GRAPEFRUIT,12,750.0,577.1436785549301,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+33,40500,MCCORMICK APPLE VODKA USE CODE 71492,48,200.0,566.0596538105669,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+34,75198,KINKY BLUE,6,750.0,557.8939348020003,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+35,78133,SMIRNOFF PINK LEMONADE,12,750.0,555.1114965634066,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+36,39753,CALIBER CITRUS VODKA,6,1750.0,522.5396388339556,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+37,39824,WESTERN SON BLUEBERRY VODKA,6,750.0,511.837296229801,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+38,75210,KINKY PINK,6,750.0,493.8742041786686,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+39,36618,NEW AMSTERDAM RASPBERRY,12,750.0,441.95352636440623,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+40,77988,SMIRNOFF SPICY TAMARIND,12,750.0,433.0210331429164,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+41,76830,SMIRNOFF BLUE RASPBERRY LEMONADE,12,750.0,427.77904413441723,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+42,41316,BURNETTS RASPBERRY,12,750.0,425.0571375329893,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+43,71566,360 MADAGASCAR VANILLA VODKA DSS,12,750.0,412.10042412533136,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+44,39423,NEW AMSTERDAM PINK WHITNEY,12,1000.0,409.14847192435263,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+45,77699,SMIRNOFF ORANGE,12,1000.0,398.54255624438576,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+46,59345,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA BOX MINI,12,50.0,391.7580236000785,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+47,77674,SMIRNOFF GREEN APPLE,12,750.0,388.4028357487571,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+48,77994,"SMIRNOFF RED, WHITE & BERRY",6,1750.0,385.20415010736724,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+49,39322,DEEP EDDY LIME FLAVORED VODKA,12,750.0,379.65232526125175,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+50,40592,NEW AMSTERDAM PEACH,24,200.0,378.70732520842904,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+51,78071,SMIRNOFF ZERO SUGAR INFUSION CUCUMBER & LIME,12,750.0,365.984128466364,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+52,41705,UV RED CHERRY,12,1000.0,365.48716342728875,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+53,77852,SMIRNOFF WATERMELON,12,750.0,363.82220590528595,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+54,40192,NEW AMSTERDAM PINEAPPLE,24,375.0,359.2016481810045,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+55,78128,SMIRNOFF PINK LEMONADE MINI,12,50.0,355.00523382030156,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+56,41299,BURNETTS CHERRY,12,750.0,354.0117095079797,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+57,40152,DEEP EDDY CRANBERRY,12,750.0,351.6017406304615,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+58,40598,NEW AMSTERDAM RED BERRY PET,24,375.0,342.44415532504337,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+59,39922,DEEP EDDY PEACH,12,750.0,338.3722035300972,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+60,41704,UV RED CHERRY,12,750.0,327.9496692748632,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+61,77647,SMIRNOFF CITRUS,12,750.0,320.9834479569797,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+62,41989,UV CAKE,12,750.0,320.8686694142476,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+63,77843,SMIRNOFF STRAWBERRY,12,1000.0,320.78544000592706,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+64,35179,PEARL BLUEBERRY,12,750.0,311.9696813483408,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+65,78034,SMIRNOFF RASPBERRY,12,375.0,311.53505465279636,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+66,77681,SMIRNOFF KISSED CARAMEL MINI,12,50.0,310.63052774722087,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+67,40599,NEW AMSTERDAM RED BERRY,12,750.0,307.40949710233434,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+68,76831,SMIRNOFF BLUE RASPBERRY MINI,12,50.0,300.45165316301046,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+69,40590,NEW AMSTERDAM PEACH MINI,12,50.0,296.90056107794493,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+70,77709,SMIRNOFF PEACH,12,750.0,295.84149589731936,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+71,76669,PEARL VANILLA BEAN,12,750.0,295.01062052377586,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+72,40191,NEW AMSTERDAM PINEAPPLE,24,200.0,292.81564560042756,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+73,39678,NEW AMSTERDAM VANILLA,12,750.0,282.5062953813074,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+74,39424,NEW AMSTERDAM PINK WHITNEY,6,1750.0,280.3690183407511,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+75,39918,NEW AMSTERDAM APPLE,12,750.0,279.69203110475644,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+76,41413,BURNETTS PINEAPPLE,12,750.0,272.75783764004177,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+77,39725,NEW AMSTERDAM LEMON,12,750.0,271.47766347336704,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+78,33663,SVEDKA STRAWBERRY LEMONADE,12,750.0,263.91823347465345,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+79,39842,WESTERN SON PRICKLY PEAR,6,750.0,259.2791951508239,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+80,33937,PEARL CUCUMBER,12,1000.0,257.922471216354,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+81,35699,PEARL CUCUMBER,12,750.0,257.3266966071891,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+82,39752,CALIBER CITRUS VODKA,12,750.0,254.8387722972788,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+83,77698,SMIRNOFF ORANGE,12,750.0,252.10283760071366,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+84,39865,UV BLUE RASPBERRY,24,375.0,244.9335931023006,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+85,77900,SMIRNOFF SOURS BERRY LEMON,12,750.0,244.8002615107705,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+86,36606,DEEP EDDY ORANGE,12,750.0,242.20252168311438,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+87,39502,WESTERN SON RASPBERRY,6,750.0,238.45346330541975,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+88,33365,SVEDKA RASPBERRY VODKA MINI,12,50.0,234.77956184454962,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+89,41681,UV RED CHERRY,6,1750.0,234.1546323524932,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+90,36576,SVEDKA BLUE RASPBERRY,12,750.0,227.35570310969814,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+91,40071,NEW AMSTERDAM MANGO,12,750.0,227.15685605412858,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+92,71573,360 SORRENTO LEMON VODKA DSS,12,750.0,220.14793219633236,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+93,40597,NEW AMSTERDAM RED BERRY PET,24,200.0,218.79270532486825,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+94,39770,UV CAKE MINI,12,50.0,217.23529101121758,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+95,38162,DEEP EDDY PINEAPPLE,12,750.0,217.18095351300755,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+96,39420,NEW AMSTERDAM WATERMELON,12,750.0,216.58840291727094,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+97,33376,SVEDKA STRAWBERRY VODKA MINI,12,50.0,215.81563579724084,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+98,71554,360 HUCKLEBERRY VODKA DSS,12,750.0,213.65040245290305,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+99,78129,SMIRNOFF PINK LEMONADE,6,1750.0,212.7937162635542,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+100,77648,SMIRNOFF CITRUS,12,1000.0,209.5111328304641,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+101,78073,SMIRNOFF ZERO SUGAR INFUSION STRAWBERRY & ROSE,12,750.0,205.27235761325488,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+102,39917,NEW AMSTERDAM APPLE PET,24,375.0,202.86717062182313,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+103,39675,NEW AMSTERDAM VANILLA MINI,12,50.0,198.71624330002788,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+104,39320,DEEP EDDY LIME MINI,12,50.0,197.87526850230938,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+105,36617,NEW AMSTERDAM RASPBERRY PET,24,375.0,197.6877249444574,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+106,39225,NEW AMSTERDAM TANGERINE MINI,12,50.0,196.13596259513798,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+107,39916,NEW AMSTERDAM APPLE,24,200.0,190.5127633607308,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+108,41688,UV BLUE RASPBERRY PET,12,750.0,185.21612362314215,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+109,40359,BURNETTS STRAWBERRY BANANA,12,750.0,184.59141222379236,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+110,41703,UV RED CHERRY MINI,12,50.0,182.83320273371342,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+111,36578,SVEDKA BLUE RASPBERRY,6,1750.0,177.20897196268163,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+112,41940,360 MADAGASCAR VANILLA USE CODE 71566,12,750.0,174.52169418545716,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+113,40189,NEW AMSTERDAM PINEAPPLE MINI,12,50.0,170.94876459324536,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+114,62909,MIDNIGHT BEAN MARTINI,12,750.0,170.8197512277148,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+115,39283,NEW AMSTERDAM PASSION FRUIT FLAVORED VODKA,12,750.0,168.92347043671177,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+116,41320,BURNETTS WATERMELON,12,750.0,167.51223074809874,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+117,34702,PEARL POMEGRANATE,12,750.0,167.03852804848103,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+118,102748,SVEDKA PEACH VODKA MINI,12,50.0,162.02867927697267,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+119,41209,FIREFLY SWEET TEA,12,750.0,161.88870831124444,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+120,41707,PHILLIPS LIME VODKA,12,1000.0,161.7384531436747,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+121,38544,DEEP EDDY ESPRESSO VODKA,12,750.0,154.77177651715147,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+122,34958,THREE OLIVES VANILLA VODKA,12,750.0,153.7038646460595,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+123,41625,UV GRAPE,6,1750.0,152.424985696413,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+124,76500,THE ORIGINAL PICKLE SHOT DILL PICKLE VODKA MINI,1,50.0,152.25939409306775,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+125,42079,UV CAKE,12,1000.0,152.15869156222317,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+126,41326,BURNETTS CITRUS,12,750.0,147.3039716981914,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+127,42009,UV CAKE,6,1750.0,146.44503242417707,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+128,39202,WESTERN SON STRAWBERRY,6,750.0,142.31141961615,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+129,102750,SVEDKA CITRON VODKA MINI,12,50.0,136.1911974585756,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+130,71551,360 DOUBLE CHOCOLATE VODKA DSS,12,750.0,134.95250165595724,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+131,33658,SVEDKA MANGO PINEAPPLE,12,750.0,131.00900766100162,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+132,40048,NEW AMSTERDAM GRAPEFRUIT,12,750.0,129.78311850575048,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+133,39826,WESTERN SON CUCUMBER,6,750.0,129.76221923301958,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+134,71563,360 GEORGIA PEACH VODKA DSS,12,750.0,126.60853937794596,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+135,33660,SVEDKA MANGO PINEAPPLE,6,1750.0,126.55770507638444,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+136,39707,WESTERN SON WATERMELON,6,750.0,124.659105875816,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+137,40126,BURNETTS MANGO PINEAPPLE,12,750.0,124.00743788548655,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+138,940067,SOOH NEW AMSTERDAM MANGO MINI,12,50.0,123.61587033650042,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+139,102452,NEW AMSTERDAM PINK WHITNEY BUCKET MINI,1,50.0,122.51141111522463,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+140,75230,KINKY RED,6,750.0,121.56040202943147,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+141,40289,NEW AMSTERDAM COCONUT,12,750.0,118.10285412943935,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+142,33665,SVEDKA STRAWBERRY LEMONADE,6,1750.0,114.46315707675748,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+143,37302,SVEDKA CHERRY LIMEADE VODKA,12,750.0,113.29214659105645,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+144,40656,360 HUCKLEBERRY USE CODE 71554,12,750.0,112.59810464733755,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+145,35961,PEARL RASPBERRY VODKA,12,750.0,110.68967014143418,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+146,76492,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA,24,375.0,110.29677706391169,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+147,39419,NEW AMSTERDAM WATERMELON PET,24,375.0,108.01805227549487,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+148,40313,NEW AMSTERDAM PEACH,6,1750.0,104.84903882065097,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+149,41019,360 DOUBLE CHOCOLATE USE CODE 71551,12,750.0,103.81998463601857,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+150,57549,BLUE OX DILLD UP MINI,1,50.0,103.22674890805582,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+151,39706,WESTERN SON WATERMELON MINI,6,50.0,100.54521651941161,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+152,40047,NEW AMSTERDAM GRAPEFRUIT MINI,12,50.0,100.35043465232741,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+153,39705,WESTERN SON BLUEBERRY MINI,6,50.0,93.7680659379757,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+154,41696,UV GREEN APPLE,12,750.0,92.07681580403428,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+155,102751,SVEDKA BLACKBERRY VODKA MINI,12,50.0,91.09171392521459,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+156,38458,DIRTY DILL DILL PICKLE,6,750.0,90.89157258190858,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+157,39680,DEEP EDDY RUBY RED GRAPEFRUIT MINI,12,50.0,88.64584941865539,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+158,34839,SVEDKA CITRON,12,750.0,88.05222970035732,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+159,40804,SKYY INFUSIONS CITRUS,12,750.0,87.73721290563772,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+160,941294,SOOH BURNETTS PEACH,12,750.0,85.99463298666909,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+161,71549,360 BING CHERRY VODKA DSS,12,750.0,84.83609571665323,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+162,39300,REVELTON HONEY VODKA,6,750.0,83.64805898084023,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+163,40055,DEEP EDDY LEMON,6,1750.0,83.51968103851753,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+164,904761,SOOH BURNETTS MANGO,12,750.0,78.75801632073167,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+165,33403,DIRTY DILL BLOODY MARY,6,750.0,78.69591433416126,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+166,39228,NEW AMSTERDAM TANGERINE,12,750.0,77.79915127102956,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+167,33567,SVEDKA PEACH,12,750.0,72.08713480290514,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+168,39704,WESTERN SON PRICKLY PEAR MINI,6,50.0,69.8011572859451,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+169,36034,PEARL PEACH,12,750.0,69.23092808165575,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+170,39650,WESTERN SON LIME MINI,6,50.0,67.80031927093799,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+171,40528,MCCORMICK PEACH VODKA,48,200.0,67.17871431637084,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+172,34812,SVEDKA RASPBERRY,12,750.0,66.42804805064125,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+173,904759,BURNETTS STRAWBERRY,12,750.0,63.78034887727052,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+174,33405,DIRTY DILL SPICY PICKLE,6,750.0,62.97948579466595,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+175,39500,WESTERN SON RASPBERRY MINI,6,50.0,56.68284533215423,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+176,33359,SVEDKA BLACKBERRY VODKA,12,750.0,55.83658158356889,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+177,75264,KINKY FRUIT PUNCH,6,750.0,54.75146704992681,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+178,75197,KINKY ALOHA,6,750.0,53.55670162941395,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+179,41943,360 GEORGIA PEACH USE CODE 71563,12,750.0,53.229823883481565,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+180,102749,SVEDKA BANANA VODKA MINI,12,50.0,51.19991145241722,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+181,39679,NEW AMSTERDAM VANILLA,6,1750.0,50.64126281474167,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+182,34823,SVEDKA CLEMENTINE,12,750.0,49.65664406153813,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+183,37782,CM DRAGON FANDANGO VODKA MANGO AND PASSION FRUIT,6,750.0,49.07513378692474,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+184,35244,SVEDKA CLEMENTINE,6,1750.0,44.26554916862512,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+185,41360,UV PINK LEMONADE,12,750.0,44.210285122409694,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+186,33404,DIRTY DILL BLOODY MARY MINI,1,50.0,43.905828545307656,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+187,38547,DEEP EDDY ESPRESSO VODKA MINI,12,50.0,42.55110275875292,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+188,40329,DEEP EDDY RUBY RED GRAPEFRUIT,6,1750.0,38.72954211051971,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+189,37780,CM DRAGON FANDANGO VODKA PINEAPPLE AND PAPAYA,6,750.0,38.404417063656446,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+190,941060,BURNETTS PINK LEMONADE,12,750.0,38.386973805409895,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+191,37781,CM DRAGON FANDANGO VODKA  BERRY,6,750.0,36.16016996734905,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+192,33406,DIRTY DILL SPICY PICKLE MINI,1,50.0,35.15688384916917,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+193,33353,SVEDKA BANANA VODKA,12,750.0,34.330983545188836,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+194,940083,SOOH ST GEORGE CALIFORNIA CITRUS VODKA,6,750.0,33.03049438314922,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+195,76842,THE ORIGINAL PICKLE SHOT SPICY PICKLE VODKA MINI,1,50.0,31.254955660639173,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+196,38459,DIRTY DILL DILL PICKLE MINI,1,50.0,30.599339766300172,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+197,948013,SKYY INFUSIONS RASPBERRY - USE CODE 940813,12,750.0,28.293170272633937,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+198,972124,SKYY INFUSIONS SPICY MANGO,12,750.0,27.785985997940166,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+199,34031,ABSOLUT CITRON MINI,10,50.0,26.31965244352233,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+200,41941,360 BING CHERRY FLAVORED VODKA,12,750.0,25.410784058020724,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+201,35527,BAKON,6,750.0,21.369837192440723,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+202,39374,BLUE ICE AMERICAN HUCKLEBERRY VODKA,12,750.0,20.844192809016537,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+203,937791,REVELTON HONEY VODKA MINI PET,6,50.0,19.965704981707038,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+204,38375,SWELL PICKLE,12,750.0,19.21756567110683,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+205,75221,KINKY GREEN,6,750.0,18.328370673779304,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+206,39694,PRAIRIE ORGANIC CUCUMBER VODKA,12,750.0,17.416721056985537,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+207,39611,NORTH FORTY VANILLA VODKA,6,750.0,16.77447911257081,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+208,941941,360 BING CHERRY,12,750.0,16.56820069507917,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+209,940591,NEW AMSTERDAM PEACH,48,100.0,15.091144920742636,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+210,940190,NEW AMSTERDAM PINEAPPLE,48,100.0,15.0221240377072,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+211,941467,360 SORRENTO LEMON,12,750.0,11.027036471238311,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+212,940831,SKYY INFUSIONS BLOOD ORANGE,12,750.0,10.716024200143707,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+213,41467,360 SORRENTO LEMON FLAVORED VODKA,12,750.0,10.105764095818694,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+214,939301,REVELTON HONEY VODKA MINI,6,50.0,7.174365395749099,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+215,938802,SKYY INFUSIONS ESPRESSO,12,750.0,5.746866149068559,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+216,66889,SKYY INFUSIONS VANILLA,12,750.0,5.554112788603223,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+217,39577,NORTH FORTY RASPBERRY VODKA,6,750.0,5.465551501613632,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+218,941702,SOOH UV ORANGE,12,1000.0,3.933411153306764,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+219,937780,DRAGON FANDANGO VODKA PINEAPPLE AND PAPAYA,6,750.0,2.732703709675171,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+220,940339,SOOH CROP MEYER LEMON VODKA,6,750.0,-0.19442356095788327,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+221,39699,NORTH FORTY PEACH VODKA,6,750.0,-1.444766430383421,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+222,904803,VEEV ACAI,6,750.0,-5.001033137240338,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+223,935543,KETEL ONE ORANJE,12,750.0,-5.136599316547869,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+224,937782,DRAGON FANDANGO VODKA MANGO AND PASSION FRUIT,6,750.0,-5.2361737323204425,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+225,40813,SKYY INFUSIONS RASPBERRY,12,750.0,-6.961149925406971,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+226,940465,SKYY INFUSIONS WILD STRAWBERRY VODKA,12,750.0,-6.9775201206978466,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+227,940800,SKYY INFUSIONS CHERRY,12,750.0,-7.11650055168727,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+228,40070,NEW AMSTERDAM MANGO,24,375.0,-7.534935191924596,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+229,933900,PEARL GRAPE,12,1000.0,-9.266413271967064,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+230,940082,SOOH ST GEORGE GREEN CHILE VODKA,6,750.0,-12.601058166912573,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+231,78379,KILLR VODKA BANANA CREAM MINI,6,50.0,-19.075662050701684,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+232,72124,SKYY INFUSIONS SPICY MANGO,12,750.0,-19.291019450896112,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+233,78417,KILLR VODKA WHIPPED CREAM MINI,6,50.0,-21.276044082942988,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+234,78378,KILLR VODKA PINK LEMONADE MINI,6,50.0,-25.220904582531467,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
+235,940528,MCCORMICK PEACH FLAVORED VODKA,48,200.0,-50.442481274969886,predicted_net_bottles,lgb_ridge_oof_relative,ranking,2026-11,retrospective_post_release
