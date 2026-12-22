@@ -1,0 +1,14 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "duckdb": "1.4.2",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.01, 8188 MiB",
+  "cpu_threads": 2,
+  "cuda_training_torch": "2.9.1+cu128",
+  "cuda_version": "12.8",
+  "cpu_pilot_torch": "2.15.0+cpu",
+  "seed": 42,
+  "input_repo": "dfcbd5641d1e48fa2f4c78919a22407e69f7c107"
+}

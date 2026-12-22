@@ -1,0 +1,10 @@
+check,passed
+all_advanced_folds_complete,True
+all_fits_before_forecast,True
+nhits_auxiliary_labels_before_forecast,True
+all_original_hashes,True
+advanced_retrospective_hashes,True
+only_locked_22_months,True
+replay_training_time_separated,True
+all_5_categories,True
+unique_origin_model_rows,True
